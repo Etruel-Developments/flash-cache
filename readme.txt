@@ -3,9 +3,9 @@ Contributors: etruel, khaztiel, Gerarjos14, sniuk
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7267TH4PT3GSW
 Tags: cache, page cache, performance, speed, optimize
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.2
-Stable tag: 4.0.2
+Stable tag: 4.0.3
 License: GPLv2 or later
 
 Static page cache served by your web server, without PHP: cache rules per page type, background refreshes and lighter CSS and JavaScript.
@@ -150,6 +150,10 @@ Flash Cache connects to a service only when you press a button that says so:
 
 
 == Changelog ==
+
+= 4.0.3 =
+
+* Tested with WordPress 7.2.
 
 = 4.0.2 Nov 7, 2026 =
 * The cached page of a post always holds the post itself: its embed card, its later pages and its comment pages are kept apart from it.
