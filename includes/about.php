@@ -86,7 +86,7 @@ class flash_cache_about {
 			'translate'	=> 'https://translate.wordpress.org/projects/wp-plugins/flash-cache',
 			'checkout'	=> 'https://etruel.com/checkout/?edd_action=add_to_cart&download_id=15114',
 		));
-		echo '<div class="wrap">';
+		echo '<div class="wrap"><hr class="wp-header-end"/>';
 		?>
 <div class="fc-about">
 

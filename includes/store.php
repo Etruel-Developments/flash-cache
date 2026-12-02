@@ -26,7 +26,7 @@ class flash_cache_store {
 		}
 		add_action('admin_menu', array(__CLASS__, 'admin_menu'), 20);
 		add_action('admin_notices', array(__CLASS__, 'notice'));
-		add_filter('flash_cache_add_menus', array(__CLASS__, 'menu_link'), 20, 2);
+		add_filter('flash_cache_menu_after_general', array(__CLASS__, 'menu_link'), 20, 2);
 		add_action('admin_post_flash_cache_store_apply', array(__CLASS__, 'handle_apply'));
 		add_action('admin_post_flash_cache_store_dismiss', array(__CLASS__, 'handle_dismiss'));
 		add_action('admin_post_flash_cache_store_remove', array(__CLASS__, 'handle_remove'));
@@ -311,7 +311,7 @@ class flash_cache_store {
 
 	public static function admin_menu() {
 		if (self::detected() || self::state()['applied']) {
-			add_submenu_page('flash_cache_setting', __('Online store', 'flash-cache'), __('Online store', 'flash-cache'), 'manage_options', 'flash_cache_store', array(__CLASS__, 'page'));
+			add_submenu_page('flash_cache_setting', __('Online store', 'flash-cache'), __('Online store', 'flash-cache'), 'manage_options', 'flash_cache_store', array(__CLASS__, 'page'), 1);
 		}
 	}
 
@@ -335,9 +335,19 @@ class flash_cache_store {
 		$apply	   = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_apply'), 'flash_cache_store_apply');
 		$remove	   = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_remove'), 'flash_cache_store_remove');
 
-		echo '<div class="wrap wpm_container show_menu"><div class="flash-wrap-notices"></div>' . flash_cache_get_header(__('Online store', 'flash-cache')) . '<div class="postbox"><div class="wpm_flex">';
+		$buttons = '';
+		if ($providers) {
+			$buttons .= '<a class="button button-primary" href="' . esc_url($apply) . '">' . esc_html($state['applied'] ? __('Reset to recommended', 'flash-cache') : __('Apply recommended settings', 'flash-cache')) . '</a>';
+			if ($state['applied']) {
+				$buttons .= '<a class="button" href="' . esc_url($remove) . '">' . esc_html__('Remove these settings', 'flash-cache') . '</a>';
+			}
+		}
+
+		echo '<div class="wrap wpm_container show_menu"><div class="flash-wrap-notices"></div>' . flash_cache_get_header(__('Online store', 'flash-cache')) . '<div class="postbox">';
+		flash_cache_settings::get_changes_httacess();
+		echo '<div class="wpm_flex">';
 		echo flash_cache_get_menus();
-		echo '<div class="wpm_main"><table class="form-table">';
+		echo '<div class="wpm_main"><form onsubmit="return false"><div class="wpm_head"><div class="wpm_buttons">' . $buttons . '</div></div><table class="form-table">';
 
 		echo '<tr valign="top" class="wrap-row"><th scope="row">' . esc_html__('Detected', 'flash-cache') . '</th><td>';
 		if (!$providers) {
@@ -359,13 +369,6 @@ class flash_cache_store {
 		echo '<p class="description">' . esc_html__('Carts, checkouts and accounts are personal and change on every visit, so they must never be stored. Everything else in your store, such as the shop, products and categories, stays cached.', 'flash-cache') . '</p>';
 		if ($stale) {
 			echo '<p><strong>' . esc_html__('A store page changed since these settings were applied. Use “Reset to recommended” to update them.', 'flash-cache') . '</strong></p>';
-		}
-		if ($providers) {
-			echo '<p><a class="button button-primary" href="' . esc_url($apply) . '">' . esc_html($state['applied'] ? __('Reset to recommended', 'flash-cache') : __('Apply recommended settings', 'flash-cache')) . '</a> ';
-			if ($state['applied']) {
-				echo '<a class="button" href="' . esc_url($remove) . '">' . esc_html__('Remove these settings', 'flash-cache') . '</a>';
-			}
-			echo '</p>';
 		}
 		echo '</td></tr>';
 
@@ -394,7 +397,7 @@ class flash_cache_store {
 		echo !empty($settings['honor_nocache']) ? esc_html__('On: pages that ask not to be cached are not stored.', 'flash-cache') : esc_html__('Off.', 'flash-cache');
 		echo ' <a href="' . esc_url(admin_url('admin.php?page=flash_cache_advanced_setting')) . '">' . esc_html__('Change in Advanced options', 'flash-cache') . '</a></td></tr>';
 
-		echo '</table></div></div></div></div>';
+		echo '</table><div class="wpm_footer">' . flash_cache_get_menus_social_footer() . '<div class="wpm_buttons">' . $buttons . '</div></div></form></div></div></div></div>';
 	}
 }
 
