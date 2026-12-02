@@ -106,6 +106,13 @@ class flash_cache_store {
 				'cookies'	 => array('edd_items_in_cart', 'edd_session_'),
 			));
 		}
+		// Referral links set the affiliate's cookies while WordPress builds the page: they must reach WordPress.
+		if (defined('AFFILIATEWP_VERSION') && function_exists('affiliate_wp')) {
+			$referral = (string) affiliate_wp()->tracking->get_referral_var();
+			$base['queries'][] = ('' !== $referral ? $referral : 'ref') . '=';
+			$base['shortcodes'] = array_merge($base['shortcodes'], array('affiliate_area', 'affiliate_login', 'affiliate_registration'));
+			$base['blocks']		= array_merge($base['blocks'], array('affiliatewp/'));
+		}
 		$preset = apply_filters('flash_cache_store_preset', $base, $id);
 		$ids	= array_map('intval', (array) $preset['pages']);
 		$ids	= array_merge($ids, self::pages_with($preset['shortcodes'], $preset['blocks']));

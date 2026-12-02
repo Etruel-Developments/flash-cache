@@ -55,6 +55,7 @@ class flash_cache_dependencies {
 		add_action('woocommerce_update_product_variation', array(__CLASS__, 'on_variation'));
 		add_action('woocommerce_product_set_stock', array(__CLASS__, 'on_stock'));
 		add_action('woocommerce_variation_set_stock', array(__CLASS__, 'on_stock'));
+		add_action('edd_complete_purchase', array(__CLASS__, 'on_edd_sale'));
 		add_action('woocommerce_product_set_stock_status', array(__CLASS__, 'on_product'));
 		add_action('woocommerce_variation_set_stock_status', array(__CLASS__, 'on_variation'));
 	}
@@ -227,7 +228,7 @@ class flash_cache_dependencies {
 	public static function on_meta($meta_id, $post_id, $key, $value) {
 		static $keys = null;
 		if (null === $keys) {
-			$keys = array_flip((array) apply_filters('flash_cache_dependency_meta_keys', array('edd_price', 'edd_variable_prices', '_edd_sl_version', '_edd_sl_changelog')));
+			$keys = array_flip((array) apply_filters('flash_cache_dependency_meta_keys', array('edd_price', 'edd_variable_prices', '_edd_sl_version', '_edd_sl_changelog', 'total_sales')));
 		}
 		if (isset($keys[$key])) {
 			self::changed(array((int) $post_id));
@@ -238,6 +239,18 @@ class flash_cache_dependencies {
 		if (('approved' === $new_status) !== ('approved' === $old_status)) {
 			self::changed(array((int) $comment->comment_post_ID));
 		}
+	}
+
+	/** A completed Easy Digital Downloads order changes the sales shown for each download it holds. */
+	public static function on_edd_sale($order_id) {
+		if (!function_exists('edd_get_order_items')) {
+			return;
+		}
+		$ids = array();
+		foreach (edd_get_order_items(array('order_id' => (int) $order_id, 'number' => 100)) as $item) {
+			$ids[] = (int) $item->product_id;
+		}
+		self::changed($ids);
 	}
 
 	public static function on_product($product_id) {
