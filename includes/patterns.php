@@ -111,8 +111,14 @@ class flash_cache_patterns {
 		} elseif (empty($pattern['page_type'][$kind])) {
 			return false;
 		}
-		foreach (array_filter(array_map('trim', explode("\n", (string) ($pattern['url_must_contain'] ?? ''))), 'strlen') as $text) {
-			if (stripos($url, $text) === false) {
+		$must = array_filter(array_map('trim', explode("\n", (string) ($pattern['url_must_contain'] ?? ''))), 'strlen');
+		if ($must) {
+			$found = 0;
+			foreach ($must as $text) {
+				$found += (false !== stripos($url, $text)) ? 1 : 0;
+			}
+			// Patterns saved before the selector existed asked for every line.
+			if ('any' === ($pattern['url_must_mode'] ?? 'all') ? 0 === $found : count($must) !== $found) {
 				return false;
 			}
 		}
@@ -421,12 +427,17 @@ class flash_cache_patterns {
 
 	</table>';
 
+		$must_mode = 'any' === ($values['url_must_mode'] ?? 'all') ? 'any' : 'all';
 		echo '<table class="form-table">
 					<tr valign="top">
 						<th scope="row">' . __('URL must contain', 'flash-cache') . '</th>
 						<td>
 							<textarea style="min-height: 100px;" id="url_must_contain" name="url_must_contain">' . esc_textarea($values['url_must_contain']) . '</textarea>
-							<p class="description">' . __('Only pages whose URL contains every one of these texts use this pattern.', 'flash-cache') . '</p>
+							<p>
+								<label><input type="radio" name="url_must_mode" value="any" ' . checked($must_mode, 'any', false) . '/> ' . __('Any of these texts', 'flash-cache') . '</label>
+								<label style="margin-left:1.5em"><input type="radio" name="url_must_mode" value="all" ' . checked($must_mode, 'all', false) . '/> ' . __('All of these texts', 'flash-cache') . '</label>
+							</p>
+							<p class="description">' . __('Only pages whose URL contains these texts use this pattern. The URL includes its query string, for example “add-to-cart=”.', 'flash-cache') . '</p>
 							<p class="description">' . __('One text per line.', 'flash-cache') . '</p>
 						</td>
 					</tr>
@@ -520,6 +531,7 @@ class flash_cache_patterns {
 			'update_categories_on_post'		 => 1,
 			'cache_type'					 => 'html',
 			'url_must_contain'				 => '',
+			'url_must_mode'					 => 'any',
 			'url_not_contain'				 => '',
 		);
 		
@@ -715,6 +727,9 @@ class flash_cache_patterns {
 				case 'url_not_contain':
 					$fields[$field] = sanitize_textarea_field((string) $value);
 					break;
+				case 'url_must_mode':
+					$fields[$field] = 'all' === $value ? 'all' : 'any';
+					break;
 				case 'page_type':
 					$page_type = array();
 					foreach ($default as $type => $type_default) {
@@ -801,6 +816,9 @@ class flash_cache_patterns {
 		foreach (array('url_must_contain' => __('URL contains: %s', 'flash-cache'), 'url_not_contain' => __('URL does not contain: %s', 'flash-cache')) as $field => $format) {
 			$lines = array_filter(array_map('trim', explode("\n", (string) ($values[$field] ?? ''))), 'strlen');
 			if ($lines) {
+				if ('url_must_contain' === $field && count($lines) > 1) {
+					$format = 'any' === ($values['url_must_mode'] ?? 'all') ? __('URL contains any of: %s', 'flash-cache') : __('URL contains all of: %s', 'flash-cache');
+				}
 				$rules[] = sprintf($format, implode(', ', $lines));
 			}
 		}

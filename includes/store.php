@@ -1,0 +1,398 @@
+<?php
+
+/**
+ * @package         etruel\Flash Cache
+ * @subpackage      Online stores
+ * @author          Esteban Truelsegaard
+ */
+// Exit if accessed directly
+if (!defined('ABSPATH'))
+	exit;
+
+/**
+ * Online stores (WooCommerce, Easy Digital Downloads and any plugin that registers itself with
+ * flash_cache_store_providers). Nothing here runs on a front-end visit except one filter: the
+ * recommended setup is made of what Flash Cache already has, a "Don't cache" pattern first in the
+ * list and names in the cookie lists, applied from an admin notice and restored from its own screen.
+ */
+class flash_cache_store {
+
+	const OPTION = 'flash_cache_store';
+
+	public static function hooks() {
+		add_filter('flash_cache_default_advanced_options', array(__CLASS__, 'default_options'));
+		if (!is_admin()) {
+			return;
+		}
+		add_action('admin_menu', array(__CLASS__, 'admin_menu'), 20);
+		add_action('admin_notices', array(__CLASS__, 'notice'));
+		add_filter('flash_cache_add_menus', array(__CLASS__, 'menu_link'), 20, 2);
+		add_action('admin_post_flash_cache_store_apply', array(__CLASS__, 'handle_apply'));
+		add_action('admin_post_flash_cache_store_dismiss', array(__CLASS__, 'handle_dismiss'));
+		add_action('admin_post_flash_cache_store_remove', array(__CLASS__, 'handle_remove'));
+	}
+
+	/**
+	 * The store plugins that are active, id => array('label' => ...). A plugin adds its own through
+	 * flash_cache_store_providers with the same shape plus 'active' => bool.
+	 */
+	public static function providers() {
+		static $found = null;
+		if (null !== $found && did_action('plugins_loaded')) {
+			return $found;
+		}
+		$all   = apply_filters('flash_cache_store_providers', array(
+			'woocommerce' => array('label' => 'WooCommerce', 'active' => defined('WC_VERSION')),
+			'edd'		  => array('label' => 'Easy Digital Downloads', 'active' => defined('EDD_VERSION') || class_exists('Easy_Digital_Downloads', false)),
+		));
+		$found = array();
+		foreach ($all as $id => $provider) {
+			if (!empty($provider['active'])) {
+				$found[$id] = $provider;
+			}
+		}
+		return $found;
+	}
+
+	public static function detected() {
+		return (bool) self::providers();
+	}
+
+	/** Respect no-cache requests starts on while a store plugin is active. */
+	public static function default_options($options) {
+		if (self::detected()) {
+			$options['honor_nocache'] = true;
+		}
+		return $options;
+	}
+
+	public static function state() {
+		return wp_parse_args(get_option(self::OPTION, array()), array('applied' => array(), 'dismissed' => array(), 'pattern' => 0, 'signals' => false));
+	}
+
+	/* --------------------------------------------------------------- the recommended setup */
+
+	/**
+	 * What one store plugin needs: 'urls' (addresses and query texts for the first pattern),
+	 * 'cookies' (visitors who carry them get the live site) and 'personal' (pages built for visitors
+	 * who carry them are not stored). Only admin code calls this: it reads pages from the database.
+	 */
+	public static function preset($id) {
+		$base = array('pages' => array(), 'shortcodes' => array(), 'blocks' => array(), 'queries' => array(), 'cookies' => array(), 'personal' => array());
+		if ('woocommerce' === $id) {
+			$pages = array();
+			foreach (array('cart', 'checkout', 'myaccount') as $page) {
+				$pages[] = function_exists('wc_get_page_id') ? (int) wc_get_page_id($page) : 0;
+			}
+			$base = array_merge($base, array(
+				'pages'		 => $pages,
+				'shortcodes' => array('woocommerce_cart', 'woocommerce_checkout', 'woocommerce_my_account', 'woocommerce_order_tracking'),
+				'blocks'	 => array('woocommerce/cart', 'woocommerce/checkout'),
+				'queries'	 => array('add-to-cart=', 'remove_item=', 'removed_item=', 'undo_item=', 'order_again=', 'wc-ajax=', 'wc-api=', 'download_file='),
+				'cookies'	 => array('woocommerce_items_in_cart', 'woocommerce_cart_hash', 'wp_woocommerce_session_'),
+				'personal'	 => array('woocommerce_recently_viewed'),
+			));
+		} elseif ('edd' === $id) {
+			$pages = array();
+			foreach (array('purchase_page', 'success_page', 'failure_page', 'confirmation_page', 'purchase_history_page', 'login_redirect_page') as $option) {
+				$pages[] = function_exists('edd_get_option') ? (int) edd_get_option($option, 0) : 0;
+			}
+			$base = array_merge($base, array(
+				'pages'		 => $pages,
+				'shortcodes' => array('download_checkout', 'edd_login', 'edd_register', 'download_history', 'purchase_history', 'edd_profile_editor', 'edd_receipt', 'edd_license_keys', 'edd_subscriptions', 'edd_invoices'),
+				'blocks'	 => array('edd/checkout', 'edd/confirmation', 'edd/receipt', 'edd/order-history', 'edd/user-downloads', 'edd/profile-editor', 'edd/login', 'edd/register'),
+				'queries'	 => array('edd_action=', 'edd-listener=', 'eddfile=', 'payment_key='),
+				'cookies'	 => array('edd_items_in_cart', 'edd_session_'),
+			));
+		}
+		$preset = apply_filters('flash_cache_store_preset', $base, $id);
+		$ids	= array_map('intval', (array) $preset['pages']);
+		$ids	= array_merge($ids, self::pages_with($preset['shortcodes'], $preset['blocks']));
+		$urls	= array();
+		foreach (array_unique($ids) as $post_id) {
+			$path = self::path_of($post_id);
+			if ('' !== $path) {
+				$urls[] = $path;
+			}
+		}
+		$preset['urls'] = array_values(array_unique(array_merge($urls, array_map('strval', (array) $preset['queries']))));
+		return $preset;
+	}
+
+	/** The address of a published page as a path, or '' for the home page or a page that is not published. */
+	private static function path_of($post_id) {
+		if ($post_id <= 0 || 'publish' !== get_post_status($post_id)) {
+			return '';
+		}
+		$path = (string) wp_parse_url(get_permalink($post_id), PHP_URL_PATH);
+		$home = trailingslashit((string) wp_parse_url(home_url('/'), PHP_URL_PATH));
+		return (strlen($path) > 1 && trailingslashit($path) !== $home) ? trailingslashit($path) : '';
+	}
+
+	/** Published pages whose content has one of the shortcodes or blocks, for accounts built with them. */
+	private static function pages_with(array $shortcodes, array $blocks) {
+		global $wpdb;
+		$like = array();
+		foreach ($shortcodes as $shortcode) {
+			$like[] = $wpdb->prepare('post_content LIKE %s', '%[' . $wpdb->esc_like($shortcode) . '%');
+		}
+		foreach ($blocks as $block) {
+			$like[] = $wpdb->prepare('post_content LIKE %s', '%<!-- wp:' . $wpdb->esc_like($block) . '%');
+		}
+		if (!$like) {
+			return array();
+		}
+		return array_map('intval', $wpdb->get_col("SELECT ID FROM {$wpdb->posts} WHERE post_status = 'publish' AND post_type IN ('page', 'post') AND (" . implode(' OR ', $like) . ') LIMIT 100'));
+	}
+
+	/**
+	 * Applies the recommended setup of every active store plugin. Run again, it restores it: what an
+	 * earlier run added is removed first, so a page that moved or a name that changed is corrected.
+	 * Names the visitor-facing lists already held before are never recorded, so they are never removed.
+	 */
+	public static function apply() {
+		$state	  = self::state();
+		$settings = flash_cache_get_advanced_settings(true);
+		$lines	  = array();
+		foreach (self::providers() as $id => $provider) {
+			$preset = self::preset($id);
+			$before = $state['applied'][$id] ?? array('cookies' => array(), 'personal' => array());
+			$settings['dont_cache_cookie'] = array_values(array_diff((array) $settings['dont_cache_cookie'], $before['cookies']));
+			$settings['personal_cookie']   = array_values(array_diff((array) $settings['personal_cookie'], $before['personal']));
+			$added = array('cookies' => array(), 'personal' => array());
+			foreach (array('cookies' => 'dont_cache_cookie', 'personal' => 'personal_cookie') as $key => $option) {
+				foreach ($preset[$key] as $name) {
+					if (!in_array($name, $settings[$option], true)) {
+						$settings[$option][] = $name;
+						$added[$key][]		 = $name;
+					}
+				}
+			}
+			$lines					= array_merge($lines, $preset['urls']);
+			$state['applied'][$id]	= array('time' => time(), 'cookies' => $added['cookies'], 'personal' => $added['personal'], 'urls' => $preset['urls']);
+			unset($state['dismissed'][$id]);
+		}
+		if (empty($settings['honor_nocache'])) {
+			$settings['honor_nocache'] = true;
+			$state['signals']		   = true;
+		}
+		$state['pattern'] = self::save_pattern($lines, (int) $state['pattern']);
+		update_option('flash_cache_advanced_settings', $settings);
+		update_option(self::OPTION, $state);
+		self::refresh();
+	}
+
+	/** Takes out everything apply() added and the pattern, whichever store plugins are still active. */
+	public static function remove() {
+		$state	  = self::state();
+		$settings = flash_cache_get_advanced_settings(true);
+		foreach ($state['applied'] as $applied) {
+			$settings['dont_cache_cookie'] = array_values(array_diff((array) $settings['dont_cache_cookie'], $applied['cookies']));
+			$settings['personal_cookie']   = array_values(array_diff((array) $settings['personal_cookie'], $applied['personal']));
+		}
+		if ($state['signals'] && !self::detected()) {
+			$settings['honor_nocache'] = false;
+		}
+		if ($state['pattern'] && 'flash_cache_patterns' === get_post_type($state['pattern'])) {
+			wp_delete_post($state['pattern'], true);
+		}
+		update_option('flash_cache_advanced_settings', $settings);
+		delete_option(self::OPTION);
+		self::refresh();
+	}
+
+	private static function refresh() {
+		flash_cache_patterns::flush();
+		flash_cache_get_advanced_settings(true);
+		flash_cache_update_htaccess();
+		flash_cache_purge_all();
+	}
+
+	/**
+	 * The "Don't cache" pattern placed before every other one, with the addresses in "any of these"
+	 * mode. It is a normal pattern: the user can see it, edit it and drag it.
+	 */
+	private static function save_pattern(array $lines, $pattern_id) {
+		global $wpdb;
+		if (!$pattern_id || 'flash_cache_patterns' !== get_post_type($pattern_id) || 'publish' !== get_post_status($pattern_id)) {
+			$first = (int) $wpdb->get_var($wpdb->prepare("SELECT MIN(menu_order) FROM {$wpdb->posts} WHERE post_type = %s AND post_status = 'publish'", 'flash_cache_patterns'));
+			// The pattern's own save handler reads the form; this one is written from data.
+			remove_action('save_post', array('flash_cache_patterns', 'save'), 99);
+			$pattern_id = wp_insert_post(array(
+				'post_title'  => __('Online store: never cached', 'flash-cache'),
+				'post_status' => 'publish',
+				'post_type'	  => 'flash_cache_patterns',
+				'menu_order'  => min(0, $first) - 1,
+			));
+			add_action('save_post', array('flash_cache_patterns', 'save'), 99, 2);
+		}
+		$fields = flash_cache_patterns::default_fields_array();
+		$fields['cache_type']					 = 'none';
+		$fields['url_must_contain']				 = implode("\n", $lines);
+		$fields['url_must_mode']				 = 'any';
+		$fields['url_not_contain']				 = '';
+		$fields['update_on_comment']			 = 0;
+		$fields['create_cache_on_insert_update'] = 0;
+		$fields['update_home_on_insert_post']	 = 0;
+		$fields['update_categories_on_post']	 = 0;
+		$fields = apply_filters('flash_cache_patterns_fields_clean', $fields);
+		foreach ($fields as $field => $value) {
+			update_post_meta($pattern_id, $field, $value);
+		}
+		return (int) $pattern_id;
+	}
+
+	/* ------------------------------------------------------------------------- the notice */
+
+	public static function notice() {
+		if (!current_user_can('manage_options')) {
+			return;
+		}
+		$screen = get_current_screen();
+		if (!$screen || !(in_array($screen->id, array('dashboard', 'plugins'), true) || false !== strpos($screen->id, 'flash'))) {
+			return;
+		}
+		$state	   = self::state();
+		$providers = self::providers();
+		$labels	   = array();
+		foreach ($providers as $id => $provider) {
+			if (!isset($state['applied'][$id]) && !isset($state['dismissed'][$id])) {
+				$labels[] = $provider['label'];
+			}
+		}
+		if ($labels) {
+			$apply	 = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_apply'), 'flash_cache_store_apply');
+			$dismiss = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_dismiss'), 'flash_cache_store_dismiss');
+			echo '<div class="notice notice-info"><p><strong>' . esc_html(sprintf(__('Flash Cache found %s.', 'flash-cache'), implode(', ', $labels))) . '</strong> '
+			. esc_html__('Keep carts, checkouts and accounts out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the store stays cached.', 'flash-cache') . '</p>'
+			. '<p><a class="button button-primary" href="' . esc_url($apply) . '">' . esc_html__('Apply recommended settings', 'flash-cache') . '</a> '
+			. '<a class="button" href="' . esc_url(admin_url('admin.php?page=flash_cache_store')) . '">' . esc_html__('Review first', 'flash-cache') . '</a> '
+			. '<a class="button-link" href="' . esc_url($dismiss) . '">' . esc_html__('Not now', 'flash-cache') . '</a></p></div>';
+			return;
+		}
+		$gone = array_diff_key($state['applied'], $providers);
+		if ($gone && !$providers) {
+			$remove = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_remove'), 'flash_cache_store_remove');
+			echo '<div class="notice notice-info"><p>' . esc_html__('The store plugin Flash Cache was set up for is no longer active.', 'flash-cache') . ' '
+			. '<a class="button" href="' . esc_url($remove) . '">' . esc_html__('Remove its settings', 'flash-cache') . '</a></p></div>';
+		}
+	}
+
+	public static function handle_apply() {
+		flash_cache_verify_admin_request('flash_cache_store_apply');
+		self::apply();
+		flash_cache_notices::add(__('Recommended settings for your store applied. The cache was emptied and fills again as visitors arrive.', 'flash-cache'));
+		wp_safe_redirect(admin_url('admin.php?page=flash_cache_store'));
+		exit;
+	}
+
+	public static function handle_dismiss() {
+		flash_cache_verify_admin_request('flash_cache_store_dismiss');
+		$state = self::state();
+		foreach (self::providers() as $id => $provider) {
+			$state['dismissed'][$id] = time();
+		}
+		update_option(self::OPTION, $state);
+		flash_cache_redirect_back(admin_url('admin.php?page=flash_cache_setting'));
+	}
+
+	public static function handle_remove() {
+		flash_cache_verify_admin_request('flash_cache_store_remove');
+		self::remove();
+		flash_cache_notices::add(__('The store settings were removed.', 'flash-cache'));
+		wp_safe_redirect(admin_url('admin.php?page=flash_cache_setting'));
+		exit;
+	}
+
+	/* -------------------------------------------------------------------------- the screen */
+
+	public static function admin_menu() {
+		if (self::detected() || self::state()['applied']) {
+			add_submenu_page('flash_cache_setting', __('Online store', 'flash-cache'), __('Online store', 'flash-cache'), 'manage_options', 'flash_cache_store', array(__CLASS__, 'page'));
+		}
+	}
+
+	public static function menu_link($html, $icons) {
+		if (!self::detected() && !self::state()['applied']) {
+			return $html;
+		}
+		$screen = get_current_screen();
+		$active = $screen && 'flash-cache_page_flash_cache_store' === $screen->id ? ' active' : '';
+		$cart	= '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM1 2v2h2l3.6 7.6-1.4 2.4A2 2 0 0 0 7 17h12v-2H7.4l1.1-2h7.5a2 2 0 0 0 1.8-1l3.6-6.5L20.2 4H5.2L4.3 2z"/></svg>';
+		return $html . '<a class="wpm_menu_link' . $active . '" href="admin.php?page=flash_cache_store"><span class="wpm_link_icon">' . $cart . '</span> <span class="wpm_link_text">' . esc_html__('Online store', 'flash-cache') . '</span></a>';
+	}
+
+	public static function page() {
+		if (!current_user_can('manage_options')) {
+			wp_die(esc_html__('You are not allowed to do this.', 'flash-cache'));
+		}
+		$state	   = self::state();
+		$providers = self::providers();
+		$settings  = flash_cache_get_advanced_settings(true);
+		$apply	   = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_apply'), 'flash_cache_store_apply');
+		$remove	   = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_remove'), 'flash_cache_store_remove');
+
+		echo '<div class="wrap wpm_container show_menu"><div class="flash-wrap-notices"></div>' . flash_cache_get_header(__('Online store', 'flash-cache')) . '<div class="postbox"><div class="wpm_flex">';
+		echo flash_cache_get_menus();
+		echo '<div class="wpm_main"><table class="form-table">';
+
+		echo '<tr valign="top" class="wrap-row"><th scope="row">' . esc_html__('Detected', 'flash-cache') . '</th><td>';
+		if (!$providers) {
+			echo '<p>' . esc_html__('No store plugin is active.', 'flash-cache') . '</p>';
+		}
+		$stale = false;
+		foreach ($providers as $id => $provider) {
+			$applied = $state['applied'][$id] ?? null;
+			echo '<p><strong>' . esc_html($provider['label']) . '</strong> — ';
+			if ($applied) {
+				echo esc_html(sprintf(__('recommended settings applied on %s', 'flash-cache'), wp_date(get_option('date_format'), $applied['time'])));
+				$preset = self::preset($id);
+				$stale	= $stale || array_diff($preset['urls'], (array) $applied['urls']) || array_diff((array) $applied['urls'], $preset['urls']);
+			} else {
+				echo esc_html__('recommended settings not applied', 'flash-cache');
+			}
+			echo '</p>';
+		}
+		echo '<p class="description">' . esc_html__('Carts, checkouts and accounts are personal and change on every visit, so they must never be stored. Everything else in your store, such as the shop, products and categories, stays cached.', 'flash-cache') . '</p>';
+		if ($stale) {
+			echo '<p><strong>' . esc_html__('A store page changed since these settings were applied. Use “Reset to recommended” to update them.', 'flash-cache') . '</strong></p>';
+		}
+		if ($providers) {
+			echo '<p><a class="button button-primary" href="' . esc_url($apply) . '">' . esc_html($state['applied'] ? __('Reset to recommended', 'flash-cache') : __('Apply recommended settings', 'flash-cache')) . '</a> ';
+			if ($state['applied']) {
+				echo '<a class="button" href="' . esc_url($remove) . '">' . esc_html__('Remove these settings', 'flash-cache') . '</a>';
+			}
+			echo '</p>';
+		}
+		echo '</td></tr>';
+
+		if ($state['applied']) {
+			$urls = array();
+			foreach ($state['applied'] as $applied) {
+				$urls = array_merge($urls, (array) $applied['urls']);
+			}
+			echo '<tr valign="top" class="wrap-row"><th scope="row">' . esc_html__('Never cached', 'flash-cache') . '</th><td>';
+			foreach (array_unique($urls) as $url) {
+				echo '<code>' . esc_html($url) . '</code> ';
+			}
+			if ($state['pattern'] && 'flash_cache_patterns' === get_post_type($state['pattern'])) {
+				echo '<p class="description">' . sprintf(esc_html__('They live in the pattern “%s”, first in the list. You can edit it like any other pattern.', 'flash-cache'), '<a href="' . esc_url(get_edit_post_link($state['pattern'])) . '">' . esc_html(get_the_title($state['pattern'])) . '</a>') . '</p>';
+			}
+			echo '</td></tr>';
+		}
+
+		echo '<tr valign="top" class="wrap-row"><th scope="row">' . esc_html__('Visitors sent to the live site', 'flash-cache') . '</th><td>';
+		foreach ((array) $settings['dont_cache_cookie'] as $name) {
+			echo '<code>' . esc_html($name) . '</code> ';
+		}
+		echo '<p class="description">' . esc_html__('A visitor with one of these cookies, such as a cart, always gets the live page. Edit the list in Advanced options.', 'flash-cache') . '</p></td></tr>';
+
+		echo '<tr valign="top" class="wrap-row"><th scope="row">' . esc_html__('Respect no-cache requests', 'flash-cache') . '</th><td>';
+		echo !empty($settings['honor_nocache']) ? esc_html__('On: pages that ask not to be cached are not stored.', 'flash-cache') : esc_html__('Off.', 'flash-cache');
+		echo ' <a href="' . esc_url(admin_url('admin.php?page=flash_cache_advanced_setting')) . '">' . esc_html__('Change in Advanced options', 'flash-cache') . '</a></td></tr>';
+
+		echo '</table></div></div></div></div>';
+	}
+}
+
+flash_cache_store::hooks();

@@ -7,11 +7,13 @@ jQuery(document).ready(function ($) {
 	$('.reset-data-button').insertAfter('#search-submit');
 
 	hooks_cookie();
-	$("#add_new_dont_cache_cookie").click(function (e) {
-		$("#table_dont_cache_cookie").append(
-				'<tr valign="top" class="tr_item_dont_cache_cookie"><td scope="row"><input type="text" name="flash_cache_advanced[dont_cache_cookie][]" value=""/><label title="" data-id="1" class="delete"><span class="dashicons dashicons-trash"></span></label></td></tr>'
-				);
-		hooks_cookie();
+	$.each({"dont_cache_cookie": "dont_cache_cookie", "personal_cookie": "personal_cookie"}, function (key) {
+		$("#add_new_" + key).click(function (e) {
+			$("#table_" + key).append(
+					'<tr valign="top" class="tr_item_' + key + '"><td scope="row"><input type="text" name="flash_cache_advanced[' + key + '][]" value=""/><label title="" data-id="1" class="delete"><span class="dashicons dashicons-trash"></span></label></td></tr>'
+					);
+			hooks_cookie();
+		});
 	});
 
 	// Pattern editor: a post type belongs to "Single posts and pages".

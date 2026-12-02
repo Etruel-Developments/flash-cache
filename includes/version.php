@@ -56,6 +56,20 @@ class flash_cache_version {
 		if (get_option('flash_cache_updated_4_0_2') != 1) {
 			self::update_to_4_0_2();
 		}
+
+		if (get_option('flash_cache_updated_4_1') != 1) {
+			self::update_to_4_1();
+		}
+	}
+
+	/**
+	 * A store starts with an empty cache, so no personal page stays stored.
+	 */
+	private static function update_to_4_1() {
+		if (flash_cache_store::detected()) {
+			flash_cache_purge_all();
+		}
+		update_option('flash_cache_updated_4_1', 1);
 	}
 
 	/**

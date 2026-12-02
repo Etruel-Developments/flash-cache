@@ -26,6 +26,12 @@ class flash_cache_process {
 	public static $force_permalink	  = false;
 	public static $advanced_settings  = null;
 
+	/** Why the page built for this visit is served but not stored ('' when it can be stored). */
+	public static $skip_store		  = '';
+
+	/** Option with the last pages that asked not to be cached. */
+	const NOCACHE_SEEN = 'flash_cache_nocache_seen';
+
 	/** Locks held by this request, newest last: key => file handle, or true for a DB lock. */
 	private static $held_locks = array();
 
@@ -344,9 +350,15 @@ window.addEventListener("load", function () { var s = document.createElement("sc
 			$current_url = get_permalink($post->ID);
 		}
 
+		// A visit is matched on the address the visitor asked for, query string included.
+		$match_url = $current_url;
+		if (self::$template_redirect && !empty($_SERVER['QUERY_STRING'])) {
+			$match_url .= '?' . wp_unslash($_SERVER['QUERY_STRING']);
+		}
+
 		$kind = flash_cache_patterns::page_kind($current_query);
 		foreach ($patterns as $pattern) {
-			if (flash_cache_patterns::applies($pattern, $kind, $post ? $post->post_type : '', $current_url)) {
+			if (flash_cache_patterns::applies($pattern, $kind, $post ? $post->post_type : '', $match_url)) {
 				$create_cache	  = true;
 				self::$cache_type = $pattern['cache_type'];
 				break;
@@ -356,6 +368,15 @@ window.addEventListener("load", function () { var s = document.createElement("sc
 		// The first pattern that applies decides, and "Don't cache" stops here.
 		if ($create_cache && self::$cache_type === 'none') {
 			$create_cache = false;
+		}
+
+		// A visit stores nothing the page itself asked not to keep, nor a page built for one visitor.
+		if ($create_cache && self::$template_redirect) {
+			$reason = '' !== self::$skip_store ? self::$skip_store : self::nocache_reason();
+			if ('' !== $reason) {
+				self::note_nocache($match_url, $reason);
+				$create_cache = false;
+			}
 		}
 
 		// A static HTML copy is served for the bare URL, so it must come from a request without a
@@ -391,6 +412,74 @@ window.addEventListener("load", function () { var s = document.createElement("sc
 		}
 	}
 
+	/**
+	 * Why a response must not be stored, from what the page itself asks: the DONOTCACHEPAGE
+	 * constant, a Cache-Control of no-store, no-cache or private, or a cookie named in "Skip visitors
+	 * with cookies". '' when it can be stored or when "Respect no-cache requests" is off. Only cookies
+	 * of that list count: one that every page sets must not switch the cache off.
+	 */
+	public static function signal_in($cache_control, array $cookie_names) {
+		$advanced_settings = flash_cache_get_advanced_settings();
+		if (empty($advanced_settings['honor_nocache'])) {
+			return '';
+		}
+		if (preg_match('/(?:^|[\s,])(no-store|no-cache|private)(?=$|[\s,=;])/i', (string) $cache_control, $found)) {
+			return 'Cache-Control: ' . strtolower($found[1]);
+		}
+		foreach ($cookie_names as $name) {
+			foreach ($advanced_settings['dont_cache_cookie'] as $listed) {
+				if ('' !== $name && '' !== $listed && false !== strpos($name, $listed)) {
+					return 'Set-Cookie: ' . $name;
+				}
+			}
+		}
+		return '';
+	}
+
+	/** The signal of the response this request is sending. */
+	public static function nocache_reason() {
+		if (empty(flash_cache_get_advanced_settings()['honor_nocache'])) {
+			return '';
+		}
+		if (defined('DONOTCACHEPAGE') && DONOTCACHEPAGE) {
+			return 'DONOTCACHEPAGE';
+		}
+		$control = '';
+		$cookies = array();
+		foreach (headers_list() as $line) {
+			$pos = strpos($line, ':');
+			if (false === $pos) {
+				continue;
+			}
+			$name  = strtolower(substr($line, 0, $pos));
+			$value = trim(substr($line, $pos + 1));
+			if ('cache-control' === $name) {
+				$control .= ',' . $value;
+			} elseif ('set-cookie' === $name) {
+				$cookies[] = trim(substr($value, 0, (int) strpos($value, '=')));
+			}
+		}
+		return self::signal_in($control, $cookies);
+	}
+
+	/**
+	 * Remembers the last pages that asked not to be cached, for the settings screen. It writes only
+	 * when a page or its reason is new, so a busy page costs nothing after the first visit.
+	 */
+	public static function note_nocache($url, $reason) {
+		$path = (string) wp_parse_url((string) $url, PHP_URL_PATH);
+		$seen = get_option(self::NOCACHE_SEEN, array());
+		if (!is_array($seen)) {
+			$seen = array();
+		}
+		if (isset($seen[$path]) && $seen[$path]['reason'] === $reason) {
+			return;
+		}
+		unset($seen[$path]);
+		$seen[$path] = array('reason' => $reason, 'time' => time());
+		update_option(self::NOCACHE_SEEN, array_slice($seen, -10, null, true), false);
+	}
+
 	public static function process_patterns() {
 
 		if (isset($_COOKIE["flash_cache"]) || isset($_COOKIE["flash_cache_backend"])) {
@@ -416,6 +505,19 @@ window.addEventListener("load", function () { var s = document.createElement("sc
 			foreach ($advanced_settings['dont_cache_cookie'] as $key) {
 				if (strpos($cookie, $key) !== FALSE) {
 					return true;
+				}
+			}
+		}
+
+		// A page built for a visitor with one of these cookies may hold their own content: it is served, never stored.
+		self::$skip_store = '';
+		if (!empty($advanced_settings['personal_cookie'])) {
+			foreach ($_COOKIE as $cookie => $val) {
+				foreach ($advanced_settings['personal_cookie'] as $key) {
+					if ('' !== $key && strpos($cookie, $key) !== false) {
+						self::$skip_store = 'Cookie: ' . $cookie;
+						break 2;
+					}
 				}
 			}
 		}
@@ -587,6 +689,11 @@ window.addEventListener("load", function () { var s = document.createElement("sc
 		// Error pages, redirects and other non-200 responses are never stored.
 		$status = http_response_code();
 		if (false !== $status && 200 !== $status) {
+			$new_cache = false;
+		}
+		// Neither is a page that, by now, has asked not to be cached.
+		if ($new_cache && '' !== ($reason = self::nocache_reason())) {
+			self::note_nocache(self::$url_to_cache, $reason);
 			$new_cache = false;
 		}
 

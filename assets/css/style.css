@@ -250,10 +250,12 @@
 	display: flex;
 	padding-top: 25px;
 }
-.wpm_container .form-table tr #table_dont_cache_cookie tr{
+.wpm_container .form-table tr #table_dont_cache_cookie tr,
+.wpm_container .form-table tr #table_personal_cookie tr {
 	padding: 15px 0;
 }
-.wpm_container .form-table tr #table_dont_cache_cookie tr:first-child{
+.wpm_container .form-table tr #table_dont_cache_cookie tr:first-child,
+.wpm_container .form-table tr #table_personal_cookie tr:first-child {
 	padding-top: 0;
 }
 .wpm_container .form-table tr.wrap-row{
@@ -279,16 +281,21 @@
 	width: 100%;
 }
 .wpm_container .form-table#table_dont_cache_cookie tr > th,
-.wpm_container .form-table#table_dont_cache_cookie tr > td{
+.wpm_container .form-table#table_dont_cache_cookie tr > td,
+.wpm_container .form-table#table_personal_cookie tr > th,
+.wpm_container .form-table#table_personal_cookie tr > td {
 	width: 100%;
 }
-.wpm_container .form-table#table_dont_cache_cookie tr > td{
+.wpm_container .form-table#table_dont_cache_cookie tr > td,
+.wpm_container .form-table#table_personal_cookie tr > td {
 	display: flex;
 }
-.wpm_container .form-table#table_dont_cache_cookie tr > td input[type="text"]{
+.wpm_container .form-table#table_dont_cache_cookie tr > td input[type="text"],
+.wpm_container .form-table#table_personal_cookie tr > td input[type="text"] {
 	width: calc(100% - 40px);
 }
-.wpm_container .form-table#table_dont_cache_cookie tr > td .delete{
+.wpm_container .form-table#table_dont_cache_cookie tr > td .delete,
+.wpm_container .form-table#table_personal_cookie tr > td .delete {
 	display: flex;
 	align-items: center;
 	justify-content: center;
@@ -296,10 +303,12 @@
 	width: 40px;
 	margin-left: 5px;
 }
-.wpm_container .form-table#table_dont_cache_cookie tr > td .delete:before{
+.wpm_container .form-table#table_dont_cache_cookie tr > td .delete:before,
+.wpm_container .form-table#table_personal_cookie tr > td .delete:before {
 	content: '';
 }
-.wpm_container .form-table#table_dont_cache_cookie tr > td .delete .dashicons-trash{
+.wpm_container .form-table#table_dont_cache_cookie tr > td .delete .dashicons-trash,
+.wpm_container .form-table#table_personal_cookie tr > td .delete .dashicons-trash {
 	font-size: 28px;
 	width: 28px;
 	height: 28px;

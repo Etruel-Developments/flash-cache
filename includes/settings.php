@@ -102,7 +102,7 @@ class flash_cache_settings {
 		return apply_filters('flash_cache_advanced_sections', array(
 			'optimization' => array('optimize_styles', 'optimize_scripts', 'inline_scripts', 'social_scripts', 'theme_files', 'plugins_files', 'plugins_exclude', 'avoid_optimize', 'avoid_optimize_text'),
 			'updates'	   => array('process_type', 'refresh_mode', 'design_changes', 'disable_widget_cache'),
-			'advanced'	   => array('cache_dir', 'viewer_protocol_policy', 'site_type', 'ttl_default', 'dont_cache_cookie', 'lock_type'),
+			'advanced'	   => array('cache_dir', 'viewer_protocol_policy', 'site_type', 'ttl_default', 'dont_cache_cookie', 'personal_cookie', 'honor_nocache', 'lock_type'),
 		));
 	}
 
@@ -230,6 +230,8 @@ class flash_cache_settings {
 			'avoid_optimize_text'	 => '',
 			'lock_type'				 => 'file',
 			'disable_widget_cache'	 => false,
+			'honor_nocache'			 => false,
+			'personal_cookie'		 => array(),
 		);
 		$array = apply_filters('flash_cache_default_advanced_options', $array);
 		return $array;
@@ -405,6 +407,35 @@ class flash_cache_settings {
 				</div>';
 		echo '</td>
 					</tr>';
+		echo '<tr valign="top" class="wrap-row">
+					<th scope="row">' . __('Do not store pages for visitors with cookies', 'flash-cache') . '</th>
+					<td>
+						<p class="description">' . __('Visitors who send a cookie whose name contains one of these texts still get the stored page, but the page built for them is not stored, because it may hold their own content, such as a list of recently viewed products. Recommended for online stores, course, membership and booking sites.', 'flash-cache') . '</p>
+						<table class="form-table" id="table_personal_cookie">';
+		foreach ((array) $values['personal_cookie'] as $value) {
+			echo '<tr valign="top" class="tr_item_personal_cookie"><td scope="row"><input type="text" name="flash_cache_advanced[personal_cookie][]" value="' . esc_attr($value) . '"/><label title="" data-id="1" class="delete"><span class="dashicons dashicons-trash"></span></label></td></tr>';
+		}
+		echo '</table>
+						<div class="add-cookie form-table"><input type="button" id="add_new_personal_cookie" class="button" value="' . esc_attr__('Add', 'flash-cache') . '"/></div>
+					</td>
+				</tr>
+				<tr valign="top" class="wrap-row">
+					<th scope="row">' . __('Respect no-cache requests', 'flash-cache') . '</th>
+					<td>
+						<input type="hidden" name="flash_cache_advanced[honor_nocache]" value="0"/>
+						<label><input type="checkbox" name="flash_cache_advanced[honor_nocache]" value="1" ' . checked(!empty($values['honor_nocache']), true, false) . '/> ' . __('Do not store pages that ask not to be cached', 'flash-cache') . '</label>
+						<p class="description">' . __('Plugins mark pages that are personal or change on every visit, such as carts, checkouts and accounts, with a no-cache request: the DONOTCACHEPAGE constant, a Cache-Control header of no-store, no-cache or private, or a cookie from the list above. With this on, those pages are never stored. Recommended for online stores, course, membership, booking and community sites; it is on by default while WooCommerce or Easy Digital Downloads is active.', 'flash-cache') . '</p>
+						<p class="description">' . __('A plugin that sends these headers on every page leaves the cache empty: turn this off if the list below fills with ordinary pages.', 'flash-cache') . '</p>';
+		$seen = get_option(flash_cache_process::NOCACHE_SEEN, array());
+		if (!empty($values['honor_nocache']) && is_array($seen) && $seen) {
+			echo '<p><strong>' . esc_html__('Latest pages that asked not to be cached', 'flash-cache') . '</strong></p><ul style="list-style:disc;margin-left:20px">';
+			foreach (array_reverse($seen, true) as $path => $info) {
+				echo '<li><code>' . esc_html($path) . '</code> — ' . esc_html($info['reason']) . '</li>';
+			}
+			echo '</ul>';
+		}
+		echo '</td>
+				</tr>';
 		echo '<tr valign="top" class="wrap-row">
 					<th scope="row">' . __('Lock', 'flash-cache') . '</th>
 					<td>
@@ -764,6 +795,9 @@ class flash_cache_settings {
 			flash_cache_delete_dir(flash_cache_get_cache_root(), true);
 		}
 
+		foreach (array('dont_cache_cookie', 'personal_cookie') as $list) {
+			$new_options[$list] = array_values(array_unique(array_filter(array_map('trim', (array) $new_options[$list]), 'strlen')));
+		}
 		$new_options  = apply_filters('flash_cache_save_advanced_options', $new_options, $post_values);
 		$redirect_url = apply_filters('flash_cache_save_advanced_redirect_url', wp_get_referer() ?: admin_url('admin.php?page=' . self::advanced_pages()[self::requested_section()]['slug']));
 

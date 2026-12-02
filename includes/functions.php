@@ -302,8 +302,19 @@ function flash_cache_get_content($url, $args = array()) {
 
 		if (!is_wp_error($response)) {
 			if (isset($response['response']['code']) && 200 === $response['response']['code']) {
-				$data					 = wp_remote_retrieve_body($response);
-				$headers				 = wp_remote_retrieve_headers($response);
+				$data		 = wp_remote_retrieve_body($response);
+				$headers	 = wp_remote_retrieve_headers($response);
+				$cookies	 = array();
+				foreach (wp_remote_retrieve_cookies($response) as $cookie) {
+					$cookies[] = (string) $cookie->name;
+				}
+				$control = isset($headers['cache-control']) ? $headers['cache-control'] : '';
+				$reason	 = flash_cache_process::signal_in(is_array($control) ? implode(',', $control) : $control, $cookies);
+				if ('' !== $reason) {
+					// The page asked not to be cached: nothing is returned to store.
+					flash_cache_process::note_nocache($url, $reason);
+					return $return;
+				}
 				$return['response']		 = $data;
 				$return['content_type']	 = (!empty($headers['content-type']) ? $headers['content-type'] : 'text/html; charset=UTF-8');
 			} else {
