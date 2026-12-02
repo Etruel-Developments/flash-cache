@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Flash Cache 4.0.1\n"
 "Report-Msgid-Bugs-To: https://etruel.com/my-account/support/\n"
-"POT-Creation-Date: 2026-11-02 15:25+0000\n"
+"POT-Creation-Date: 2026-12-02 15:00+0000\n"
 "PO-Revision-Date: 2026-11-02 15:25+0000\n"
 "Last-Translator: Etruel Developments <translations@etruel.com>\n"
 "Language-Team: Etruel Developments <translations@etruel.com>\n"
@@ -22,16 +22,16 @@ msgstr ""
 "X-Poedit-SearchPathExcluded-1: tools\n"
 "X-Domain: flash-cache\n"
 
-#: flash_cache.php:149
+#: flash_cache.php:151
 msgid "Flash Cache works on single WordPress sites and cannot be activated on a Multisite network."
 msgstr "Flash Cache は個別の WordPress サイトで動作し、マルチサイトネットワークでは有効化できません。"
 
-#: flash_cache.php:149
+#: flash_cache.php:151
 msgid "Plugin not activated"
 msgstr "プラグインは有効化されませんでした"
 
 #: includes/about.php:31 includes/about.php:32 includes/about.php:54
-#: includes/functions.php:1145
+#: includes/functions.php:1158
 msgid "About"
 msgstr "概要"
 
@@ -47,8 +47,8 @@ msgstr "flashcache.net に接続できませんでした。しばらくしてか
 msgid "Thank you!"
 msgstr "ありがとうございます！"
 
-#: includes/about.php:77 includes/functions.php:137 includes/patterns.php:849
-#: includes/votes.php:91
+#: includes/about.php:77 includes/functions.php:137 includes/patterns.php:867
+#: includes/store.php:330 includes/votes.php:91
 msgid "You are not allowed to do this."
 msgstr "この操作を実行する権限がありません。"
 
@@ -60,22 +60,18 @@ msgstr "WordPress のためのスーパーアクセラレーター"
 msgid "Every page of your site becomes a static file that your web server sends straight to the visitor — no PHP, no WordPress, no waiting."
 msgstr "サイトのすべてのページが静的ファイルになり、ウェブサーバーが訪問者へ直接送信します。PHP も WordPress も待ち時間もありません。"
 
-#: includes/about.php:97 includes/about.php:216
-msgid "Documentation"
-msgstr "ドキュメント"
-
-#: includes/about.php:97 includes/about.php:216
-#: includes/plugin_functions.php:49
-msgid "Support"
-msgstr "サポート"
-
 #: includes/about.php:97
 msgid "★ Rate on WordPress.org"
 msgstr "★ WordPress.org で評価"
 
-#: includes/about.php:99
-msgid "Free vs Pro ★"
-msgstr "無料版と Pro ★"
+#: includes/about.php:97 includes/about.php:239
+msgid "Documentation"
+msgstr "ドキュメント"
+
+#: includes/about.php:97 includes/about.php:239
+#: includes/plugin_functions.php:49
+msgid "Support"
+msgstr "サポート"
 
 #: includes/about.php:99
 msgid "Overview"
@@ -86,8 +82,16 @@ msgid "Performance"
 msgstr "パフォーマンス"
 
 #: includes/about.php:99
+msgid "Online stores"
+msgstr ""
+
+#: includes/about.php:99
 msgid "Servers"
 msgstr "サーバー"
+
+#: includes/about.php:99
+msgid "Free vs Pro ★"
+msgstr "無料版と Pro ★"
 
 #: includes/about.php:103
 msgid "Measured, not promised"
@@ -102,24 +106,20 @@ msgid "0.85 ms"
 msgstr "0.85 ms"
 
 #: includes/about.php:106
-msgid "102 ms without cache"
-msgstr "キャッシュなしで 102 ms"
-
-#: includes/about.php:106
 msgid "to the first byte"
 msgstr "最初のバイトまで"
 
-#: includes/about.php:107
-msgid "18 without cache"
-msgstr "キャッシュなしで 18"
+#: includes/about.php:106
+msgid "102 ms without cache"
+msgstr "キャッシュなしで 102 ms"
 
 #: includes/about.php:107
 msgid "requests per second"
 msgstr "リクエスト/秒"
 
-#: includes/about.php:108
-msgid "43 KB without cache"
-msgstr "キャッシュなしで 43 KB"
+#: includes/about.php:107
+msgid "18 without cache"
+msgstr "キャッシュなしで 18"
 
 #: includes/about.php:108 includes/about.php:137
 msgid "5.8 KB"
@@ -128,6 +128,10 @@ msgstr "5.8 KB"
 #: includes/about.php:108
 msgid "sent per visit"
 msgstr "訪問ごとに送信"
+
+#: includes/about.php:108
+msgid "43 KB without cache"
+msgstr "キャッシュなしで 43 KB"
 
 #: includes/about.php:110
 msgid "Everything your cache needs"
@@ -138,12 +142,12 @@ msgid "Free and complete: Flash Cache does not hold back its core to sell an upg
 msgstr "無料で完全: Flash Cache はアップグレードを売るために中核機能を出し惜しみしません。"
 
 #: includes/about.php:113
-msgid "Served by the web server's own rules. A fresh page never starts WordPress, not even to check its age."
-msgstr "ウェブサーバー自身のルールが配信します。新しいページは WordPress を起動せず、経過時間の確認さえしません。"
-
-#: includes/about.php:113
 msgid "Truly static pages"
 msgstr "本物の静的ページ"
+
+#: includes/about.php:113
+msgid "Served by the web server's own rules. A fresh page never starts WordPress, not even to check its age."
+msgstr "ウェブサーバー自身のルールが配信します。新しいページは WordPress を起動せず、経過時間の確認さえしません。"
 
 #: includes/about.php:114
 msgid "Cache patterns"
@@ -162,12 +166,12 @@ msgid "Visitors never meet an empty cache. One refresh per page, however many ar
 msgstr "訪問者が空のキャッシュに出会うことはありません。有効期限切れの時に何人が到着しても、更新はページごとに 1 回だけです。"
 
 #: includes/about.php:116
-msgid "A background crawler warms the cache in small batches you control."
-msgstr "バックグラウンドのクローラーが、あなたが制御する小さなバッチでキャッシュを温めます。"
-
-#: includes/about.php:116
 msgid "Preload the site"
 msgstr "サイトのプリロード"
+
+#: includes/about.php:116
+msgid "A background crawler warms the cache in small batches you control."
+msgstr "バックグラウンドのクローラーが、あなたが制御する小さなバッチでキャッシュを温めます。"
 
 #: includes/about.php:117
 msgid "Lighter pages"
@@ -194,20 +198,16 @@ msgid "No drop-in files, no wp-config.php changes. Deactivate it and the rules a
 msgstr "ドロップインファイルも wp-config.php の変更もありません。無効化すればルールとキャッシュは消えます。"
 
 #: includes/about.php:120
+msgid "Made for autoblogs"
+msgstr "オートブログのために"
+
+#: includes/about.php:120
 msgid "Bulk publishing, like a WPeMatico fetch, refreshes the home page and each archive once per batch."
 msgstr "WPeMatico の取得のような一括公開では、トップページと各アーカイブをバッチごとに 1 回だけ更新します。"
 
 #: includes/about.php:120
 msgid "Let's autoblog →"
 msgstr "オートブログを始めましょう →"
-
-#: includes/about.php:120
-msgid "Made for autoblogs"
-msgstr "オートブログのために"
-
-#: includes/about.php:121
-msgid "Compare Free vs Pro →"
-msgstr "無料版と Pro を比較 →"
 
 #: includes/about.php:121
 msgid "Go further with Pro"
@@ -217,6 +217,10 @@ msgstr "Pro でさらに先へ"
 msgid "Live blocks and widgets, shared widget cache, minify, local fonts and more. Not required, but it keeps the free plugin growing."
 msgstr "ライブブロックとウィジェット、共有ウィジェットキャッシュ、ミニファイ、ローカルフォントなど。必須ではありませんが、無料プラグインの成長を支えます。"
 
+#: includes/about.php:121
+msgid "Compare Free vs Pro →"
+msgstr "無料版と Pro を比較 →"
+
 #: includes/about.php:128
 msgid "Same server, with and without Flash Cache"
 msgstr "同じサーバーで、Flash Cache あり・なし"
@@ -225,21 +229,21 @@ msgstr "同じサーバーで、Flash Cache あり・なし"
 msgid "Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, home page, ApacheBench 3,000 requests at 10 concurrent. Bars start at the same baseline."
 msgstr "Apache 2.4、WordPress 7.1、PHP 7.4 + OPcache、トップページ、ApacheBench で 3,000 リクエスト・同時 10。棒グラフは同じ基準線から始まります。"
 
-#: includes/about.php:131 includes/about.php:135
-msgid "(lower is better)"
-msgstr "(少ないほど良い)"
-
 #: includes/about.php:131
 msgid "Time to first byte"
 msgstr "最初のバイトまでの時間"
 
-#: includes/about.php:132
-msgid "102 ms"
-msgstr "102 ms"
+#: includes/about.php:131 includes/about.php:135
+msgid "(lower is better)"
+msgstr "(少ないほど良い)"
 
 #: includes/about.php:132 includes/about.php:136 includes/about.php:145
 msgid "No cache"
 msgstr "キャッシュなし"
+
+#: includes/about.php:132
+msgid "102 ms"
+msgstr "102 ms"
 
 #: includes/about.php:134
 msgid "≈120× faster"
@@ -258,12 +262,12 @@ msgid "7× lighter: optimized HTML + precompressed gzip"
 msgstr "7 倍軽量: 最適化された HTML + 事前圧縮された gzip"
 
 #: includes/about.php:139
-msgid "(higher is better)"
-msgstr "(多いほど良い)"
-
-#: includes/about.php:139
 msgid "Requests per second against other cache plugins"
 msgstr "他のキャッシュプラグインとのリクエスト/秒の比較"
+
+#: includes/about.php:139
+msgid "(higher is better)"
+msgstr "(多いほど良い)"
 
 #: includes/about.php:148
 msgid "Honest reading:"
@@ -289,15 +293,15 @@ msgstr "CSS と JavaScript のミニファイ"
 msgid "The combined files lose spaces and comments, so every visit carries fewer bytes."
 msgstr "まとめたファイルから空白とコメントが取り除かれるため、訪問ごとの転送バイト数が減ります。"
 
+#: includes/about.php:153 includes/about.php:220
+msgid "Google Fonts on your server"
+msgstr "Google Fonts を自分のサーバーに"
+
 #: includes/about.php:153
 msgid "Fewer requests to other sites and no wait for third-party hosts."
 msgstr "他のサイトへのリクエストが減り、サードパーティーのホストを待つ必要もありません。"
 
-#: includes/about.php:153 includes/about.php:197
-msgid "Google Fonts on your server"
-msgstr "Google Fonts を自分のサーバーに"
-
-#: includes/about.php:154 includes/about.php:199 includes/settings.php:480
+#: includes/about.php:154 includes/about.php:222 includes/settings.php:520
 msgid "Shared widget cache"
 msgstr "共有ウィジェットキャッシュ"
 
@@ -313,13 +317,13 @@ msgstr "キャッシュを失わないライブブロック"
 msgid "Only the marked block or widget renders on each visit, even refreshed every few minutes. The rest stays static."
 msgstr "印を付けたブロックまたはウィジェットだけが訪問ごとに描画されます。数分ごとの更新でも同様です。残りは静的なままです。"
 
+#: includes/about.php:156 includes/about.php:223
+msgid "Scripts in place, plugin by plugin"
+msgstr "スクリプトをそのまま、プラグインごとに"
+
 #: includes/about.php:156
 msgid "Keep a problematic plugin's scripts out of the combined file without giving up optimization for the rest."
 msgstr "問題のあるプラグインのスクリプトをまとめたファイルから外しても、残りの最適化は諦めずに済みます。"
-
-#: includes/about.php:156 includes/about.php:200
-msgid "Scripts in place, plugin by plugin"
-msgstr "スクリプトをそのまま、プラグインごとに"
 
 #: includes/about.php:157
 msgid "Clear or rebuild a single post"
@@ -330,184 +334,280 @@ msgid "From the posts list, and automatically when you save."
 msgstr "投稿一覧から、また保存時に自動で。"
 
 #: includes/about.php:163
+msgid "Made for online stores"
+msgstr ""
+
+#: includes/about.php:164
+msgid "WooCommerce test store with 27 products, nginx 1.26, WordPress 7.1, PHP 8.5, the shop page, ApacheBench 3,000 requests at 10 concurrent, compared with the same store without Flash Cache."
+msgstr ""
+
+#: includes/about.php:166
+msgid "shop page requests per second"
+msgstr ""
+
+#: includes/about.php:166
+msgid "50 without cache"
+msgstr ""
+
+#: includes/about.php:167
+msgid "0.44 ms"
+msgstr ""
+
+#: includes/about.php:167
+msgid "per request"
+msgstr ""
+
+#: includes/about.php:167
+msgid "99 ms without cache"
+msgstr ""
+
+#: includes/about.php:168
+msgid "1 click"
+msgstr ""
+
+#: includes/about.php:168
+msgid "to set the store up"
+msgstr ""
+
+#: includes/about.php:168
+msgid "and one to reset it"
+msgstr ""
+
+#: includes/about.php:170
+msgid "Fast shop, correct checkout"
+msgstr ""
+
+#: includes/about.php:171
+msgid "WooCommerce and Easy Digital Downloads are recognised automatically. Free and complete, like the rest of Flash Cache."
+msgstr ""
+
+#: includes/about.php:173
+msgid "Carts, checkouts and accounts stay live"
+msgstr ""
+
+#: includes/about.php:173
+msgid "Found by the page options of the store plugin and by their shortcodes or blocks, never stored, together with the add-to-cart, listener and download links."
+msgstr ""
+
+#: includes/about.php:174
+msgid "Customers with a cart see the live site"
+msgstr ""
+
+#: includes/about.php:174
+msgid "Everyone else gets the static page. A visitor who adds a product is sent to WordPress until the cart is empty again."
+msgstr ""
+
+#: includes/about.php:175
+msgid "Prices and stock stay right"
+msgstr ""
+
+#: includes/about.php:175
+msgid "When a price, stock, sale, review or download version changes, even through an import or an order, only the pages that show that product are refreshed, a few at a time on large catalogs."
+msgstr ""
+
+#: includes/about.php:176
+msgid "One-click setup"
+msgstr ""
+
+#: includes/about.php:176
+msgid "A notice offers the recommended settings and the Online store screen shows what they do. “Reset to recommended” brings them back after any change."
+msgstr ""
+
+#: includes/about.php:177
+msgid "Respects other plugins"
+msgstr ""
+
+#: includes/about.php:177
+msgid "Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not stored: ready for memberships, courses and bookings too."
+msgstr ""
+
+#: includes/about.php:180
+msgid "Review my store settings"
+msgstr ""
+
+#: includes/about.php:180
+msgid "Set up my store"
+msgstr ""
+
+#: includes/about.php:186
 msgid "Works where your site runs"
 msgstr "あなたのサイトが動く場所ならどこでも"
 
-#: includes/about.php:164
+#: includes/about.php:187
 msgid "Flash Cache writes the rules for your server and tells you whether it is running them."
 msgstr "Flash Cache はサーバー用のルールを書き込み、サーバーがそれを実行しているかをお知らせします。"
 
-#: includes/about.php:166
+#: includes/about.php:189
 msgid "Rules written to .htaccess in their own marked blocks. Zero setup."
 msgstr "ルールは .htaccess の専用のマーク付きブロックに書き込まれます。設定は不要です。"
 
-#: includes/about.php:166 includes/about.php:167
+#: includes/about.php:189 includes/about.php:190
 msgid "automatic"
 msgstr "自動"
 
-#: includes/about.php:167
+#: includes/about.php:190
 msgid "Enterprise: same .htaccess rules, same static speed."
 msgstr "Enterprise: 同じ .htaccess ルール、同じ静的速度。"
 
-#: includes/about.php:168
+#: includes/about.php:191
 msgid "Cached pages straight from disk, compressed by the server. 48,000+ req/s measured."
 msgstr "キャッシュされたページをディスクから直接配信し、サーバーが圧縮します。48,000 リクエスト/秒以上を測定。"
 
-#: includes/about.php:168
+#: includes/about.php:191
 msgid "restart once"
 msgstr "一度再起動"
 
-#: includes/about.php:169
+#: includes/about.php:192
 msgid "Copy the ready-made block into your server config and reload."
 msgstr "用意されたブロックをサーバーの設定にコピーして再読み込みします。"
 
-#: includes/about.php:169
+#: includes/about.php:192
 msgid "copy & paste"
 msgstr "コピー＆ペースト"
 
-#: includes/about.php:172
+#: includes/about.php:195
 msgid "PHP 7.2 or later · WordPress 5.9 or later · single sites · tested with WPeMatico and its add-ons."
 msgstr "PHP 7.2 以降 · WordPress 5.9 以降 · 個別のサイト · WPeMatico とそのアドオンでテスト済み。"
 
-#: includes/about.php:177
+#: includes/about.php:200
 msgid "You don't need Pro. But it helps a lot."
 msgstr "Pro は必要ありません。でも、とても助けになります。"
 
-#: includes/about.php:178
+#: includes/about.php:201
 msgid "Flash Cache is complete and free. Pro is not required to get the best of it: it adds a few extras, and every license — priced so low on purpose — pays for support and for new improvements to the free plugin."
 msgstr "Flash Cache は完全で無料です。最大限に活用するのに Pro は必須ではありません。いくつかの追加機能を備え、あえて安く設定されたライセンスは、無料プラグインのサポートと新しい改善の資金になります。"
 
-#: includes/about.php:182
+#: includes/about.php:205
 msgid "Static pages served without PHP"
 msgstr "PHP を使わずに配信される静的ページ"
 
-#: includes/about.php:183
+#: includes/about.php:206
 msgid "Cache patterns, lifetimes and PHP mode for query strings"
 msgstr "キャッシュパターン、有効期間、クエリー文字列向けの PHP モード"
 
-#: includes/about.php:184
+#: includes/about.php:207
 msgid "Background refresh, preload and instant purge"
 msgstr "バックグラウンド更新、プリロード、即時のキャッシュ削除"
 
-#: includes/about.php:185
+#: includes/about.php:208
 msgid "Combined styles and scripts, gzip"
 msgstr "まとめたスタイルとスクリプト、gzip"
 
-#: includes/about.php:186
+#: includes/about.php:209
 msgid "Apache, LiteSpeed, OpenLiteSpeed and nginx"
 msgstr "Apache、LiteSpeed、OpenLiteSpeed、nginx"
 
-#: includes/about.php:187
+#: includes/about.php:210
 msgid "Pages with query strings cached, without tracking-parameter duplicates"
 msgstr "クエリー文字列付きのページもキャッシュ。トラッキングパラメータによる重複なし"
 
-#: includes/about.php:188
+#: includes/about.php:211
 msgid "Cache refreshed by itself when you publish, comment or change widgets, menus and themes"
 msgstr "公開、コメント、ウィジェット・メニュー・テーマの変更時に、キャッシュが自動で更新されます"
 
-#: includes/about.php:189
+#: includes/about.php:212
 msgid "Only one refresh per page at a time, so visitors never meet an empty cache"
 msgstr "ページごとの更新は同時に 1 回だけなので、訪問者が空のキャッシュに出会うことはありません"
 
-#: includes/about.php:190
+#: includes/about.php:213
 msgid "Browser cache time of your choice"
 msgstr "ブラウザーのキャッシュ期間を自由に設定"
 
-#: includes/about.php:191
+#: includes/about.php:214
 msgid "Live cache statistics and server-rules status"
 msgstr "ライブのキャッシュ統計とサーバールールの状態"
 
-#: includes/about.php:192
+#: includes/about.php:215
 msgid "View all free features"
 msgstr "無料の機能をすべて表示"
 
-#: includes/about.php:194
+#: includes/about.php:217
 msgid "Go PRO"
 msgstr "PRO にする"
 
-#: includes/about.php:196
+#: includes/about.php:219
 msgid "Minify CSS and JS"
 msgstr "CSS と JS のミニファイ"
 
-#: includes/about.php:196
+#: includes/about.php:219
 msgid "The combined files lose spaces and comments, so they weigh less."
 msgstr "まとめたファイルから空白とコメントが取り除かれるため、サイズが小さくなります。"
 
-#: includes/about.php:197
+#: includes/about.php:220
 msgid "Pages make fewer requests to other sites."
 msgstr "ページから他のサイトへのリクエストが減ります。"
 
-#: includes/about.php:198
-msgid "Render a block or legacy widget live on every visit while the page stays cached."
-msgstr "ページがキャッシュされたままでも、ブロックやレガシーウィジェットを訪問ごとにライブで描画します。"
-
-#: includes/about.php:198
+#: includes/about.php:221
 msgid "Widgets and blocks without cache"
 msgstr "キャッシュなしのウィジェットとブロック"
 
-#: includes/about.php:199
+#: includes/about.php:221
+msgid "Render a block or legacy widget live on every visit while the page stays cached."
+msgstr "ページがキャッシュされたままでも、ブロックやレガシーウィジェットを訪問ごとにライブで描画します。"
+
+#: includes/about.php:222
 msgid "Widgets built once and shared by every page; updating them never empties the cache."
 msgstr "ウィジェットは一度だけ作成されてすべてのページで共有されます。更新してもキャッシュは空になりません。"
 
-#: includes/about.php:200
+#: includes/about.php:223
 msgid "Leave chosen plugins' scripts where they are."
 msgstr "選んだプラグインのスクリプトをそのままにします。"
 
-#: includes/about.php:201
-msgid "Clear a single post's cache from the posts list, and rebuild it when you save."
-msgstr "投稿一覧から個別投稿のキャッシュを空にし、保存時に再構築します。"
-
-#: includes/about.php:201
+#: includes/about.php:224
 msgid "Per-post tools"
 msgstr "投稿ごとのツール"
 
-#: includes/about.php:202
-msgid "One-click updates and license support."
-msgstr "ワンクリック更新とライセンスサポート。"
+#: includes/about.php:224
+msgid "Clear a single post's cache from the posts list, and rebuild it when you save."
+msgstr "投稿一覧から個別投稿のキャッシュを空にし、保存時に再構築します。"
 
-#: includes/about.php:202
+#: includes/about.php:225
 msgid "Updates and support"
 msgstr "更新とサポート"
 
-#: includes/about.php:206
+#: includes/about.php:225
+msgid "One-click updates and license support."
+msgstr "ワンクリック更新とライセンスサポート。"
+
+#: includes/about.php:229
 msgid "Thank you for supporting Flash Cache"
 msgstr "Flash Cache を支援していただきありがとうございます"
 
-#: includes/about.php:206
+#: includes/about.php:229
 msgid "Your license funds support and new improvements for the free plugin."
 msgstr "あなたのライセンスは、無料プラグインのサポートと新しい改善の資金になります。"
 
-#: includes/about.php:207
+#: includes/about.php:230
 msgid "Manage your license"
 msgstr "ライセンスを管理"
 
-#: includes/about.php:209
-msgid "Every Pro license funds the free plugin's development. Pick the plan that fits your sites."
-msgstr "Pro ライセンスはすべて、無料プラグインの開発資金になります。サイトに合ったプランをお選びください。"
-
-#: includes/about.php:209
+#: includes/about.php:232
 msgid "Support Flash Cache and unlock the extras"
 msgstr "Flash Cache を支援して追加機能を解放"
 
-#: includes/about.php:210
+#: includes/about.php:232
+msgid "Every Pro license funds the free plugin's development. Pick the plan that fits your sites."
+msgstr "Pro ライセンスはすべて、無料プラグインの開発資金になります。サイトに合ったプランをお選びください。"
+
+#: includes/about.php:233
 msgid "Get Flash Cache Pro →"
 msgstr "Flash Cache Pro を入手 →"
 
-#: includes/about.php:210
+#: includes/about.php:233
 msgid "Secure checkout at etruel.com"
 msgstr "etruel.com で安全に購入手続き"
 
 #. translators: %s: Flash Cache version.
-#: includes/about.php:216
+#: includes/about.php:239
 #, php-format
 msgid "Flash Cache %s by"
 msgstr "Flash Cache %s 作者:"
 
-#: includes/about.php:216
+#: includes/about.php:239
 msgid "Translate"
 msgstr "翻訳"
 
-#: includes/about.php:216
+#: includes/about.php:239
 msgid "★★★★★ Leave a review"
 msgstr "★★★★★ レビューを書く"
 
@@ -541,339 +641,357 @@ msgstr "キャッシュを削除"
 msgid "Delete cache of the current page"
 msgstr "現在のページのキャッシュを削除"
 
-#: includes/functions.php:1111
+#: includes/functions.php:1124
 msgid "Hide/Show menu."
 msgstr "メニューを表示/非表示。"
 
-#: includes/functions.php:1111
+#: includes/functions.php:1124
 msgid "MENU"
 msgstr "メニュー"
 
-#: includes/functions.php:1112 includes/settings.php:134
+#: includes/functions.php:1125 includes/settings.php:134
 msgid "General Settings"
 msgstr "一般設定"
 
-#: includes/functions.php:1113 includes/settings.php:91
-#: includes/settings.php:308
+#: includes/functions.php:1126 includes/settings.php:91
+#: includes/settings.php:311
 msgid "Cache updates"
 msgstr "キャッシュ更新"
 
-#: includes/functions.php:1114 includes/settings.php:92
-#: includes/settings.php:309
+#: includes/functions.php:1127 includes/settings.php:92
+#: includes/settings.php:312
 msgid "Advanced options"
 msgstr "詳細設定"
 
-#: includes/functions.php:1115 includes/settings.php:93
-#: includes/settings.php:307
+#: includes/functions.php:1128 includes/settings.php:93
+#: includes/settings.php:310
 msgid "Optimization"
 msgstr "最適化"
 
-#: includes/functions.php:1116 includes/patterns.php:198
-#: includes/patterns.php:209 includes/patterns.php:279
-#: includes/patterns.php:280
+#: includes/functions.php:1129 includes/patterns.php:204
+#: includes/patterns.php:215 includes/patterns.php:285
+#: includes/patterns.php:286
 msgid "Patterns"
 msgstr "パターン"
 
-#: includes/functions.php:1117 includes/patterns.php:201
+#: includes/functions.php:1130 includes/patterns.php:207
 msgid "Add New Pattern"
 msgstr "新しいパターンを追加"
 
-#: includes/functions.php:1118 includes/preload.php:246
+#: includes/functions.php:1131 includes/preload.php:246
 #: includes/preload.php:247 includes/preload.php:298
 msgid "Preload"
 msgstr "プリロード"
 
-#: includes/functions.php:1137
+#: includes/functions.php:1150
 msgid "Flash Cache official site"
 msgstr "Flash Cache 公式サイト"
 
-#: includes/functions.php:1147
+#: includes/functions.php:1160
 msgid "Go Pro"
 msgstr "Pro にする"
 
-#: includes/functions.php:1186
+#: includes/functions.php:1199
 msgid "Cache files have been removed to fit the new permalinks structure."
 msgstr "新しいパーマリンク構造に合わせて、キャッシュファイルを削除しました。"
 
-#: includes/patterns.php:199
+#: includes/patterns.php:205
 msgid "Pattern"
 msgstr "パターン"
 
-#: includes/patterns.php:200
+#: includes/patterns.php:206
 msgid "Add New"
 msgstr "新規追加"
 
-#: includes/patterns.php:202
+#: includes/patterns.php:208
 msgid "Edit Pattern"
 msgstr "パターンを編集"
 
-#: includes/patterns.php:203
+#: includes/patterns.php:209
 msgid "New Pattern"
 msgstr "新規パターン"
 
-#: includes/patterns.php:204
+#: includes/patterns.php:210
 msgid "View Pattern"
 msgstr "パターンを表示"
 
-#: includes/patterns.php:205
+#: includes/patterns.php:211
 msgid "Search Patterns"
 msgstr "パターンを検索"
 
-#: includes/patterns.php:206
+#: includes/patterns.php:212
 msgid "No Patterns found"
 msgstr "パターンが見つかりません"
 
-#: includes/patterns.php:207
+#: includes/patterns.php:213
 msgid "No Patterns found in Trash"
 msgstr "ゴミ箱にパターンが見つかりません"
 
-#: includes/patterns.php:208
+#: includes/patterns.php:214
 msgid "Parent Pattern:"
 msgstr "親パターン:"
 
-#: includes/patterns.php:264 includes/settings.php:48
+#: includes/patterns.php:270 includes/settings.php:48
 msgid "Changing this option clears the whole cache. Continue?"
 msgstr "このオプションを変更すると、キャッシュ全体が空になります。続行しますか？"
 
-#: includes/patterns.php:265 includes/settings.php:49
+#: includes/patterns.php:271 includes/settings.php:49
 msgid "Restore the default settings?"
 msgstr "初期設定に戻しますか？"
 
-#: includes/patterns.php:288 includes/patterns.php:289
+#: includes/patterns.php:294 includes/patterns.php:295
 msgid "Add New Patterns"
 msgstr "新しいパターンを追加"
 
-#: includes/patterns.php:332
+#: includes/patterns.php:338
 msgid "Pattern Data"
 msgstr "パターンのデータ"
 
-#: includes/patterns.php:350
+#: includes/patterns.php:356
 msgid "This is the fallback pattern: it is always last in the list, so it caches every page that no other pattern takes."
 msgstr "これはフォールバックパターンです。常にリストの最後にあり、他のどのパターンも受け持たないページをすべてキャッシュします。"
 
-#: includes/patterns.php:355
+#: includes/patterns.php:361
 msgid "Page types"
 msgstr "ページタイプ"
 
-#: includes/patterns.php:359
+#: includes/patterns.php:365
 msgid "The kinds of pages this pattern applies to; unchecked types are left to the other patterns. Each page follows the first pattern in the Patterns list that applies to it, and the Default pattern is always last."
 msgstr "このパターンが適用されるページの種類。チェックしていないタイプは他のパターンに任されます。各ページは、パターン一覧のうち自分に当てはまる最初のパターンに従い、デフォルトパターンは常に最後です。"
 
-#: includes/patterns.php:361
+#: includes/patterns.php:367
 msgid "Single posts and pages"
 msgstr "個別投稿と固定ページ"
 
-#: includes/patterns.php:380
+#: includes/patterns.php:386
 msgid "With no post type selected, every post type is included."
 msgstr "投稿タイプを選択しない場合、すべての投稿タイプが含まれます。"
 
-#: includes/patterns.php:382
+#: includes/patterns.php:388
 msgid "Cache the post when it is published or updated"
 msgstr "投稿が公開または更新されたときにキャッシュする"
 
-#: includes/patterns.php:384
+#: includes/patterns.php:390
 msgid "Refresh the home page when a post is published or updated"
 msgstr "投稿が公開または更新されたときにトップページを更新する"
 
-#: includes/patterns.php:386
+#: includes/patterns.php:392
 msgid "Refresh the first page of its categories and tags"
 msgstr "そのカテゴリーとタグの最初のページを更新する"
 
-#: includes/patterns.php:388
+#: includes/patterns.php:394
 msgid "Refresh the post when a comment is approved"
 msgstr "コメントが承認されたときに投稿を更新する"
 
-#: includes/patterns.php:394
+#: includes/patterns.php:400
 msgid "Front page (is_front_page)"
 msgstr "フロントページ (is_front_page)"
 
-#: includes/patterns.php:397
+#: includes/patterns.php:403
 msgid "Posts page (is_home)"
 msgstr "投稿ページ (is_home)"
 
-#: includes/patterns.php:398
+#: includes/patterns.php:404
 msgid "The list of latest posts when the front page is a static page."
 msgstr "フロントページが固定ページのときの最新投稿の一覧。"
 
-#: includes/patterns.php:401
+#: includes/patterns.php:407
 msgid "Categories (is_category)"
 msgstr "カテゴリー (is_category)"
 
-#: includes/patterns.php:404
+#: includes/patterns.php:410
 msgid "Tags (is_tag)"
 msgstr "タグ (is_tag)"
 
-#: includes/patterns.php:407
+#: includes/patterns.php:413
 msgid "Author pages (is_author)"
 msgstr "投稿者ページ (is_author)"
 
-#: includes/patterns.php:410
+#: includes/patterns.php:416
 msgid "Other archives (is_archive)"
 msgstr "その他のアーカイブ (is_archive)"
 
-#: includes/patterns.php:411
+#: includes/patterns.php:417
 msgid "Date archives, custom taxonomies and post type archives."
 msgstr "日付アーカイブ、カスタムタクソノミー、投稿タイプアーカイブ。"
 
-#: includes/patterns.php:414
+#: includes/patterns.php:420
 msgid "Feeds (is_feed)"
 msgstr "フィード (is_feed)"
 
-#: includes/patterns.php:417
+#: includes/patterns.php:423
 msgid "Search results (is_search)"
 msgstr "検索結果 (is_search)"
 
-#: includes/patterns.php:426
+#: includes/patterns.php:433
 msgid "URL must contain"
 msgstr "URL に含める必要があるもの"
 
-#: includes/patterns.php:429
-msgid "Only pages whose URL contains every one of these texts use this pattern."
-msgstr "URL にこれらのテキストをすべて含むページだけがこのパターンを使います。"
+#: includes/patterns.php:437
+msgid "Any of these texts"
+msgstr ""
 
-#: includes/patterns.php:430 includes/patterns.php:438
+#: includes/patterns.php:438
+msgid "All of these texts"
+msgstr ""
+
+#: includes/patterns.php:440
+msgid "Only pages whose URL contains these texts use this pattern. The URL includes its query string, for example “add-to-cart=”."
+msgstr ""
+
+#: includes/patterns.php:441 includes/patterns.php:449
 msgid "One text per line."
 msgstr "1 行に 1 つのテキスト。"
 
-#: includes/patterns.php:434
+#: includes/patterns.php:445
 msgid "URL should not contain"
 msgstr "URL に含めないもの"
 
-#: includes/patterns.php:437
+#: includes/patterns.php:448
 msgid "Pages whose URL contains any of these texts skip this pattern, for example “login”."
 msgstr "URL にこれらのテキストのいずれかを含むページは、このパターンをスキップします。例: “login”。"
 
-#: includes/patterns.php:445
+#: includes/patterns.php:456
 msgid "Cache type"
 msgstr "キャッシュタイプ"
 
-#: includes/patterns.php:451
+#: includes/patterns.php:462
 msgid "Static HTML (fastest)"
 msgstr "静的 HTML (最速)"
 
-#: includes/patterns.php:452
+#: includes/patterns.php:463
 msgid "The web server delivers the stored page without running PHP. Pages with a query string are not served from this cache."
 msgstr "ウェブサーバーは PHP を実行せずに保存済みのページを配信します。クエリー文字列付きのページはこのキャッシュからは配信されません。"
 
-#: includes/patterns.php:459
+#: includes/patterns.php:470
 msgid "PHP (pages with query strings)"
 msgstr "PHP (クエリー文字列付きのページ)"
 
-#: includes/patterns.php:460
+#: includes/patterns.php:471
 msgid "A small PHP file keeps one copy per query string, which suits searches and feeds. A bit slower than static HTML; form submissions always reach WordPress."
 msgstr "小さな PHP ファイルがクエリー文字列ごとに 1 つのコピーを保持します。検索やフィードに適しています。静的 HTML よりやや遅くなります。フォーム送信は常に WordPress に届きます。"
 
-#: includes/patterns.php:467 includes/patterns.php:766
+#: includes/patterns.php:478 includes/patterns.php:781
 msgid "Don't cache"
 msgstr "キャッシュしない"
 
-#: includes/patterns.php:468
+#: includes/patterns.php:479
 msgid "The pages this pattern applies to are always served live by WordPress. Place it above the patterns it must override."
 msgstr "このパターンが適用されるページは、常に WordPress がライブで配信します。上書きしたいパターンより上に置いてください。"
 
-#: includes/patterns.php:477
+#: includes/patterns.php:488
 msgid "Refresh after"
 msgstr "更新までの時間"
 
-#: includes/patterns.php:480
+#: includes/patterns.php:491
 msgid "Seconds a cached page is served before a visit asks for a fresh copy. 86400 is one day."
 msgstr "訪問が新しいコピーを要求するまで、キャッシュされたページを配信する秒数。86400 は 1 日です。"
 
-#: includes/patterns.php:484
+#: includes/patterns.php:495
 msgid "Preload refresh after"
 msgstr "プリロード更新までの時間"
 
-#: includes/patterns.php:487
+#: includes/patterns.php:498
 msgid "Seconds before the preload rebuilds a cached page. With “Refresh expired pages: from the preload only”, the preload uses “Refresh after” instead."
 msgstr "プリロードがキャッシュ済みページを再構築するまでの秒数。「期限切れページの更新: プリロードのみ」の場合、プリロードは代わりに「更新までの時間」を使います。"
 
-#: includes/patterns.php:747
+#: includes/patterns.php:762
 msgid "Order"
 msgstr "並び順"
 
-#: includes/patterns.php:749
+#: includes/patterns.php:764
 msgid "Applies to"
 msgstr "適用先"
 
-#: includes/patterns.php:750
+#: includes/patterns.php:765
 msgid "Cache"
 msgstr "キャッシュ"
 
-#: includes/patterns.php:758
+#: includes/patterns.php:773
 msgid "Always last"
 msgstr "常に最後"
 
-#: includes/patterns.php:758
+#: includes/patterns.php:773
 msgid "Drag to change the order"
 msgstr "ドラッグして順序を変更"
 
-#: includes/patterns.php:762
+#: includes/patterns.php:777
 msgid "Fallback: always last, it caches every page no other pattern takes."
 msgstr "フォールバック: 常に最後で、他のどのパターンも受け持たないページをすべてキャッシュします。"
 
 #. translators: 1: Cache type (HTML or PHP), 2: Time span such as "1 day".
-#: includes/patterns.php:769
+#: includes/patterns.php:784
 #, php-format
 msgid "%1$s, refresh after %2$s"
 msgstr "%1$s、%2$s 後に更新"
 
-#: includes/patterns.php:782
+#: includes/patterns.php:797
 msgid "All post types"
 msgstr "すべての投稿タイプ"
 
-#: includes/patterns.php:785
+#: includes/patterns.php:800
 msgid "Front page"
 msgstr "フロントページ"
 
-#: includes/patterns.php:786
+#: includes/patterns.php:801
 msgid "Posts page"
 msgstr "投稿ページ"
 
-#: includes/patterns.php:787
+#: includes/patterns.php:802
 msgid "Archives"
 msgstr "アーカイブ"
 
-#: includes/patterns.php:788
+#: includes/patterns.php:803
 msgid "Tags"
 msgstr "タグ"
 
-#: includes/patterns.php:789
+#: includes/patterns.php:804
 msgid "Categories"
 msgstr "カテゴリー"
 
-#: includes/patterns.php:790
+#: includes/patterns.php:805
 msgid "Feeds"
 msgstr "フィード"
 
-#: includes/patterns.php:791
+#: includes/patterns.php:806
 msgid "Search"
 msgstr "検索"
 
-#: includes/patterns.php:792
+#: includes/patterns.php:807
 msgid "Authors"
 msgstr "投稿者"
 
-#: includes/patterns.php:799
+#: includes/patterns.php:814
 msgid "No page types"
 msgstr "ページタイプなし"
 
-#: includes/patterns.php:801
+#: includes/patterns.php:816
 #, php-format
 msgid "URL contains: %s"
 msgstr "URL に含む: %s"
 
-#: includes/patterns.php:801
+#: includes/patterns.php:816
 #, php-format
 msgid "URL does not contain: %s"
 msgstr "URL に含まない: %s"
 
-#: includes/patterns.php:891 includes/preload.php:446 includes/settings.php:808
-#: includes/settings.php:828
+#: includes/patterns.php:820
+#, php-format
+msgid "URL contains any of: %s"
+msgstr ""
+
+#: includes/patterns.php:820
+#, php-format
+msgid "URL contains all of: %s"
+msgstr ""
+
+#: includes/patterns.php:909 includes/preload.php:446 includes/settings.php:854
+#: includes/settings.php:874
 msgid "Defaults have been restored."
 msgstr "初期設定に戻しました。"
 
-#: includes/patterns.php:902 includes/preload.php:403 includes/settings.php:188
-#: includes/settings.php:327 includes/settings.php:335
+#: includes/patterns.php:920 includes/preload.php:403 includes/settings.php:188
+#: includes/settings.php:330 includes/settings.php:338
 msgid "Reset to default"
 msgstr "初期設定にリセット"
 
@@ -939,17 +1057,17 @@ msgstr "プリロードを有効化"
 
 #: includes/preload.php:342 includes/preload.php:356 includes/preload.php:385
 #: includes/settings.php:147 includes/settings.php:152
-#: includes/settings.php:503 includes/settings.php:524
-#: includes/settings.php:543 includes/settings.php:558
-#: includes/settings.php:573 includes/settings.php:590
+#: includes/settings.php:543 includes/settings.php:564
+#: includes/settings.php:583 includes/settings.php:598
+#: includes/settings.php:613 includes/settings.php:630
 msgid "Off"
 msgstr "オフ"
 
 #: includes/preload.php:344 includes/preload.php:358 includes/preload.php:387
 #: includes/settings.php:149 includes/settings.php:154
-#: includes/settings.php:505 includes/settings.php:526
-#: includes/settings.php:545 includes/settings.php:560
-#: includes/settings.php:575 includes/settings.php:592
+#: includes/settings.php:545 includes/settings.php:566
+#: includes/settings.php:585 includes/settings.php:600
+#: includes/settings.php:615 includes/settings.php:632
 msgid "On"
 msgstr "オン"
 
@@ -985,7 +1103,7 @@ msgstr "1 周したら停止"
 msgid "Preload turns itself off once every page has been processed. Leave it off to keep preloading continuously."
 msgstr "すべてのページを処理するとプリロードは自動でオフになります。継続的にプリロードするにはオフのままにしてください。"
 
-#: includes/preload.php:424 includes/settings.php:719 includes/settings.php:774
+#: includes/preload.php:424 includes/settings.php:759 includes/settings.php:820
 msgid "Settings updated"
 msgstr "設定を更新しました"
 
@@ -1033,382 +1151,426 @@ msgstr "ブログまたはビジネス"
 msgid "Static site"
 msgstr "静的サイト"
 
-#: includes/settings.php:247
+#: includes/settings.php:250
 msgid "Patterns Settings"
 msgstr "パターン設定"
 
-#: includes/settings.php:346
+#: includes/settings.php:349
 msgid "Cache folder"
 msgstr "キャッシュフォルダー"
 
-#: includes/settings.php:350
+#: includes/settings.php:353
 msgid "Where cached pages and combined files are stored, relative to the path shown. It must be a folder of its own, outside the WordPress folders."
 msgstr "キャッシュされたページとまとめたファイルの保存先。表示されているパスからの相対位置です。WordPress のフォルダー以外の、専用のフォルダーである必要があります。"
 
-#: includes/settings.php:354
+#: includes/settings.php:357
 msgid "HTTPS"
 msgstr "HTTPS"
 
-#: includes/settings.php:359
+#: includes/settings.php:362
 msgid "Serve HTTP and HTTPS"
 msgstr "HTTP と HTTPS の両方を配信"
 
-#: includes/settings.php:360
+#: includes/settings.php:363
 msgid "Cached pages are served on both protocols."
 msgstr "キャッシュされたページは両方のプロトコルで配信されます。"
 
-#: includes/settings.php:363
+#: includes/settings.php:366
 msgid "Redirect HTTP to HTTPS"
 msgstr "HTTP を HTTPS にリダイレクト"
 
-#: includes/settings.php:364
+#: includes/settings.php:367
 msgid "Visitors arriving over HTTP are redirected to HTTPS, and browsers are told to keep using HTTPS for a day (Strict-Transport-Security header)."
 msgstr "HTTP で来た訪問者は HTTPS にリダイレクトされ、ブラウザーには 1 日のあいだ HTTPS を使い続けるよう伝えられます (Strict-Transport-Security ヘッダー)。"
 
-#: includes/settings.php:368
+#: includes/settings.php:371
 msgid "This admin page is open over HTTP, so cached pages are served as the site is reached. The option to redirect visitors to HTTPS appears here when the admin is opened over HTTPS."
 msgstr "この管理ページは HTTP で開かれているため、キャッシュされたページはサイトにアクセスされた方法のまま配信されます。管理画面を HTTPS で開くと、訪問者を HTTPS にリダイレクトするオプションがここに表示されます。"
 
-#: includes/settings.php:378
+#: includes/settings.php:381
 msgid "Browser cache time"
 msgstr "ブラウザーキャッシュ期間"
 
-#: includes/settings.php:382
+#: includes/settings.php:385
 msgid "Seconds a browser may keep a cached page before asking for it again, sent in the Cache-Control header. Choosing a kind of site fills in its usual time, which you can change. News site also makes browsers check the front page, categories, tags, authors and feeds on every visit, so new posts show at once. 300 is five minutes and 86400 is one day."
 msgstr "ブラウザーがキャッシュ済みページを再要求せずに保持できる秒数。Cache-Control ヘッダーで送信されます。サイトの種類を選ぶと通常の時間が入力され、変更もできます。「ニュースサイト」では、新しい投稿がすぐに表示されるよう、フロントページ、カテゴリー、タグ、投稿者、フィードも訪問のたびにブラウザーが確認します。300 は 5 分、86400 は 1 日です。"
 
-#: includes/settings.php:387
+#: includes/settings.php:390
 msgid "Skip visitors with cookies"
 msgstr "Cookie を持つ訪問者をスキップ"
 
-#: includes/settings.php:392
+#: includes/settings.php:395
 msgid "Visitors who send a cookie whose name contains one of these texts always get the live page. Logged-in users, commenters and visitors of password-protected posts are listed by default."
 msgstr "名前にこれらのテキストのいずれかを含む Cookie を送る訪問者には、常にライブのページが表示されます。ログイン中のユーザー、コメント投稿者、パスワード保護された投稿の訪問者は初期設定で含まれています。"
 
-#: includes/settings.php:404
+#: includes/settings.php:407 includes/settings.php:420
 msgid "Add"
 msgstr "追加"
 
-#: includes/settings.php:409
+#: includes/settings.php:412
+msgid "Do not store pages for visitors with cookies"
+msgstr ""
+
+#: includes/settings.php:414
+msgid "Visitors who send a cookie whose name contains one of these texts still get the stored page, but the page built for them is not stored, because it may hold their own content, such as a list of recently viewed products. Recommended for online stores, course, membership and booking sites."
+msgstr ""
+
+#: includes/settings.php:424 includes/store.php:393
+msgid "Respect no-cache requests"
+msgstr ""
+
+#: includes/settings.php:427
+msgid "Do not store pages that ask not to be cached"
+msgstr ""
+
+#: includes/settings.php:428
+msgid "Plugins mark pages that are personal or change on every visit, such as carts, checkouts and accounts, with a no-cache request: the DONOTCACHEPAGE constant, a Cache-Control header of no-store, no-cache or private, or a cookie from the list above. With this on, those pages are never stored. Recommended for online stores, course, membership, booking and community sites; it is on by default while WooCommerce or Easy Digital Downloads is active."
+msgstr ""
+
+#: includes/settings.php:429
+msgid "A plugin that sends these headers on every page leaves the cache empty: turn this off if the list below fills with ordinary pages."
+msgstr ""
+
+#: includes/settings.php:432
+msgid "Latest pages that asked not to be cached"
+msgstr ""
+
+#: includes/settings.php:441
 msgid "Lock"
 msgstr "ロック"
 
-#: includes/settings.php:411
+#: includes/settings.php:443
 msgid "Files (Recommended)"
 msgstr "ファイル (推奨)"
 
-#: includes/settings.php:412
+#: includes/settings.php:444
 msgid "A lock file per page keeps two visitors from building the same page at the same time."
 msgstr "ページごとのロックファイルが、2 人の訪問者が同時に同じページを構築するのを防ぎます。"
 
-#: includes/settings.php:414
+#: includes/settings.php:446
 msgid "Database"
 msgstr "データベース"
 
-#: includes/settings.php:415
+#: includes/settings.php:447
 msgid "A MySQL lock does the same. Useful when several servers share the database but not the disk."
 msgstr "MySQL のロックでも同じことができます。複数のサーバーがデータベースは共有してもディスクは共有しない場合に便利です。"
 
-#: includes/settings.php:423
+#: includes/settings.php:455
 msgid "Cache creation"
 msgstr "キャッシュの作成"
 
-#: includes/settings.php:425
+#: includes/settings.php:457
 msgid "Capture the visited page (Recommended)"
 msgstr "訪問されたページを取得 (推奨)"
 
-#: includes/settings.php:425
+#: includes/settings.php:457
 msgid "The page a visitor receives is stored as it is sent; later refreshes request the page again in the background."
 msgstr "訪問者が受け取ったページは送信されたままの状態で保存されます。以降の更新では、バックグラウンドでページを再度要求します。"
 
-#: includes/settings.php:427
+#: includes/settings.php:459
 msgid "Request the page separately"
 msgstr "ページを別途要求"
 
-#: includes/settings.php:428
+#: includes/settings.php:460
 msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
 msgstr "各ページを独自のリクエストで取得します。遅くなります。他のプラグインが出力バッファリングと競合する場合に使用してください。"
 
-#: includes/settings.php:433
+#: includes/settings.php:465
 msgid "Refresh expired pages"
 msgstr "期限切れページの更新"
 
-#: includes/settings.php:435
+#: includes/settings.php:467
 msgid "On visits (Recommended)"
 msgstr "訪問時 (推奨)"
 
-#: includes/settings.php:436
+#: includes/settings.php:468
 msgid "A visit to a page whose “Refresh after” time has passed asks the server to rebuild it in the background. Fresh pages make no extra request."
 msgstr "「更新までの時間」が過ぎたページへの訪問は、サーバーにバックグラウンドでの再構築を要求します。新しいページは追加のリクエストを行いません。"
 
-#: includes/settings.php:438
+#: includes/settings.php:470
 msgid "From the preload only"
 msgstr "プリロードのみ"
 
-#: includes/settings.php:439
+#: includes/settings.php:471
 msgid "Cached pages carry no refresh script. Expired pages are rebuilt by the Preload process, so keep it enabled."
 msgstr "キャッシュされたページには更新スクリプトが含まれません。期限切れのページはプリロード処理が再構築するので、有効にしておいてください。"
 
-#: includes/settings.php:446
+#: includes/settings.php:478
 #, php-format
 msgid "This site has %s published post, so its cache is refreshed gradually."
 msgid_plural "This site has %s published posts, so its cache is refreshed gradually."
 msgstr[0] "このサイトには公開済みの投稿が %s 件あるため、キャッシュは段階的に更新されます。"
 
-#: includes/settings.php:447
+#: includes/settings.php:479
 #, php-format
 msgid "This site has %s published post, so its whole cache is deleted."
 msgid_plural "This site has %s published posts, so its whole cache is deleted."
 msgstr[0] "このサイトには公開済みの投稿が %s 件あるため、キャッシュ全体が削除されます。"
 
-#: includes/settings.php:449
+#: includes/settings.php:481
 msgid "After design changes"
 msgstr "デザイン変更後"
 
-#: includes/settings.php:451
+#: includes/settings.php:483
 msgid "Automatic (Recommended)"
 msgstr "自動 (推奨)"
 
-#: includes/settings.php:452
+#: includes/settings.php:484
 #, php-format
 msgid "Deletes the whole cache on sites with up to %s published posts and refreshes it gradually on larger ones."
 msgstr "公開済みの投稿が最大 %s 件のサイトではキャッシュ全体を削除し、それより大きなサイトでは段階的に更新します。"
 
-#: includes/settings.php:455
+#: includes/settings.php:487
 msgid "Delete the whole cache"
 msgstr "キャッシュ全体を削除"
 
-#: includes/settings.php:456
+#: includes/settings.php:488
 msgid "Pages are cached again as they are visited or preloaded. Best for small and medium sites."
 msgstr "ページは、訪問またはプリロードされるとふたたびキャッシュされます。小規模から中規模のサイトに最適です。"
 
-#: includes/settings.php:458
+#: includes/settings.php:490
 msgid "Refresh gradually"
 msgstr "段階的に更新"
 
-#: includes/settings.php:459
+#: includes/settings.php:491
 msgid "Visitors keep getting the current pages while they are replaced a few at a time, by the preload or on their next visit. No empty cache, no load spike. Best for large sites."
 msgstr "ページが少しずつプリロードまたは次の訪問時に置き換えられる間も、訪問者は現在のページを受け取り続けます。空のキャッシュも負荷のピークもありません。大規模サイトに最適です。"
 
-#: includes/settings.php:461
+#: includes/settings.php:493
 msgid "Do nothing"
 msgstr "何もしない"
 
-#: includes/settings.php:462
+#: includes/settings.php:494
 msgid "Delete the cache yourself after each change."
 msgstr "変更のたびに、自分でキャッシュを削除してください。"
 
-#: includes/settings.php:464
+#: includes/settings.php:496
 msgid "Applies when widgets, menus, Customizer settings, block theme templates or synced patterns are saved. Switching themes always deletes the whole cache."
 msgstr "ウィジェット、メニュー、カスタマイザーの設定、ブロックテーマのテンプレート、同期されたパターンを保存したときに適用されます。テーマを切り替えると、常にキャッシュ全体が削除されます。"
 
-#: includes/settings.php:469
+#: includes/settings.php:500
+msgid "Pages that show a post"
+msgstr ""
+
+#: includes/settings.php:503
+msgid "Refresh the pages that show a post when it changes"
+msgstr ""
+
+#: includes/settings.php:504
+msgid "Each stored page remembers the posts it shows. When one changes, such as a price, its stock, a title or a new version, only the pages that show it are refreshed, for example the shop, its categories and the home page. Recommended for online stores, course and membership sites and any site whose lists show data that changes without publishing a post. It is on by default while WooCommerce or Easy Digital Downloads is active, and uses two small database tables."
+msgstr ""
+
+#: includes/settings.php:509
 msgid "Widgets/blocks without cache"
 msgstr "キャッシュなしのウィジェット/ブロック"
 
-#: includes/settings.php:472
+#: includes/settings.php:512
 msgid "Widget cache disabling is available in the Pro version."
 msgstr "ウィジェットキャッシュの無効化は Pro 版で利用できます。"
 
-#: includes/settings.php:482
+#: includes/settings.php:522
 msgid "Building each widget once for the whole site, and updating it inside the cached pages when it is saved, is available in the Pro version."
 msgstr "各ウィジェットをサイト全体で一度だけ作成し、保存時にキャッシュされたページ内で更新する機能は Pro 版で利用できます。"
 
-#: includes/settings.php:499
+#: includes/settings.php:539
 msgid "Optimize styles"
 msgstr "スタイルを最適化"
 
-#: includes/settings.php:510
+#: includes/settings.php:550
 msgid "Joins the stylesheets of each page into shared files, in their order and with their media, so pages load fewer files."
 msgstr "各ページのスタイルシートを、その順序とメディア指定のまま共有ファイルにまとめ、ページが読み込むファイルを減らします。"
 
-#: includes/settings.php:512
+#: includes/settings.php:552
 msgid "Minify styles"
 msgstr "スタイルをミニファイ"
 
-#: includes/settings.php:512
+#: includes/settings.php:552
 msgid "Removes spaces and comments from the combined stylesheets, so they weigh less."
 msgstr "まとめたスタイルシートから空白とコメントを取り除き、サイズを小さくします。"
 
-#: includes/settings.php:514
+#: includes/settings.php:554
 msgid "Cache Google fonts"
 msgstr "Google Fonts をキャッシュ"
 
-#: includes/settings.php:514
+#: includes/settings.php:554
 msgid "Keeps a copy of Google Fonts on your server, so pages make fewer requests to other sites."
 msgstr "Google Fonts のコピーをサーバーに保持し、ページから他のサイトへのリクエストを減らします。"
 
-#: includes/settings.php:520
+#: includes/settings.php:560
 msgid "Optimize scripts"
 msgstr "スクリプトを最適化"
 
-#: includes/settings.php:531
+#: includes/settings.php:571
 msgid "Joins consecutive scripts into shared files, keeping their order and their place in the page, so pages load fewer files."
 msgstr "連続するスクリプトを、順序とページ内の位置を保ったまま共有ファイルにまとめ、ページが読み込むファイルを減らします。"
 
-#: includes/settings.php:535
+#: includes/settings.php:575
 msgid "If something stops working with optimized scripts, leave the scripts involved in place:"
 msgstr "最適化したスクリプトで何かが動かなくなった場合は、関係するスクリプトをそのままにしてください:"
 
-#: includes/settings.php:539
+#: includes/settings.php:579
 msgid "Leave inline scripts in place"
 msgstr "インラインスクリプトをそのままにする"
 
-#: includes/settings.php:550
+#: includes/settings.php:590
 msgid "Scripts written inside the page stay where they are."
 msgstr "ページ内に書かれたスクリプトはその場所に残ります。"
 
-#: includes/settings.php:554
+#: includes/settings.php:594
 msgid "Leave theme scripts in place"
 msgstr "テーマのスクリプトをそのままにする"
 
-#: includes/settings.php:565
+#: includes/settings.php:605
 msgid "Scripts of the active theme, and of its parent theme, stay as separate files."
 msgstr "有効なテーマとその親テーマのスクリプトは、個別のファイルのまま残ります。"
 
-#: includes/settings.php:569
+#: includes/settings.php:609
 msgid "Leave plugin scripts in place"
 msgstr "プラグインのスクリプトをそのままにする"
 
-#: includes/settings.php:580
+#: includes/settings.php:620
 msgid "Scripts of plugins stay as separate files."
 msgstr "プラグインのスクリプトは個別のファイルのまま残ります。"
 
-#: includes/settings.php:581
-msgid "Avoid optimizing JavaScript by file"
-msgstr "ファイル単位で JavaScript の最適化を避ける"
-
-#: includes/settings.php:581
+#: includes/settings.php:621
 msgid "Choosing each plugin individually is available in the Pro version."
 msgstr "プラグインを個別に選ぶ機能は Pro 版で利用できます。"
 
-#: includes/settings.php:581
+#: includes/settings.php:621
+msgid "Avoid optimizing JavaScript by file"
+msgstr "ファイル単位で JavaScript の最適化を避ける"
+
+#: includes/settings.php:621
 msgid "Leaves specific script files in place, by name or path."
 msgstr "特定のスクリプトファイルを、名前またはパスでそのままにします。"
 
-#: includes/settings.php:586
+#: includes/settings.php:626
 msgid "Scripts from other domains"
 msgstr "他のドメインのスクリプト"
 
-#: includes/settings.php:597
+#: includes/settings.php:637
 msgid "Off (recommended): analytics, ads, social and other third-party scripts keep loading from their own servers, where they stay up to date. On: they are copied into the combined files."
 msgstr "オフ (推奨): 解析、広告、ソーシャル、その他のサードパーティースクリプトは、最新のまま保たれる各自のサーバーから引き続き読み込まれます。オン: まとめたファイルにコピーされます。"
 
-#: includes/settings.php:604
+#: includes/settings.php:644
 msgid "Minify scripts"
 msgstr "スクリプトをミニファイ"
 
-#: includes/settings.php:604
+#: includes/settings.php:644
 msgid "Removes spaces and comments from the combined scripts, so they weigh less."
 msgstr "まとめたスクリプトから空白とコメントを取り除き、サイズを小さくします。"
 
-#: includes/settings.php:618 includes/settings.php:647
+#: includes/settings.php:658 includes/settings.php:687
 msgid "Check again"
 msgstr "もう一度確認"
 
-#: includes/settings.php:619 includes/settings.php:638
+#: includes/settings.php:659 includes/settings.php:678
 msgid "Server rules"
 msgstr "サーバールール"
 
-#: includes/settings.php:621
+#: includes/settings.php:661
 msgid "nginx is serving cached pages with the current rules."
 msgstr "nginx は現在のルールでキャッシュされたページを配信しています。"
 
-#: includes/settings.php:622
+#: includes/settings.php:662
 msgid "After changing settings, reload nginx so it reads the updated rules."
 msgstr "設定を変更したら、nginx を再読み込みして更新されたルールを読み込ませてください。"
 
-#: includes/settings.php:626
+#: includes/settings.php:666
 msgid "nginx is running an older version of the Flash Cache rules. Reload nginx to apply the current settings."
 msgstr "nginx は古いバージョンの Flash Cache ルールを実行しています。現在の設定を適用するには nginx を再読み込みしてください。"
 
-#: includes/settings.php:629
+#: includes/settings.php:669
 msgid "The site could not be reached to check whether nginx reads the Flash Cache rules."
 msgstr "nginx が Flash Cache ルールを読み込んでいるか確認するためのサイトへのアクセスに失敗しました。"
 
-#: includes/settings.php:629
+#: includes/settings.php:669
 msgid "nginx is not reading the Flash Cache rules yet: pages are cached but still built by PHP."
 msgstr "nginx はまだ Flash Cache ルールを読み込んでいません。ページはキャッシュされていますが、まだ PHP で構築されています。"
 
-#: includes/settings.php:630
+#: includes/settings.php:670
 msgid "Add this line inside the server { } block of your site, before its location rules, and reload nginx:"
 msgstr "この行をサイトの server { } ブロック内の location ルールより前に追加し、nginx を再読み込みしてください:"
 
-#: includes/settings.php:632 includes/settings.php:663
+#: includes/settings.php:672 includes/settings.php:703
 msgid "Copied"
 msgstr "コピーしました"
 
-#: includes/settings.php:632 includes/settings.php:663
+#: includes/settings.php:672 includes/settings.php:703
 msgid "Copy"
 msgstr "コピー"
 
-#: includes/settings.php:633
+#: includes/settings.php:673
 msgid "Flash Cache keeps that file up to date; reload nginx after changing settings."
 msgstr "Flash Cache はそのファイルを最新に保ちます。設定を変更したら nginx を再読み込みしてください。"
 
-#: includes/settings.php:642
+#: includes/settings.php:682
 msgid "OpenLiteSpeed is serving cached pages with the current rules."
 msgstr "OpenLiteSpeed は現在のルールでキャッシュされたページを配信しています。"
 
-#: includes/settings.php:643
+#: includes/settings.php:683
 msgid "OpenLiteSpeed reads .htaccess only when it restarts: restart it after changing settings."
 msgstr "OpenLiteSpeed は再起動時にのみ .htaccess を読み込みます。設定を変更したら再起動してください。"
 
-#: includes/settings.php:645
-msgid "OpenLiteSpeed is not running the current Flash Cache rules yet. Restart it to apply them: Graceful Restart in WebAdmin, or the LiteSpeed restart of your hosting panel."
-msgstr "OpenLiteSpeed はまだ現在の Flash Cache ルールを実行していません。適用するには再起動してください: WebAdmin の Graceful Restart、またはホスティングパネルの LiteSpeed 再起動。"
-
-#: includes/settings.php:645
+#: includes/settings.php:685
 msgid "The site could not be reached to check whether OpenLiteSpeed runs the current Flash Cache rules."
 msgstr "OpenLiteSpeed が現在の Flash Cache ルールを実行しているか確認するためのサイトへのアクセスに失敗しました。"
 
-#: includes/settings.php:646
+#: includes/settings.php:685
+msgid "OpenLiteSpeed is not running the current Flash Cache rules yet. Restart it to apply them: Graceful Restart in WebAdmin, or the LiteSpeed restart of your hosting panel."
+msgstr "OpenLiteSpeed はまだ現在の Flash Cache ルールを実行していません。適用するには再起動してください: WebAdmin の Graceful Restart、またはホスティングパネルの LiteSpeed 再起動。"
+
+#: includes/settings.php:686
 msgid "Required: until then, pages follow the rules OpenLiteSpeed loaded last, or are built by PHP."
 msgstr "必須: それまでは、ページは OpenLiteSpeed が最後に読み込んだルールに従うか、PHP で構築されます。"
 
-#: includes/settings.php:655
+#: includes/settings.php:695
 msgid "Optional: browser cache headers"
 msgstr "オプション: ブラウザーキャッシュのヘッダー"
 
 #. translators: %s: browser cache time, such as "1 day".
-#: includes/settings.php:657
+#: includes/settings.php:697
 #, php-format
 msgid "Cached pages already work without this. OpenLiteSpeed ignores the headers in .htaccess, so browsers get no caching instructions for them. Add this context to the virtual host of your site to let browsers keep each page for %s, so return visits load faster, then restart OpenLiteSpeed:"
 msgstr "キャッシュされたページは、これがなくてもすでに動作します。OpenLiteSpeed は .htaccess のヘッダーを無視するため、ブラウザーはそれらのキャッシュ指示を受け取れません。ブラウザーが各ページを %s 保持し、再訪問の読み込みが速くなるよう、このコンテキストをサイトのバーチャルホストに追加してから、OpenLiteSpeed を再起動してください:"
 
 #. translators: %s: a header line for the OpenLiteSpeed configuration.
-#: includes/settings.php:661
+#: includes/settings.php:701
 #, php-format
 msgid "For \"Redirect HTTP to HTTPS\", also add %s to the Header Operations of the / context."
 msgstr "「HTTP を HTTPS にリダイレクト」の場合は、/ コンテキストのヘッダー操作にも %s を追加してください。"
 
-#: includes/settings.php:664
+#: includes/settings.php:704
 msgid "Dismiss until the next update"
 msgstr "次の更新まで非表示"
 
-#: includes/settings.php:687
+#: includes/settings.php:727
 msgid "A difference between the rules in your <strong>nginx.conf</strong> file and the Flash Cache rules has been found. This could be simple whitespace differences, but you should compare the rules in the file with those below as soon as possible. Click the &#8217;Update Rules&#8217; button to update the rules."
 msgstr "<strong>nginx.conf</strong> ファイルのルールと Flash Cache のルールとの間に違いが見つかりました。単なる空白の違いかもしれませんが、できるだけ早く、ファイル内のルールを以下のものと比較してください。ルールを更新するには「ルールを更新」ボタンをクリックしてください。"
 
-#: includes/settings.php:689
+#: includes/settings.php:729
 msgid "A difference between the rules in your <strong>.htaccess</strong> file and the plugin rewrite rules has been found. This could be simple whitespace differences, but you should compare the rules in the file with those below as soon as possible. Click the &#8217;Update Rules&#8217; button to update the rules."
 msgstr "<strong>.htaccess</strong> ファイルのルールとプラグインのリライトルールとの間に違いが見つかりました。単なる空白の違いかもしれませんが、できるだけ早く、ファイル内のルールを以下のものと比較してください。ルールを更新するには「ルールを更新」ボタンをクリックしてください。"
 
-#: includes/settings.php:699
+#: includes/settings.php:739
 msgid "Update Rules"
 msgstr "ルールを更新"
 
-#: includes/settings.php:745
+#: includes/settings.php:785
 msgid "The cache folder must be a folder inside the site, such as flash_cache/, outside the WordPress folders. The current folder was kept."
 msgstr "キャッシュフォルダーは、flash_cache/ のような、WordPress のフォルダー以外のサイト内のフォルダーである必要があります。現在のフォルダーは保持されました。"
 
-#: includes/settings.php:786
+#: includes/settings.php:832
 msgid "Web server rules updated"
 msgstr "ウェブサーバーのルールを更新しました"
 
-#: includes/settings.php:793
+#: includes/settings.php:839
 msgid "The cache files have been deleted."
 msgstr "キャッシュファイルを削除しました。"
+
+#: includes/stats.php:208
+msgid "Static pages"
+msgstr "静的ページ"
 
 #: includes/stats.php:208 includes/stats.php:209
 #, php-format
@@ -1416,23 +1578,19 @@ msgid "%s page"
 msgid_plural "%s pages"
 msgstr[0] "%s ページ"
 
-#: includes/stats.php:208
-msgid "Static pages"
-msgstr "静的ページ"
-
 #: includes/stats.php:209
 msgid "PHP pages"
 msgstr "PHP ページ"
+
+#: includes/stats.php:210
+msgid "Styles"
+msgstr "スタイル"
 
 #: includes/stats.php:210 includes/stats.php:211 includes/stats.php:212
 #, php-format
 msgid "%s file"
 msgid_plural "%s files"
 msgstr[0] "%s ファイル"
-
-#: includes/stats.php:210
-msgid "Styles"
-msgstr "スタイル"
 
 #: includes/stats.php:211
 msgid "Scripts"
@@ -1465,6 +1623,113 @@ msgstr "キャッシュ統計"
 #: includes/stats.php:232
 msgid "Recount"
 msgstr "再カウント"
+
+#: includes/store.php:225
+msgid "Online store: never cached"
+msgstr ""
+
+#: includes/store.php:269
+#, php-format
+msgid "Flash Cache found %s."
+msgstr ""
+
+#: includes/store.php:270
+msgid "Keep carts, checkouts and accounts out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the store stays cached."
+msgstr ""
+
+#: includes/store.php:271 includes/store.php:364
+msgid "Apply recommended settings"
+msgstr ""
+
+#: includes/store.php:272
+msgid "Review first"
+msgstr ""
+
+#: includes/store.php:273
+msgid "Not now"
+msgstr ""
+
+#: includes/store.php:279
+msgid "The store plugin Flash Cache was set up for is no longer active."
+msgstr ""
+
+#: includes/store.php:280
+msgid "Remove its settings"
+msgstr ""
+
+#: includes/store.php:287
+msgid "Recommended settings for your store applied. The cache was emptied and fills again as visitors arrive."
+msgstr ""
+
+#: includes/store.php:305
+msgid "The store settings were removed."
+msgstr ""
+
+#: includes/store.php:314 includes/store.php:325 includes/store.php:338
+msgid "Online store"
+msgstr ""
+
+#: includes/store.php:342
+msgid "Detected"
+msgstr ""
+
+#: includes/store.php:344
+msgid "No store plugin is active."
+msgstr ""
+
+#: includes/store.php:351
+#, php-format
+msgid "recommended settings applied on %s"
+msgstr ""
+
+#: includes/store.php:355
+msgid "recommended settings not applied"
+msgstr ""
+
+#: includes/store.php:359
+msgid "Carts, checkouts and accounts are personal and change on every visit, so they must never be stored. Everything else in your store, such as the shop, products and categories, stays cached."
+msgstr ""
+
+#: includes/store.php:361
+msgid "A store page changed since these settings were applied. Use “Reset to recommended” to update them."
+msgstr ""
+
+#: includes/store.php:364
+msgid "Reset to recommended"
+msgstr ""
+
+#: includes/store.php:366
+msgid "Remove these settings"
+msgstr ""
+
+#: includes/store.php:377
+msgid "Never cached"
+msgstr ""
+
+#: includes/store.php:382
+#, php-format
+msgid "They live in the pattern “%s”, first in the list. You can edit it like any other pattern."
+msgstr ""
+
+#: includes/store.php:387
+msgid "Visitors sent to the live site"
+msgstr ""
+
+#: includes/store.php:391
+msgid "A visitor with one of these cookies, such as a cart, always gets the live page. Edit the list in Advanced options."
+msgstr ""
+
+#: includes/store.php:394
+msgid "On: pages that ask not to be cached are not stored."
+msgstr ""
+
+#: includes/store.php:394
+msgid "Off."
+msgstr ""
+
+#: includes/store.php:395
+msgid "Change in Advanced options"
+msgstr ""
 
 #. translators: %d: number of people who asked for it.
 #: includes/votes.php:86
@@ -1520,3 +1785,6 @@ msgstr "あなたのメールアドレス"
 #: includes/votes.php:166
 msgid "Send"
 msgstr "送信"
+
+#~ msgid "Only pages whose URL contains every one of these texts use this pattern."
+#~ msgstr "URL にこれらのテキストをすべて含むページだけがこのパターンを使います。"

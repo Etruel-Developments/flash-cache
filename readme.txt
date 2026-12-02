@@ -1,14 +1,14 @@
 === Flash Cache ===
 Contributors: etruel, khaztiel, Gerarjos14, sniuk
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7267TH4PT3GSW
-Tags: cache, page cache, performance, speed, optimize
+Tags: cache, page cache, performance, woocommerce, easy digital downloads
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 7.2
-Stable tag: 4.0.3
+Stable tag: 4.1
 License: GPLv2 or later
 
-Static page cache served by your web server, without PHP: cache rules per page type, background refreshes and lighter CSS and JavaScript.
+Static page cache for blogs and online stores: ready for WooCommerce and Easy Digital Downloads, served by your web server without PHP.
 
 == Description ==
 
@@ -19,6 +19,18 @@ It is built around one principle: performance comes first. Every feature is desi
 **Measured, not promised.** On our Apache test site (WordPress 7.1, PHP 7.4), the home page took 102 ms to start arriving and the server answered 18 requests per second without a cache. With Flash Cache it started arriving in 0.85 ms, the same server answered more than 23,000 requests per second, and each visit carried 5.8 KB instead of 43 KB.
 
 [youtube https://www.youtube.com/watch?v=htlgaxQQIwk]
+
+= Made for online stores =
+
+**Flash Cache recognises WooCommerce and Easy Digital Downloads and sets itself up for them in one click.** The shop, the products and the categories are served as static files, while the carts, checkouts and accounts of your customers always come live from WordPress.
+
+* **One-click setup.** When a store plugin is active, Flash Cache offers its recommended settings; "Reset to recommended" restores them at any time, and a dedicated Online store screen shows exactly what is kept out of the cache.
+* **Carts, checkouts and accounts are never cached,** found by the page options of the store plugin and by their shortcodes or blocks, together with the add-to-cart, listener and download links of the store.
+* **Visitors with items in their cart always get the live site.** Everyone else gets the cached page in a fraction of a millisecond.
+* **Prices and stock stay right.** When a price, a stock level, a sale, a review or a download version changes, even through an import, an order or the API, only the pages that show that product are refreshed: the product, the shop, its categories and the home page. Large catalogs are refreshed a few pages at a time.
+* **Respects the no-cache requests of other plugins.** Pages marked with DONOTCACHEPAGE or a no-store, no-cache or private Cache-Control are not stored, so membership, course, booking and community sites are covered too.
+* **Pages for visitors with personal content** such as a list of recently viewed products are served but never stored.
+* **Measured on a WooCommerce test store** (27 products, WordPress 7.1, PHP 8.5, nginx): the shop page went from 50 to more than 22,000 requests per second, and a product page from 57 to more than 24,000.
 
 = What sets Flash Cache apart =
 
@@ -130,6 +142,14 @@ Flash Cache connects to a service only when you press a button that says so:
 
 * In this [FAQ](https://etruel.com/question/how-to-install-and-setup-flash-cache/) you will find a step to step tutorial on how to install and configure Flash Cache.
 
+= Does Flash Cache work with WooCommerce and Easy Digital Downloads? =
+
+Yes. When either plugin is active, Flash Cache shows a notice offering the recommended settings. Applying them keeps carts, checkouts and customer accounts out of the cache, sends visitors with a cart to the live site and refreshes the pages that show a product when its price or stock changes. You can review everything on the Online store screen and restore it with "Reset to recommended".
+
+= Does it also help membership, course or booking sites? =
+
+Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post" in the Flash Cache settings: pages that other plugins mark as personal are never stored, and lists refresh when the posts they show change.
+
 = Does Flash Cache work with nginx? =
 
 * Yes. nginx reads rules only from its own configuration, so Flash Cache writes them to nginx.conf in the site's folder and you include that file once in the site's server block. The General settings screen shows the exact line and tells you when nginx needs a reload to pick up changed settings.
@@ -150,6 +170,15 @@ Flash Cache connects to a service only when you press a button that says so:
 
 
 == Changelog ==
+
+= 4.1 =
+
+* Made for online stores: WooCommerce and Easy Digital Downloads are recognised, and one click keeps carts, checkouts and accounts out of the cache while the shop and its products stay static.
+* Prices, stock, sales, reviews and download versions stay right: only the pages that show a changed product are refreshed, even after an import, an order or an API update.
+* New "Online store" screen with the recommended settings and a "Reset to recommended" button.
+* New option to respect the no-cache requests of other plugins, for stores, courses, memberships and booking sites.
+* New option to leave unstored the pages built for visitors with personal cookies.
+* Cache patterns accept any or all of their URL texts, and URL rules now see the query string, such as add-to-cart.
 
 = 4.0.3 Dec 2, 2026 =
 
@@ -359,6 +388,9 @@ Flash Cache connects to a service only when you press a button that says so:
 First Release
 
 == Upgrade Notice ==
+
+= 4.1 =
+Sites running WooCommerce or Easy Digital Downloads start with an empty cache and are offered the recommended store settings. Nginx users: reload nginx after applying them, to use the new rules.
 
 = 4.0.1 =
 The cache is emptied once after updating and rebuilds on its own. Sites on the previous browser cache time of one day move to 5 minutes; choose the kind of site in Advanced options to set it. Nginx users: reload nginx after updating, to apply the new rules.
