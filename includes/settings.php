@@ -101,7 +101,7 @@ class flash_cache_settings {
 	public static function advanced_sections() {
 		return apply_filters('flash_cache_advanced_sections', array(
 			'optimization' => array('optimize_styles', 'optimize_scripts', 'inline_scripts', 'social_scripts', 'theme_files', 'plugins_files', 'plugins_exclude', 'avoid_optimize', 'avoid_optimize_text'),
-			'updates'	   => array('process_type', 'refresh_mode', 'design_changes', 'disable_widget_cache'),
+			'updates'	   => array('process_type', 'refresh_mode', 'design_changes', 'disable_widget_cache', 'refresh_dependents'),
 			'advanced'	   => array('cache_dir', 'viewer_protocol_policy', 'site_type', 'ttl_default', 'dont_cache_cookie', 'personal_cookie', 'honor_nocache', 'lock_type'),
 		));
 	}
@@ -232,6 +232,7 @@ class flash_cache_settings {
 			'disable_widget_cache'	 => false,
 			'honor_nocache'			 => false,
 			'personal_cookie'		 => array(),
+			'refresh_dependents'	 => false,
 		);
 		$array = apply_filters('flash_cache_default_advanced_options', $array);
 		return $array;
@@ -493,6 +494,14 @@ class flash_cache_settings {
 							<p class="description">' . __('Delete the cache yourself after each change.', 'flash-cache') . '</p>
 						</div>
 						<p class="description">' . __('Applies when widgets, menus, Customizer settings, block theme templates or synced patterns are saved. Switching themes always deletes the whole cache.', 'flash-cache') . '</p>
+					</td>
+				</tr>';
+		echo '<tr valign="top" class="wrap-row">
+					<th scope="row">' . __('Pages that show a post', 'flash-cache') . '</th>
+					<td>
+						<input type="hidden" name="flash_cache_advanced[refresh_dependents]" value="0"/>
+						<label><input type="checkbox" name="flash_cache_advanced[refresh_dependents]" value="1" ' . checked(!empty($values['refresh_dependents']), true, false) . '/> ' . __('Refresh the pages that show a post when it changes', 'flash-cache') . '</label>
+						<p class="description">' . __('Each stored page remembers the posts it shows. When one changes, such as a price, its stock, a title or a new version, only the pages that show it are refreshed, for example the shop, its categories and the home page. Recommended for online stores, course and membership sites and any site whose lists show data that changes without publishing a post. It is on by default while WooCommerce or Easy Digital Downloads is active, and uses two small database tables.', 'flash-cache') . '</p>
 					</td>
 				</tr>';
 		$pro = has_filter('flash_cache_disable_cache_option');
@@ -802,6 +811,9 @@ class flash_cache_settings {
 		$redirect_url = apply_filters('flash_cache_save_advanced_redirect_url', wp_get_referer() ?: admin_url('admin.php?page=' . self::advanced_pages()[self::requested_section()]['slug']));
 
 		update_option('flash_cache_advanced_settings', $new_options);
+		if (!empty($new_options['refresh_dependents'])) {
+			flash_cache_dependencies::create_tables();
+		}
 		flash_cache_update_htaccess();
 		flash_cache_purge_all();
 

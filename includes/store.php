@@ -61,7 +61,8 @@ class flash_cache_store {
 	/** Respect no-cache requests starts on while a store plugin is active. */
 	public static function default_options($options) {
 		if (self::detected()) {
-			$options['honor_nocache'] = true;
+			$options['honor_nocache']	  = true;
+			$options['refresh_dependents'] = true;
 		}
 		return $options;
 	}
@@ -172,6 +173,7 @@ class flash_cache_store {
 			$state['applied'][$id]	= array('time' => time(), 'cookies' => $added['cookies'], 'personal' => $added['personal'], 'urls' => $preset['urls']);
 			unset($state['dismissed'][$id]);
 		}
+		$settings['refresh_dependents'] = true;
 		if (empty($settings['honor_nocache'])) {
 			$settings['honor_nocache'] = true;
 			$state['signals']		   = true;
@@ -179,6 +181,7 @@ class flash_cache_store {
 		$state['pattern'] = self::save_pattern($lines, (int) $state['pattern']);
 		update_option('flash_cache_advanced_settings', $settings);
 		update_option(self::OPTION, $state);
+		flash_cache_dependencies::create_tables();
 		self::refresh();
 	}
 

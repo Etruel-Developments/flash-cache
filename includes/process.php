@@ -206,6 +206,7 @@ window.addEventListener("load", function () { var s = document.createElement("sc
 		if (self::writes_gzip_copy()) {
 			flash_cache_write_file($cache_path . 'index-cache.html.gz', gzencode($html));
 		}
+		flash_cache_dependencies::record(self::$url_to_cache);
 	}
 
 	/**
@@ -317,6 +318,7 @@ window.addEventListener("load", function () { var s = document.createElement("sc
 
 		flash_cache_write_file($request_file, $html);
 		flash_cache_write_file($requests_path . $key . '.header', $content_type);
+		flash_cache_dependencies::record(self::$url_to_cache);
 		return true;
 	}
 
@@ -387,6 +389,9 @@ window.addEventListener("load", function () { var s = document.createElement("sc
 
 		if ($create_cache) {
 
+			if (self::$template_redirect && flash_cache_dependencies::enabled()) {
+				flash_cache_dependencies::start();
+			}
 			self::$current_query = $current_query;
 			self::$url_to_cache	 = $current_url;
 			self::$pattern		 = $pattern;
@@ -483,6 +488,10 @@ window.addEventListener("load", function () { var s = document.createElement("sc
 	public static function process_patterns() {
 
 		if (isset($_COOKIE["flash_cache"]) || isset($_COOKIE["flash_cache_backend"])) {
+			// The plugin's own request for a page tells the process that stores it which posts the page shows.
+			if (isset($_COOKIE["flash_cache"]) && flash_cache_dependencies::enabled()) {
+				flash_cache_dependencies::report();
+			}
 			return true;
 		}
 		if (!in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', array('GET', 'HEAD'), true)) {

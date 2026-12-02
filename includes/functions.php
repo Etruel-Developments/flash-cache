@@ -315,6 +315,7 @@ function flash_cache_get_content($url, $args = array()) {
 					flash_cache_process::note_nocache($url, $reason);
 					return $return;
 				}
+				flash_cache_dependencies::read_report(isset($headers['x-flash-cache-deps']) ? $headers['x-flash-cache-deps'] : '');
 				$return['response']		 = $data;
 				$return['content_type']	 = (!empty($headers['content-type']) ? $headers['content-type'] : 'text/html; charset=UTF-8');
 			} else {
@@ -957,6 +958,7 @@ function flash_cache_remove_empty_parents($dir) {
 function flash_cache_purge_all() {
 	global $wpdb;
 	flash_cache_stats::reset();
+	flash_cache_dependencies::reset();
 	delete_option('flash_cache_stale_before');
 	$wpdb->query($wpdb->prepare("DELETE FROM {$wpdb->options} WHERE option_name LIKE %s", $wpdb->esc_like('flash_cache_refresh_') . '%'));
 
