@@ -256,6 +256,25 @@ class flash_cache_dependencies {
 	}
 
 	/**
+	 * Removes the files of one page and leaves the pages stored below its address alone: the list
+	 * of /downloads/ and the page of each download share a folder tree.
+	 */
+	private static function delete_page($url) {
+		$path = realpath(flash_cache_get_cache_root() . flash_cache_get_server_name() . '/' . flash_cache_url_to_path($url));
+		if (false === $path) {
+			return;
+		}
+		$path = trailingslashit($path);
+		foreach (array('index-cache.html', 'index-cache.html.gz', 'index-cache.php') as $name) {
+			flash_cache_delete_file($path . $name);
+		}
+		if (is_dir($path . 'requests')) {
+			flash_cache_delete_dir($path . 'requests/');
+		}
+		@rmdir($path);
+	}
+
+	/**
 	 * Removes the stored copy of each marked page, a batch per run on large sites (the setting and
 	 * the size rule of "After design changes") and all of them on small ones. The page is stored
 	 * again by its next visit or by the preload, and joins the index again then.
@@ -271,7 +290,7 @@ class flash_cache_dependencies {
 		$pages	  = $wpdb->get_results($wpdb->prepare("SELECT id, url FROM {$wpdb->prefix}flash_pages WHERE stale = 1 LIMIT %d", $batch));
 		$done	  = array();
 		foreach ($pages as $page) {
-			flash_cache_delete_cache_from_url($page->url);
+			self::delete_page($page->url);
 			$done[] = (int) $page->id;
 			if (microtime(true) > $deadline) {
 				break;
