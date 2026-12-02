@@ -151,7 +151,7 @@ Flash Cache connects to a service only when you press a button that says so:
 
 == Changelog ==
 
-= 4.0.3 =
+= 4.0.3 Dec 2, 2026 =
 
 * Tested with WordPress 7.2.
 
