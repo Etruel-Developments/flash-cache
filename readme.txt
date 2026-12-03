@@ -179,6 +179,8 @@ Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post
 * New option to respect the no-cache requests of other plugins, for stores, courses, memberships and booking sites.
 * New option to leave unstored the pages built for visitors with personal cookies.
 * Cache patterns accept any or all of their URL texts, and URL rules now see the query string, such as add-to-cart.
+* One cached copy looks right over HTTP and HTTPS: styles, scripts, fonts and media load with each visitor's own protocol.
+* Forms on cached pages work with cookie-based protections, such as anti-spam checks: the cookies arrive when a visitor starts filling the form.
 
 = 4.0.3 Dec 2, 2026 =
 
@@ -390,7 +392,7 @@ First Release
 == Upgrade Notice ==
 
 = 4.1 =
-Sites running WooCommerce or Easy Digital Downloads start with an empty cache and are offered the recommended store settings. Nginx users: reload nginx after applying them, to use the new rules.
+The cache is emptied once after updating and rebuilds on its own. Sites running WooCommerce or Easy Digital Downloads are offered the recommended store settings. Nginx users: reload nginx after applying them, to use the new rules.
 
 = 4.0.1 =
 The cache is emptied once after updating and rebuilds on its own. Sites on the previous browser cache time of one day move to 5 minutes; choose the kind of site in Advanced options to set it. Nginx users: reload nginx after updating, to apply the new rules.

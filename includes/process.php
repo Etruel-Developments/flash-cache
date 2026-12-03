@@ -43,6 +43,9 @@ class flash_cache_process {
 		add_action('admin_post_nopriv_onload_flash_cache', array(__CLASS__, 'onload_cache'));
 		add_action('admin_post_onload_flash_cache', array(__CLASS__, 'onload_cache'));
 		add_filter('flash_cache_response_html', array(__CLASS__, 'cache_response_html'), 100, 2);
+		add_filter('flash_cache_response_html', array(__CLASS__, 'form_session_script'), 100);
+		add_action('wp_ajax_flash_cache_form_session', array(__CLASS__, 'form_session'));
+		add_action('wp_ajax_nopriv_flash_cache_form_session', array(__CLASS__, 'form_session'));
 	}
 
 	/**
@@ -166,6 +169,40 @@ if (Date.now() / 1000 - flash_cache_generated < pattern_minimum) { return; }
 window.addEventListener("load", function () { var s = document.createElement("script"); s.async = true; s.src = ' . wp_json_encode($refresh_url) . '; document.body.appendChild(s); });
 })();</script>';
 		return str_replace('</body>', $script . '</body>', $response);
+	}
+
+	/**
+	 * A stored page sends no cookies, and anti-spam and other protections expect the ones WordPress
+	 * sends with its responses. A page with a form that posts asks WordPress for them when a
+	 * visitor starts filling it.
+	 */
+	public static function form_session_script($html) {
+		if (!flash_cache_assets::is_html_document($html) || !preg_match('#<form\b[^>]*\smethod\s*=\s*["\']?post\b#i', $html)) {
+			return $html;
+		}
+		// Cookies belong to a host: the request goes to the one the page is on, or nowhere.
+		if (wp_parse_url(home_url(), PHP_URL_HOST) !== wp_parse_url(admin_url(), PHP_URL_HOST) || !apply_filters('flash_cache_form_session', true, $html)) {
+			return $html;
+		}
+		$url	= wp_parse_url(admin_url('admin-ajax.php'), PHP_URL_PATH) . '?action=flash_cache_form_session';
+		$script = '<script>(function () {
+function start(event) {
+var field = event.target, form = field && field.form;
+if (!form || /^(button|submit|reset|image)$/i.test(field.type) || String(form.getAttribute("method")).toLowerCase() !== "post") { return; }
+document.removeEventListener("focusin", start, true);
+fetch(' . wp_json_encode($url) . ', {credentials: "same-origin", cache: "no-store"});
+}
+document.addEventListener("focusin", start, true);
+})();</script>';
+		$end = strripos($html, '</body>');
+		return false === $end ? $html : substr_replace($html, $script, $end, 0);
+	}
+
+	/** Answers the request of form_session_script(): the cookies travel with any response. */
+	public static function form_session() {
+		nocache_headers();
+		status_header(204);
+		exit;
 	}
 
 	public static function create_cache_html() {

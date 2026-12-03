@@ -15,6 +15,11 @@ if (!defined('ABSPATH'))
  */
 class flash_cache_assets {
 
+	public static function hooks() {
+		// After every optimization and every script added to the page.
+		add_filter('flash_cache_response_html', array(__CLASS__, 'neutral_page'), 200);
+	}
+
 	/**
 	 * Only full HTML documents are optimized; feeds, sitemaps and fragments pass through.
 	 */
@@ -164,10 +169,133 @@ class flash_cache_assets {
 			if (!is_dir($dir) && !@mkdir($dir, 0777, true) && !is_dir($dir)) {
 				return false;
 			}
-			if (!flash_cache_write_file($file, (string) $build($file))) {
+			$content = (string) $build($file);
+			$content = 'css' === $extension ? self::neutral_css($content) : self::neutral_js($content);
+			if (!flash_cache_write_file($file, $content)) {
 				return false;
 			}
 		}
 		return $file;
 	}
+
+	/* ------------------------------------------------------------- one copy for both protocols */
+
+	/**
+	 * Whether stored files name this site's own resources without a protocol, so one copy serves
+	 * HTTP and HTTPS visitors alike. With "Redirect HTTP to HTTPS" every visitor is on HTTPS.
+	 */
+	public static function scheme_neutral() {
+		return (bool) apply_filters('flash_cache_scheme_neutral_urls', 'redirect_http_to_https' !== flash_cache_get_advanced_settings()['viewer_protocol_policy']);
+	}
+
+	/**
+	 * Lookahead matching "//host" of this site, plain or escaped as in JSON ("\/\/host").
+	 */
+	private static function own_host_ahead() {
+		static $ahead = null;
+		if (null === $ahead) {
+			$hosts = array();
+			foreach (array(get_option('home'), get_option('siteurl')) as $url) {
+				$host = (string) wp_parse_url($url, PHP_URL_HOST);
+				$port = wp_parse_url($url, PHP_URL_PORT);
+				if ('' !== $host) {
+					$hosts[$host . ($port ? ':' . $port : '')] = preg_quote($host . ($port ? ':' . $port : ''), '#');
+				}
+			}
+			$ahead = $hosts ? '(?=(?:\\\\?/){2}(?:' . implode('|', $hosts) . ')(?![a-z0-9.:_-]))' : '';
+		}
+		return $ahead;
+	}
+
+	/**
+	 * url() and @import of this site's own files, without their protocol.
+	 */
+	public static function neutral_css($css) {
+		$ahead = self::own_host_ahead();
+		if ('' === $ahead || !self::scheme_neutral()) {
+			return $css;
+		}
+		$result = preg_replace('#((?:url\(|@import)\s*(?:["\']|&quot;|&\#039;)?)https?:' . $ahead . '#i', '$1', $css);
+		return null === $result ? $css : $result;
+	}
+
+	/**
+	 * This site's own addresses inside scripts and their data. A site on HTTPS keeps them whole,
+	 * on HTTPS; a site on HTTP names them without a protocol.
+	 */
+	public static function neutral_js($code) {
+		$ahead = self::own_host_ahead();
+		if ('' === $ahead || !self::scheme_neutral()) {
+			return $code;
+		}
+		$https	= 'https' === wp_parse_url(get_option('home'), PHP_URL_SCHEME);
+		$result = preg_replace('#(["\'`]|&quot;)' . ($https ? 'http:' : 'https?:') . $ahead . '#i', $https ? '$1https:' : '$1', $code);
+		return null === $result ? $code : $result;
+	}
+
+	/**
+	 * A piece of markup with its own styles, scripts, media and form targets without a protocol.
+	 * Links, canonical, social and structured data keep their full addresses, as does any text.
+	 */
+	public static function neutral_markup($html) {
+		if ('' === self::own_host_ahead() || !self::scheme_neutral()) {
+			return $html;
+		}
+		// Possessive, so the size of a script never exhausts the regex engine.
+		$parts = preg_split('#(<script\b[^>]*+>(?:[^<]++|<(?!/script\s*>))*+</script\s*>|<style\b[^>]*+>(?:[^<]++|<(?!/style\s*>))*+</style\s*>)#i', $html, -1, PREG_SPLIT_DELIM_CAPTURE);
+		if (false === $parts) {
+			return $html;
+		}
+		foreach ($parts as $index => $part) {
+			// Odd parts are the script and style elements.
+			if ($index % 2 && preg_match('#^<(script|style)\b[^>]*+>#i', $part, $open)) {
+				$close = strrpos($part, '</');
+				$body  = substr($part, strlen($open[0]), $close - strlen($open[0]));
+				if ('style' === strtolower($open[1])) {
+					$body = self::neutral_css($body);
+				} elseif (stripos($open[0], 'ld+json') === false) {
+					$body = self::neutral_js($body);
+				}
+				$parts[$index] = self::neutral_tag($open[0]) . $body . substr($part, $close);
+				continue;
+			}
+			$result		   = preg_replace_callback('#<[a-z](?:[^"\'>]++|"[^"]*+"|\'[^\']*+\')*+>#i', function ($match) {
+				return self::neutral_tag($match[0]);
+			}, $part);
+			$parts[$index] = null === $result ? $part : $result;
+		}
+		return implode('', $parts);
+	}
+
+	/**
+	 * The resource attributes of one opening tag.
+	 */
+	private static function neutral_tag($tag) {
+		if (stripos($tag, '//') === false && stripos($tag, '\\/\\/') === false) {
+			return $tag;
+		}
+		$name  = strtolower((string) strtok(substr($tag, 1), " \t\r\n/>"));
+		$names = 'src|srcset|poster|action|formaction|data-[\w-]*?(?:src|bg|background|image|thumb|poster)[\w-]*';
+		if ('object' === $name) {
+			$names .= '|data';
+		}
+		if ('use' === $name || 'image' === $name || ('link' === $name && preg_match('#\srel\s*=\s*["\']?[^"\'>]*\b(?:stylesheet|preload|modulepreload|prefetch|preconnect|dns-prefetch|icon|apple-touch-icon|mask-icon|manifest)\b#i', $tag))) {
+			$names .= '|href|xlink:href|imagesrcset';
+		}
+		$result = preg_replace_callback('#(\s(?:' . $names . ')\s*=\s*)("[^"]*"|\'[^\']*\'|[^\s"\'>]+)#i', function ($match) {
+			$value = preg_replace('#https?:' . self::own_host_ahead() . '#i', '', $match[2]);
+			return $match[1] . (null === $value ? $match[2] : $value);
+		}, $tag);
+		$result = null === $result ? $tag : $result;
+		return stripos($result, 'url(') === false ? $result : self::neutral_css($result);
+	}
+
+	/**
+	 * The page about to be stored. Feeds, sitemaps and fragments keep their full addresses.
+	 */
+	public static function neutral_page($html) {
+		return self::is_html_document($html) ? self::neutral_markup($html) : $html;
+	}
 }
+
+flash_cache_assets::hooks();

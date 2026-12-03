@@ -63,12 +63,10 @@ class flash_cache_version {
 	}
 
 	/**
-	 * A store starts with an empty cache, so no personal page stays stored.
+	 * The cache starts clean: stored pages serve both protocols, and a store keeps no personal page.
 	 */
 	private static function update_to_4_1() {
-		if (flash_cache_store::detected()) {
-			flash_cache_purge_all();
-		}
+		flash_cache_purge_all();
 		update_option('flash_cache_updated_4_1', 1);
 	}
 
