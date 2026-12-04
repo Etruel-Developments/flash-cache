@@ -1276,8 +1276,8 @@ msgid "Request the page separately"
 msgstr "Pedir la página por separado"
 
 #: includes/settings.php:460
-msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
-msgstr "Cada página se obtiene con su propia petición. Es más lento; úsalo cuando otro plugin entre en conflicto con el búfer de salida."
+msgid "Every new copy is built by a separate request, as a first-time visitor sees the site. The visitor who triggers it waits a little longer. Choose it if cached pages show what another visitor chose, such as accepted cookies, or if another plugin conflicts with output buffering."
+msgstr "Cada copia nueva se crea con una petición aparte, tal como ve el sitio quien entra por primera vez. El visitante que la origina espera un poco más. Elígela si las páginas en caché muestran lo que eligió otro visitante, como las cookies aceptadas, o si otro plugin entra en conflicto con el búfer de salida."
 
 #: includes/settings.php:465
 msgid "Refresh expired pages"
@@ -1795,9 +1795,6 @@ msgstr "Tu correo electrónico"
 msgid "Send"
 msgstr "Enviar"
 
-#~ msgid "Only pages whose URL contains every one of these texts use this pattern."
-#~ msgstr "Solo las páginas cuya URL contiene todos estos textos usan este patrón."
-
 #: includes/codes.php
 msgid "Expiring codes"
 msgstr "Códigos que vencen"
@@ -1823,3 +1820,9 @@ msgstr "Cómo evitarlo"
 #: includes/codes.php
 msgid "Flash Cache PRO offers better ways to handle it."
 msgstr "Flash Cache PRO ofrece mejores formas de resolverlo."
+
+#~ msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
+#~ msgstr "Cada página se obtiene con su propia petición. Es más lento; úsalo cuando otro plugin entre en conflicto con el búfer de salida."
+
+#~ msgid "Only pages whose URL contains every one of these texts use this pattern."
+#~ msgstr "Solo las páginas cuya URL contiene todos estos textos usan este patrón."

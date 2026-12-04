@@ -1276,7 +1276,7 @@ msgid "Request the page separately"
 msgstr ""
 
 #: includes/settings.php:460
-msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
+msgid "Every new copy is built by a separate request, as a first-time visitor sees the site. The visitor who triggers it waits a little longer. Choose it if cached pages show what another visitor chose, such as accepted cookies, or if another plugin conflicts with output buffering."
 msgstr ""
 
 #: includes/settings.php:465

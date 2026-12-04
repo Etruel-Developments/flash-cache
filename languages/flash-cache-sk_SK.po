@@ -759,6 +759,10 @@ msgstr "Typy stránok"
 msgid "The kinds of pages this pattern applies to; unchecked types are left to the other patterns. Each page follows the first pattern in the Patterns list that applies to it, and the Default pattern is always last."
 msgstr "Druhy stránok, na ktoré sa tento vzor vzťahuje; neoznačené typy sú ponechané ostatným vzorom. Každá stránka sleduje prvý vzor v zozname vzorov, ktorý sa na ňu vzťahuje, a predvolený vzor je vždy posledný."
 
+#: includes/patterns.php:368
+msgid "A page must be one of the checked types and also meet the URL rules below."
+msgstr ""
+
 #: includes/patterns.php:367
 msgid "Single posts and pages"
 msgstr "Jednotlivé články a stránky"
@@ -1272,8 +1276,8 @@ msgid "Request the page separately"
 msgstr "Požiadať o stránku samostatne"
 
 #: includes/settings.php:460
-msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
-msgstr "Každá stránka sa načíta vlastnou požiadavkou. Pomalšie; použite, keď iný plugin kolíduje s ukladaním výstupu do vyrovnávacej pamäte."
+msgid "Every new copy is built by a separate request, as a first-time visitor sees the site. The visitor who triggers it waits a little longer. Choose it if cached pages show what another visitor chose, such as accepted cookies, or if another plugin conflicts with output buffering."
+msgstr ""
 
 #: includes/settings.php:465
 msgid "Refresh expired pages"
@@ -1795,6 +1799,35 @@ msgstr "Váš e-mail"
 #: includes/votes.php:166
 msgid "Send"
 msgstr "Odoslať"
+
+#: includes/codes.php
+msgid "Expiring codes"
+msgstr ""
+
+#. translators: 1: plugin or theme name, 2: link to a page
+#: includes/codes.php
+#, php-format
+msgid "%1$s, seen on %2$s"
+msgstr ""
+
+#: includes/codes.php
+msgid "No expiring codes in the pages cached lately."
+msgstr ""
+
+#: includes/codes.php
+msgid "These codes last 12 to 24 hours. A page cached longer may stop working."
+msgstr ""
+
+#: includes/codes.php
+msgid "How to avoid it"
+msgstr ""
+
+#: includes/codes.php
+msgid "Flash Cache PRO offers better ways to handle it."
+msgstr ""
+
+#~ msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
+#~ msgstr "Každá stránka sa načíta vlastnou požiadavkou. Pomalšie; použite, keď iný plugin kolíduje s ukladaním výstupu do vyrovnávacej pamäte."
 
 #~ msgid "Only pages whose URL contains every one of these texts use this pattern."
 #~ msgstr "Tento vzor používajú iba stránky, ktorých URL adresa obsahuje všetky tieto texty."

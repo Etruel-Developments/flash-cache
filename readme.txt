@@ -154,6 +154,10 @@ Yes. When either plugin is active, Flash Cache shows a notice offering the recom
 
 Some plugins print a security code that is good for 12 to 24 hours, and a page cached longer keeps the old one. Cache updates shows which plugin or theme does it, and [this guide](https://etruel.com/question/flash-cache-expiring-codes/) explains how to keep it working.
 
+= How do I keep a cookie banner right on cached pages? =
+
+Pages with a cookie banner can come out different depending on who visits them first: a visitor who already accepted, or a tool such as PageSpeed. In Cache updates, set "Cache creation" to "Request the page separately": every copy is then built as a first-time visitor sees the site. [This guide](https://etruel.com/question/flash-cache-cookie-banners/) explains it step by step.
+
 = Does it also help membership, course or booking sites? =
 
 Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post" in the Flash Cache settings: pages that other plugins mark as personal are never stored, and lists refresh when the posts they show change.
@@ -192,6 +196,7 @@ Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post
 * The "News site" browser cache setting keeps front pages and listings checked on every visit on Apache, nginx and LiteSpeed Enterprise.
 * Cache updates names the plugins and themes whose expiring security codes end up in cached pages, with a guide to handle them.
 * Forms on cached pages work with cookie-based protections, such as anti-spam checks: the cookies arrive when a visitor starts filling the form.
+* Sites with a cookie banner: "Cache creation" tells when to request each page separately, so every copy is built as a first-time visitor sees the site.
 
 = 4.0.3 Dec 2, 2026 =
 

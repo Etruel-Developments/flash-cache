@@ -457,7 +457,7 @@ class flash_cache_settings {
 							<div class="radio-group"><input type="radio" ' . checked($values['process_type'], 'ob_with_curl_request', false) . ' name="flash_cache_advanced[process_type]" value="ob_with_curl_request"/> ' . __('Capture the visited page (Recommended)', 'flash-cache') . ' <p class="description">' . __('The page a visitor receives is stored as it is sent; later refreshes request the page again in the background.', 'flash-cache') . '</p>
 							</div>
 							<div class="radio-group"><input type="radio" ' . checked($values['process_type'], 'only_curl', false) . ' name="flash_cache_advanced[process_type]" value="only_curl"/> ' . __('Request the page separately', 'flash-cache') . '
-							<p class="description">' . __('Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering.', 'flash-cache') . '</p>
+							<p class="description">' . __('Every new copy is built by a separate request, as a first-time visitor sees the site. The visitor who triggers it waits a little longer. Choose it if cached pages show what another visitor chose, such as accepted cookies, or if another plugin conflicts with output buffering.', 'flash-cache') . '</p>
 							</div>
 						</td>
 					</tr>';
