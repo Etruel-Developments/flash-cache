@@ -74,12 +74,13 @@ class flash_cache_codes {
 
 	/** The codes printed in a page: action => code. */
 	public static function find($html) {
-		// Codes their own script renews while the page is open.
-		$renewed = (array) apply_filters('flash_cache_self_renewing_codes', array('wc_store_api'));
+		// Codes visitors do not depend on: WooCommerce renews its own while the page is open, and
+		// nothing checks the one Cookie Notice prints.
+		$ignored = (array) apply_filters('flash_cache_ignored_codes', array('wc_store_api', 'cn_save_cases'));
 		$found	 = array();
 		foreach (array_keys(self::$created + self::known()) as $action) {
 			$action = (string) $action;
-			if (in_array($action, $renewed, true)) {
+			if (in_array($action, $ignored, true)) {
 				continue;
 			}
 			$code = self::current($action);
