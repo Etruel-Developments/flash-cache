@@ -25,7 +25,7 @@ It is built around one principle: performance comes first. Every feature is desi
 **Flash Cache recognises WooCommerce and Easy Digital Downloads and sets itself up for them in one click.** The shop, the products and the categories are served as static files, while the carts, checkouts and accounts of your customers always come live from WordPress.
 
 * **One-click setup.** When a store plugin is active, Flash Cache offers its recommended settings; "Reset to recommended" restores them at any time, and a dedicated Online store screen shows exactly what is kept out of the cache.
-* **Carts, checkouts and accounts are never cached,** found by the page options of the store plugin and by their shortcodes or blocks, together with the add-to-cart, listener and download links of the store.
+* **Carts, checkouts and accounts are never cached,** found by the page options of the store plugin and by their shortcodes or blocks, together with the add-to-cart, listener and download links of the store, and AffiliateWP referral links and affiliate pages.
 * **Visitors with items in their cart always get the live site.** Everyone else gets the cached page in a fraction of a millisecond.
 * **Prices and stock stay right.** When a price, a stock level, a sale, a review or a download version changes, even through an import, an order or the API, only the pages that show that product are refreshed: the product, the shop, its categories and the home page. Large catalogs are refreshed a few pages at a time.
 * **Respects the no-cache requests of other plugins.** Pages marked with DONOTCACHEPAGE or a no-store, no-cache or private Cache-Control are not stored, so membership, course, booking and community sites are covered too.
@@ -35,7 +35,7 @@ It is built around one principle: performance comes first. Every feature is desi
 = What sets Flash Cache apart =
 
 * **Truly static pages.** Cached pages are served by the web server's own rules. Visits to a fresh page never start WordPress, not even to check whether the page has expired: the page knows its own age, and only once its minimum lifetime has passed does it ask for a refresh, in the background.
-* **Cache patterns: one set of rules for each kind of page.** Decide how the front page, posts, pages, categories, tags, author pages, archives, search results and feeds are cached, with their own lifetimes, for some post types or for URLs containing a given text. Drag the patterns into the order you want: the first one that applies to a page decides how it is cached, and a "Don't cache" type keeps any page live.
+* **Cache patterns: one set of rules for each kind of page.** Decide how the front page, posts, pages, categories, tags, author pages, archives, search results and feeds are cached, with their own lifetimes, for some post types or for URLs containing any or all of the texts you list, query string included. Drag the patterns into the order you want: the first one that applies to a page decides how it is cached, and a "Don't cache" type keeps any page live.
 * **Pages with query strings get cached too.** Search results, filtered lists and other dynamic pages can be stored in PHP mode: a compact cache file serves the stored copy of each variant with a single lookup. Visits with tracking parameters (utm_*, fbclid, gclid and similar) share the same copy, and each page keeps a bounded number of variants.
 * **Visitors never meet an empty cache.** Only one refresh per page runs at a time, however many visitors arrive when it expires. New posts are rebuilt in the background right after you publish, so saving stays instant. On large sites, design changes replace the cached pages a few at a time instead of throwing the whole cache away.
 * **Always up to date, by itself.** Publishing or updating a post refreshes its page, the home page and its category and tag archives. Approved comments refresh their post. Saving widgets, menus, Customizer settings, block theme templates or synced patterns refreshes the cache automatically, and switching themes starts a fresh one.
@@ -43,6 +43,9 @@ It is built around one principle: performance comes first. Every feature is desi
 * **Preload the whole site.** A background crawler warms the cache in small batches, with the batch size and the pause between batches under your control, and can include the category and tag archives of every post.
 * **Lighter pages.** Styles and scripts are combined into fewer files, read straight from disk and shared by every page that uses the same assets. Theme scripts, plugin scripts, inline scripts or single files can stay in place with one switch each.
 * **Faster for returning visitors.** Every static page is stored ready-compressed with gzip, and the browser cache time is yours to choose.
+* **One copy for HTTP and HTTPS.** The same cached page serves both: its styles, scripts, fonts and media load with each visitor's own protocol.
+* **Forms keep working.** When a visitor starts filling a form on a cached page, one small request brings the cookies that anti-spam and security plugins expect.
+* **Tells you about codes that expire.** Some plugins print security codes that last 12 to 24 hours, behind a view counter or a form. Cache updates names the plugins and themes that put them in cached pages and links to a guide.
 * **Light on the server, even when nothing is cached yet.** Flash Cache reads its settings once per request, loads its patterns from a single stored option instead of database queries, and on PHP-FPM servers releases the visitor's connection before a page is rebuilt.
 * **Clean and portable.** No drop-in files and no changes to wp-config.php. The server rules live in their own marked blocks of .htaccess or nginx.conf, and deactivating the plugin removes the rules and the cache. Moving your site to another host or domain is just as easy as with no cache at all.
 * **You always know what is in the cache.** Cache statistics show static pages, PHP pages, styles, scripts and fonts with their size and count, they load instantly at any cache size, and on nginx and OpenLiteSpeed the settings screen tells you whether the server is running the current rules.
@@ -76,6 +79,7 @@ Everything described above is free and complete: Flash Cache does not hold back 
 * **Google Fonts on your server:** pages make fewer requests to other sites.
 * **Leave chosen plugins' scripts in place**, one plugin at a time.
 * **Per-post tools:** clear a single post's cache from the posts list, and rebuild it automatically when you save.
+* **Expiring codes handled for you:** pages that carry them stay static while the codes are renewed inside the stored files, or are served in PHP mode while the codes are good.
 
 = Known third-party compatibility issues =
 
@@ -146,6 +150,10 @@ Flash Cache connects to a service only when you press a button that says so:
 
 Yes. When either plugin is active, Flash Cache shows a notice offering the recommended settings. Applying them keeps carts, checkouts and customer accounts out of the cache, sends visitors with a cart to the live site and refreshes the pages that show a product when its price or stock changes. You can review everything on the Online store screen and restore it with "Reset to recommended".
 
+= A counter or a form stops working on cached pages. What can I do? =
+
+Some plugins print a security code that is good for 12 to 24 hours, and a page cached longer keeps the old one. Cache updates shows which plugin or theme does it, and [this guide](https://etruel.com/question/flash-cache-expiring-codes/) explains how to keep it working.
+
 = Does it also help membership, course or booking sites? =
 
 Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post" in the Flash Cache settings: pages that other plugins mark as personal are never stored, and lists refresh when the posts they show change.
@@ -181,7 +189,7 @@ Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post
 * Cache patterns accept any or all of their URL texts, and URL rules now see the query string, such as add-to-cart.
 * A new cache pattern starts with every page type selected, ready for your URL rules, and a restored pattern comes back with all its settings.
 * One cached copy looks right over HTTP and HTTPS: styles, scripts, fonts and media load with each visitor's own protocol.
-* The "News site" browser cache setting keeps front pages and listings checked on every visit on LiteSpeed Enterprise too.
+* The "News site" browser cache setting keeps front pages and listings checked on every visit on Apache, nginx and LiteSpeed Enterprise.
 * Cache updates names the plugins and themes whose expiring security codes end up in cached pages, with a guide to handle them.
 * Forms on cached pages work with cookie-based protections, such as anti-spam checks: the cookies arrive when a visitor starts filling the form.
 
