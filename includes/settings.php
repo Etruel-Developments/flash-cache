@@ -504,6 +504,7 @@ class flash_cache_settings {
 						<p class="description">' . __('Each stored page remembers the posts it shows. When one changes, such as a price, its stock, a title or a new version, only the pages that show it are refreshed, for example the shop, its categories and the home page. Recommended for online stores, course and membership sites and any site whose lists show data that changes without publishing a post. It is on by default while WooCommerce or Easy Digital Downloads is active, and uses two small database tables.', 'flash-cache') . '</p>
 					</td>
 				</tr>';
+		flash_cache_codes::row($values);
 		$pro = has_filter('flash_cache_disable_cache_option');
 		echo '<tr valign="top" class="wrap-row">
 					<th scope="row"' . ($pro ? ' class="flash-cache-pro-option"' : '') . '>' . __('Widgets/blocks without cache', 'flash-cache') . '</th>

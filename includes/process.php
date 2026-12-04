@@ -237,6 +237,9 @@ document.addEventListener("focusin", start, true);
 	 */
 	public static function write_html_cache($cache_path, $html) {
 		if (apply_filters('flash_cache_page_needs_php', false, $html)) {
+			// The server rules prefer a static copy, so none stays behind.
+			flash_cache_delete_file($cache_path . 'index-cache.html');
+			flash_cache_delete_file($cache_path . 'index-cache.html.gz');
 			return self::write_php_cache($cache_path, $html, 'text/html; charset=UTF-8', self::request_key(array()));
 		}
 		flash_cache_write_file($cache_path . 'index-cache.html', $html);
@@ -288,7 +291,7 @@ document.addEventListener("focusin", start, true);
 			'{home_path}'	=> var_export((string) flash_cache_get_home_path(), true),
 			'{url_path}'	=> var_export((string) self::$url_to_cache, true),
 			'{cache_control}' => var_export(flash_cache_page_cache_control((array) self::$current_query), true),
-			'{minimum_ttl}' => (string) absint(self::$pattern['ttl_minimum']),
+			'{minimum_ttl}' => (string) absint(apply_filters('flash_cache_php_minimum_ttl', self::$pattern['ttl_minimum'])),
 			'{maximum_ttl}' => (string) absint(self::$pattern['ttl_maximum']),
 		));
 	}
@@ -319,8 +322,12 @@ document.addEventListener("focusin", start, true);
 		}
 
 		$template_file = $cache_path . 'index-cache.php';
-		if (!file_exists($template_file)) {
+		// An extension asks for a new file when this page needs a shorter time to live than a stored one has.
+		if (!file_exists($template_file) || apply_filters('flash_cache_php_template_outdated', false, $template_file)) {
 			flash_cache_write_file($template_file, self::php_cache_template());
+			if (function_exists('opcache_invalidate')) {
+				@opcache_invalidate($template_file, true);
+			}
 		}
 
 		$requests_path = $cache_path . 'requests/';
@@ -525,9 +532,13 @@ document.addEventListener("focusin", start, true);
 	public static function process_patterns() {
 
 		if (isset($_COOKIE["flash_cache"]) || isset($_COOKIE["flash_cache_backend"])) {
-			// The plugin's own request for a page tells the process that stores it which posts the page shows.
-			if (isset($_COOKIE["flash_cache"]) && flash_cache_dependencies::enabled()) {
-				flash_cache_dependencies::report();
+			// The plugin's own request for a page tells the process that stores it which codes it
+			// asked for and which posts it shows.
+			if (isset($_COOKIE["flash_cache"])) {
+				flash_cache_codes::report();
+				if (flash_cache_dependencies::enabled()) {
+					flash_cache_dependencies::report();
+				}
 			}
 			return true;
 		}

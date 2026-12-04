@@ -316,6 +316,7 @@ function flash_cache_get_content($url, $args = array()) {
 					return $return;
 				}
 				flash_cache_dependencies::read_report(isset($headers['x-flash-cache-deps']) ? $headers['x-flash-cache-deps'] : '');
+				flash_cache_codes::read_report(isset($headers['x-flash-cache-codes']) ? $headers['x-flash-cache-codes'] : '');
 				$return['response']		 = $data;
 				$return['content_type']	 = (!empty($headers['content-type']) ? $headers['content-type'] : 'text/html; charset=UTF-8');
 			} else {

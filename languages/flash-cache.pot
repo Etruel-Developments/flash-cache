@@ -1794,3 +1794,29 @@ msgstr ""
 #: includes/votes.php:166
 msgid "Send"
 msgstr ""
+
+#: includes/codes.php
+msgid "Expiring codes"
+msgstr ""
+
+#. translators: 1: plugin or theme name, 2: link to a page
+#: includes/codes.php
+#, php-format
+msgid "%1$s, seen on %2$s"
+msgstr ""
+
+#: includes/codes.php
+msgid "No expiring codes in the pages cached lately."
+msgstr ""
+
+#: includes/codes.php
+msgid "These codes last 12 to 24 hours. A page cached longer may stop working."
+msgstr ""
+
+#: includes/codes.php
+msgid "How to avoid it"
+msgstr ""
+
+#: includes/codes.php
+msgid "Flash Cache PRO offers better ways to handle it."
+msgstr ""

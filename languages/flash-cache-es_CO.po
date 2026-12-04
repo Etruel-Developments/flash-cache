@@ -1797,3 +1797,29 @@ msgstr "Enviar"
 
 #~ msgid "Only pages whose URL contains every one of these texts use this pattern."
 #~ msgstr "Solo las páginas cuya URL contiene todos estos textos usan este patrón."
+
+#: includes/codes.php
+msgid "Expiring codes"
+msgstr "Códigos que vencen"
+
+#. translators: 1: plugin or theme name, 2: link to a page
+#: includes/codes.php
+#, php-format
+msgid "%1$s, seen on %2$s"
+msgstr "%1$s, visto en %2$s"
+
+#: includes/codes.php
+msgid "No expiring codes in the pages cached lately."
+msgstr "No hay códigos que vencen en las páginas cacheadas últimamente."
+
+#: includes/codes.php
+msgid "These codes last 12 to 24 hours. A page cached longer may stop working."
+msgstr "Estos códigos duran de 12 a 24 horas. Una página cacheada por más tiempo puede dejar de funcionar."
+
+#: includes/codes.php
+msgid "How to avoid it"
+msgstr "Cómo evitarlo"
+
+#: includes/codes.php
+msgid "Flash Cache PRO offers better ways to handle it."
+msgstr "Flash Cache PRO ofrece mejores formas de resolverlo."
