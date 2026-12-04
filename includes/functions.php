@@ -309,10 +309,14 @@ function flash_cache_get_content($url, $args = array()) {
 					$cookies[] = (string) $cookie->name;
 				}
 				$control = isset($headers['cache-control']) ? $headers['cache-control'] : '';
-				$reason	 = flash_cache_process::signal_in(is_array($control) ? implode(',', $control) : $control, $cookies);
+				$reason	 = isset($headers['x-flash-cache-nocache']) ? sanitize_text_field($headers['x-flash-cache-nocache']) : '';
+				if ('' === $reason) {
+					$reason = flash_cache_process::signal_in(is_array($control) ? implode(',', $control) : $control, $cookies);
+				}
 				if ('' !== $reason) {
-					// The page asked not to be cached: nothing is returned to store.
+					// The page asked not to be cached: nothing is returned to store, and no copy stays.
 					flash_cache_process::note_nocache($url, $reason);
+					flash_cache_process::drop_copy($url);
 					return $return;
 				}
 				flash_cache_dependencies::read_report(isset($headers['x-flash-cache-deps']) ? $headers['x-flash-cache-deps'] : '');

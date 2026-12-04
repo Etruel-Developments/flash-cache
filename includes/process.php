@@ -512,6 +512,38 @@ document.addEventListener("focusin", start, true);
 	}
 
 	/**
+	 * DONOTCACHEPAGE lives in the process that renders the page, so the plugin's own request
+	 * sends its reason in a header.
+	 */
+	public static function send_nocache_report($buffer) {
+		$reason = self::nocache_reason();
+		if ('' !== $reason && !headers_sent()) {
+			header('X-Flash-Cache-Nocache: ' . $reason);
+		}
+		return $buffer;
+	}
+
+	/** Removes the stored response of an address that asks not to be cached. */
+	public static function drop_copy($url) {
+		$parts = explode('?', (string) $url, 2);
+		$query = array();
+		if (isset($parts[1])) {
+			parse_str($parts[1], $query);
+		}
+		$path  = trailingslashit(flash_cache_get_cache_root() . flash_cache_get_server_name() . '/' . flash_cache_url_to_path($parts[0]));
+		$key   = self::request_key($query);
+		$names = array('requests/' . $key . '.html', 'requests/' . $key . '.header', 'requests/' . $key . '.php');
+		if (self::request_key(array()) === $key) {
+			array_push($names, 'index-cache.html', 'index-cache.html.gz');
+		}
+		foreach ($names as $name) {
+			if (is_file($path . $name)) {
+				flash_cache_delete_file($path . $name);
+			}
+		}
+	}
+
+	/**
 	 * Remembers the last pages that asked not to be cached, for the settings screen. It writes only
 	 * when a page or its reason is new, so a busy page costs nothing after the first visit.
 	 */
@@ -532,9 +564,10 @@ document.addEventListener("focusin", start, true);
 	public static function process_patterns() {
 
 		if (isset($_COOKIE["flash_cache"]) || isset($_COOKIE["flash_cache_backend"])) {
-			// The plugin's own request for a page tells the process that stores it which codes it
-			// asked for and which posts it shows.
+			// The plugin's own request for a page tells the process that stores it whether the page
+			// asks not to be cached, which codes it asked for and which posts it shows.
 			if (isset($_COOKIE["flash_cache"])) {
+				ob_start(array(__CLASS__, 'send_nocache_report'));
 				flash_cache_codes::report();
 				if (flash_cache_dependencies::enabled()) {
 					flash_cache_dependencies::report();
