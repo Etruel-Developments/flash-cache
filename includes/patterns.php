@@ -363,6 +363,8 @@ class flash_cache_patterns {
 						<td>
 						<p class="description">' .
 		__('The kinds of pages this pattern applies to; unchecked types are left to the other patterns. Each page follows the first pattern in the Patterns list that applies to it, and the Default pattern is always last.', 'flash-cache') .
+		'</p><p class="description">' .
+		__('A page must be one of the checked types and also meet the URL rules below.', 'flash-cache') .
 		'<div class="checkbox-group">
 								<input type="checkbox" value="1" name="page_type[single]" ' . checked(1, $values['page_type']['single'], false) . ' />' . __('Single posts and pages', 'flash-cache') . '
 							</div>';
@@ -685,6 +687,11 @@ class flash_cache_patterns {
 			return false;
 		}
 		if (( defined('FLASH_CACHE_STOP_PROPAGATION') && FLASH_CACHE_STOP_PROPAGATION)) {
+			return false;
+		}
+		// Only the pattern's own edit form writes its fields: a new draft keeps the defaults, and
+		// trashing or restoring a pattern keeps what it has.
+		if (!isset($_POST['post_ID']) || (int) $_POST['post_ID'] !== (int) $post_id) {
 			return false;
 		}
 

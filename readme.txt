@@ -179,6 +179,7 @@ Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post
 * New option to respect the no-cache requests of other plugins, for stores, courses, memberships and booking sites.
 * New option to leave unstored the pages built for visitors with personal cookies.
 * Cache patterns accept any or all of their URL texts, and URL rules now see the query string, such as add-to-cart.
+* A new cache pattern starts with every page type selected, ready for your URL rules, and a restored pattern comes back with all its settings.
 * One cached copy looks right over HTTP and HTTPS: styles, scripts, fonts and media load with each visitor's own protocol.
 * Forms on cached pages work with cookie-based protections, such as anti-spam checks: the cookies arrive when a visitor starts filling the form.
 

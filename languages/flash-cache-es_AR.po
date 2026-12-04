@@ -759,6 +759,10 @@ msgstr "Tipos de página"
 msgid "The kinds of pages this pattern applies to; unchecked types are left to the other patterns. Each page follows the first pattern in the Patterns list that applies to it, and the Default pattern is always last."
 msgstr "Los tipos de página a los que se aplica este patrón; los tipos sin marcar quedan para los demás patrones. Cada página sigue el primer patrón de la lista de patrones que se le aplica, y el patrón por defecto va siempre al final."
 
+#: includes/patterns.php:368
+msgid "A page must be one of the checked types and also meet the URL rules below."
+msgstr "La página tiene que ser de uno de los tipos marcados y además cumplir las reglas de URL de más abajo."
+
 #: includes/patterns.php:367
 msgid "Single posts and pages"
 msgstr "Entradas y páginas individuales"

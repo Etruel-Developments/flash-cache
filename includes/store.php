@@ -275,7 +275,7 @@ class flash_cache_store {
 			$dismiss = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_dismiss'), 'flash_cache_store_dismiss');
 			echo '<div class="notice notice-info"><p><strong>' . esc_html(sprintf(__('Flash Cache found %s.', 'flash-cache'), implode(', ', $labels))) . '</strong> '
 			. esc_html__('Keep carts, checkouts and accounts out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the store stays cached.', 'flash-cache') . '</p>'
-			. '<p><a class="button button-primary" href="' . esc_url($apply) . '">' . esc_html__('Apply recommended settings', 'flash-cache') . '</a> '
+			. '<p style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><a class="button button-primary" href="' . esc_url($apply) . '">' . esc_html__('Apply recommended settings', 'flash-cache') . '</a> '
 			. '<a class="button" href="' . esc_url(admin_url('admin.php?page=flash_cache_store')) . '">' . esc_html__('Review first', 'flash-cache') . '</a> '
 			. '<a class="button-link" href="' . esc_url($dismiss) . '">' . esc_html__('Not now', 'flash-cache') . '</a></p></div>';
 			return;
