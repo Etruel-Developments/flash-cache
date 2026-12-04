@@ -51,13 +51,8 @@ class flash_cache_dependencies {
 			add_action($hook, array(__CLASS__, 'on_meta'), 10, 4);
 		}
 		add_action('transition_comment_status', array(__CLASS__, 'on_comment_status'), 10, 3);
-		add_action('woocommerce_update_product', array(__CLASS__, 'on_product'));
-		add_action('woocommerce_update_product_variation', array(__CLASS__, 'on_variation'));
-		add_action('woocommerce_product_set_stock', array(__CLASS__, 'on_stock'));
-		add_action('woocommerce_variation_set_stock', array(__CLASS__, 'on_stock'));
-		add_action('edd_complete_purchase', array(__CLASS__, 'on_edd_sale'));
-		add_action('woocommerce_product_set_stock_status', array(__CLASS__, 'on_product'));
-		add_action('woocommerce_variation_set_stock_status', array(__CLASS__, 'on_variation'));
+		// Integrations add here the actions of their plugins that change what a page shows.
+		do_action('flash_cache_watch_dependencies');
 	}
 
 	public static function create_tables() {
@@ -228,7 +223,7 @@ class flash_cache_dependencies {
 	public static function on_meta($meta_id, $post_id, $key, $value) {
 		static $keys = null;
 		if (null === $keys) {
-			$keys = array_flip((array) apply_filters('flash_cache_dependency_meta_keys', array('edd_price', 'edd_variable_prices', '_edd_sl_version', '_edd_sl_changelog', 'total_sales')));
+			$keys = array_flip((array) apply_filters('flash_cache_dependency_meta_keys', array()));
 		}
 		if (isset($keys[$key])) {
 			self::changed(array((int) $post_id));
@@ -241,31 +236,8 @@ class flash_cache_dependencies {
 		}
 	}
 
-	/** A completed Easy Digital Downloads order changes the sales shown for each download it holds. */
-	public static function on_edd_sale($order_id) {
-		if (!function_exists('edd_get_order_items')) {
-			return;
-		}
-		$ids = array();
-		foreach (edd_get_order_items(array('order_id' => (int) $order_id, 'number' => 100)) as $item) {
-			$ids[] = (int) $item->product_id;
-		}
-		self::changed($ids);
-	}
-
 	public static function on_product($product_id) {
 		self::changed(array((int) $product_id));
-	}
-
-	public static function on_variation($variation_id) {
-		self::changed(array((int) wp_get_post_parent_id($variation_id)));
-	}
-
-	public static function on_stock($product) {
-		if (is_object($product) && method_exists($product, 'get_id')) {
-			$id = (int) $product->get_id();
-			self::changed(array($product->is_type('variation') ? (int) $product->get_parent_id() : $id));
-		}
 	}
 
 	/**

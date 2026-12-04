@@ -2,7 +2,7 @@
 
 /**
  * @package         etruel\Flash Cache
- * @subpackage      Online stores
+ * @subpackage      Integrations
  * @author          Esteban Truelsegaard
  */
 // Exit if accessed directly
@@ -10,110 +10,146 @@ if (!defined('ABSPATH'))
 	exit;
 
 /**
- * Online stores (WooCommerce, Easy Digital Downloads and any plugin that registers itself with
- * flash_cache_store_providers). Nothing here runs on a front-end visit except one filter: the
- * recommended setup is made of what Flash Cache already has, a "Don't cache" pattern first in the
- * list and names in the cookie lists, applied from an admin notice and restored from its own screen.
+ * Recommended settings for other plugins, such as online stores. Each file of includes/integrations/
+ * describes one plugin, and flash_cache_integrations lets other code add its own with the same keys,
+ * all optional but the first two:
+ *
+ *   'label'   => 'My Plugin',
+ *   'active'  => defined('MY_PLUGIN_VERSION'),
+ *   'options' => array('honor_nocache', 'refresh_dependents'), // Advanced options it needs on.
+ *   'preset'  => callable returning any of: 'pages' (IDs), 'shortcodes' and 'blocks' (published pages
+ *                that use them), 'queries' (texts of addresses), 'cookies' (visitors who carry them
+ *                get the live site), 'personal' (pages built for visitors who carry them are not
+ *                stored). Everything in the first four goes to a "Don't cache" pattern, first in the list.
+ *   'hooks'   => callable run on every request while the plugin is active, such as to tell which
+ *                changes refresh pages (add the actions inside flash_cache_watch_dependencies).
+ *
+ * A preset is offered by an admin notice and restored from its own screen. A front-end visit only
+ * loads the files and runs 'hooks'.
  */
-class flash_cache_store {
+class flash_cache_integrations {
 
-	const OPTION = 'flash_cache_store';
+	const OPTION = 'flash_cache_integrations';
+	const FILES	 = 'flash_cache_integration_files';
 
 	public static function hooks() {
 		add_filter('flash_cache_default_advanced_options', array(__CLASS__, 'default_options'));
+		// Before flash_cache_dependencies registers its own hooks.
+		add_action('init', array(__CLASS__, 'run_hooks'), 5);
 		if (!is_admin()) {
 			return;
 		}
 		add_action('admin_menu', array(__CLASS__, 'admin_menu'), 20);
 		add_action('admin_notices', array(__CLASS__, 'notice'));
 		add_filter('flash_cache_menu_after_general', array(__CLASS__, 'menu_link'), 20, 2);
-		add_action('admin_post_flash_cache_store_apply', array(__CLASS__, 'handle_apply'));
-		add_action('admin_post_flash_cache_store_dismiss', array(__CLASS__, 'handle_dismiss'));
-		add_action('admin_post_flash_cache_store_remove', array(__CLASS__, 'handle_remove'));
+		add_action('admin_post_flash_cache_integrations_apply', array(__CLASS__, 'handle_apply'));
+		add_action('admin_post_flash_cache_integrations_dismiss', array(__CLASS__, 'handle_dismiss'));
+		add_action('admin_post_flash_cache_integrations_remove', array(__CLASS__, 'handle_remove'));
 	}
 
-	/**
-	 * The store plugins that are active, id => array('label' => ...). A plugin adds its own through
-	 * flash_cache_store_providers with the same shape plus 'active' => bool.
-	 */
-	public static function providers() {
-		static $found = null;
-		if (null !== $found && did_action('plugins_loaded')) {
-			return $found;
+	/** Names of the files in includes/integrations/. The folder is read in the admin and once per version. */
+	private static function files() {
+		$stored = get_option(self::FILES, array());
+		if (!is_admin() && isset($stored['version']) && FLASH_CACHE_VERSION === $stored['version']) {
+			return (array) $stored['ids'];
 		}
-		$all   = apply_filters('flash_cache_store_providers', array(
-			'woocommerce' => array('label' => 'WooCommerce', 'active' => defined('WC_VERSION')),
-			'edd'		  => array('label' => 'Easy Digital Downloads', 'active' => defined('EDD_VERSION') || class_exists('Easy_Digital_Downloads', false)),
-		));
-		$found = array();
-		foreach ($all as $id => $provider) {
-			if (!empty($provider['active'])) {
-				$found[$id] = $provider;
+		$ids = array();
+		foreach ((array) glob(FLASH_CACHE_PLUGIN_DIR . 'includes/integrations/*.php') as $file) {
+			$ids[] = basename($file, '.php');
+		}
+		$now = array('version' => FLASH_CACHE_VERSION, 'ids' => $ids);
+		if ($stored !== $now) {
+			update_option(self::FILES, $now);
+		}
+		return $ids;
+	}
+
+	private static function bundled() {
+		static $bundled = null;
+		if (null === $bundled) {
+			$bundled = array();
+			foreach (self::files() as $id) {
+				$file = FLASH_CACHE_PLUGIN_DIR . 'includes/integrations/' . $id . '.php';
+				if (is_file($file)) {
+					$bundled[$id] = require $file;
+				}
 			}
 		}
-		return $found;
+		return $bundled;
+	}
+
+	/** The integrations of the plugins that are active, id => definition. */
+	public static function active() {
+		static $found = null;
+		if (null !== $found) {
+			return $found;
+		}
+		$active = array();
+		foreach ((array) apply_filters('flash_cache_integrations', self::bundled()) as $id => $integration) {
+			if (!empty($integration['active'])) {
+				$active[$id] = $integration;
+			}
+		}
+		// Until "init" some plugin or its filter may still be on the way.
+		if (did_action('init')) {
+			$found = $active;
+		}
+		return $active;
+	}
+
+	/** The active ones that have settings to recommend. */
+	public static function offered() {
+		return array_filter(self::active(), static function ($integration) {
+			return !empty($integration['preset']);
+		});
 	}
 
 	public static function detected() {
-		return (bool) self::providers();
+		return (bool) self::offered();
 	}
 
-	/** Respect no-cache requests starts on while a store plugin is active. */
+	public static function run_hooks() {
+		foreach (self::active() as $integration) {
+			if (!empty($integration['hooks'])) {
+				call_user_func($integration['hooks']);
+			}
+		}
+	}
+
+	/** The Advanced options the active integrations need. */
+	private static function needed_options() {
+		$needed = array();
+		foreach (self::active() as $integration) {
+			$needed = array_merge($needed, (array) ($integration['options'] ?? array()));
+		}
+		return array_values(array_unique($needed));
+	}
+
+	/** Those options start on while their plugin is active. */
 	public static function default_options($options) {
-		if (self::detected()) {
-			$options['honor_nocache']	  = true;
-			$options['refresh_dependents'] = true;
+		foreach (self::needed_options() as $option) {
+			$options[$option] = true;
 		}
 		return $options;
 	}
 
 	public static function state() {
-		return wp_parse_args(get_option(self::OPTION, array()), array('applied' => array(), 'dismissed' => array(), 'pattern' => 0, 'signals' => false));
+		return wp_parse_args(get_option(self::OPTION, array()), array('applied' => array(), 'dismissed' => array(), 'pattern' => 0, 'options' => array()));
 	}
 
 	/* --------------------------------------------------------------- the recommended setup */
 
 	/**
-	 * What one store plugin needs: 'urls' (addresses and query texts for the first pattern),
-	 * 'cookies' (visitors who carry them get the live site) and 'personal' (pages built for visitors
-	 * who carry them are not stored). Only admin code calls this: it reads pages from the database.
+	 * What one integration recommends, with 'urls': the addresses and query texts for the pattern.
+	 * Only admin code calls this: it reads pages from the database.
 	 */
 	public static function preset($id) {
-		$base = array('pages' => array(), 'shortcodes' => array(), 'blocks' => array(), 'queries' => array(), 'cookies' => array(), 'personal' => array());
-		if ('woocommerce' === $id) {
-			$pages = array();
-			foreach (array('cart', 'checkout', 'myaccount') as $page) {
-				$pages[] = function_exists('wc_get_page_id') ? (int) wc_get_page_id($page) : 0;
-			}
-			$base = array_merge($base, array(
-				'pages'		 => $pages,
-				'shortcodes' => array('woocommerce_cart', 'woocommerce_checkout', 'woocommerce_my_account', 'woocommerce_order_tracking'),
-				'blocks'	 => array('woocommerce/cart', 'woocommerce/checkout'),
-				'queries'	 => array('add-to-cart=', 'remove_item=', 'removed_item=', 'undo_item=', 'order_again=', 'wc-ajax=', 'wc-api=', 'download_file='),
-				'cookies'	 => array('woocommerce_items_in_cart', 'woocommerce_cart_hash', 'wp_woocommerce_session_'),
-				'personal'	 => array('woocommerce_recently_viewed'),
-			));
-		} elseif ('edd' === $id) {
-			$pages = array();
-			foreach (array('purchase_page', 'success_page', 'failure_page', 'confirmation_page', 'purchase_history_page', 'login_redirect_page') as $option) {
-				$pages[] = function_exists('edd_get_option') ? (int) edd_get_option($option, 0) : 0;
-			}
-			$base = array_merge($base, array(
-				'pages'		 => $pages,
-				'shortcodes' => array('download_checkout', 'edd_login', 'edd_register', 'download_history', 'purchase_history', 'edd_profile_editor', 'edd_receipt', 'edd_license_keys', 'edd_subscriptions', 'edd_invoices'),
-				'blocks'	 => array('edd/checkout', 'edd/confirmation', 'edd/receipt', 'edd/order-history', 'edd/user-downloads', 'edd/profile-editor', 'edd/login', 'edd/register'),
-				'queries'	 => array('edd_action=', 'edd-listener=', 'eddfile=', 'payment_key='),
-				'cookies'	 => array('edd_items_in_cart', 'edd_session_'),
-			));
+		$preset  = array('pages' => array(), 'shortcodes' => array(), 'blocks' => array(), 'queries' => array(), 'cookies' => array(), 'personal' => array());
+		$offered = self::offered();
+		if (isset($offered[$id])) {
+			$preset = array_merge($preset, (array) call_user_func($offered[$id]['preset']));
 		}
-		// Referral links set the affiliate's cookies while WordPress builds the page: they must reach WordPress.
-		if (defined('AFFILIATEWP_VERSION') && function_exists('affiliate_wp')) {
-			$referral = (string) affiliate_wp()->tracking->get_referral_var();
-			$base['queries'][] = ('' !== $referral ? $referral : 'ref') . '=';
-			$base['shortcodes'] = array_merge($base['shortcodes'], array('affiliate_area', 'affiliate_login', 'affiliate_registration'));
-			$base['blocks']		= array_merge($base['blocks'], array('affiliatewp/'));
-		}
-		$preset = apply_filters('flash_cache_store_preset', $base, $id);
+		$preset = apply_filters('flash_cache_integration_preset', $preset, $id);
 		$ids	= array_map('intval', (array) $preset['pages']);
 		$ids	= array_merge($ids, self::pages_with($preset['shortcodes'], $preset['blocks']));
 		$urls	= array();
@@ -154,7 +190,7 @@ class flash_cache_store {
 	}
 
 	/**
-	 * Applies the recommended setup of every active store plugin. Run again, what an earlier run added
+	 * Applies the recommended setup of every active integration. Run again, what an earlier run added
 	 * is removed first, so a page that moved or a name that changed is corrected. Names and lines the
 	 * lists already held before are never recorded, so they are never removed; only $reset drops the
 	 * lines added to the pattern and the other changes made to it.
@@ -162,13 +198,13 @@ class flash_cache_store {
 	public static function apply($reset = false) {
 		$state	   = self::state();
 		$settings  = flash_cache_get_advanced_settings(true);
-		$providers = self::providers();
+		$providers = self::offered();
 		$recorded  = array();
 		foreach ($state['applied'] as $applied) {
 			$recorded = array_merge($recorded, (array) $applied['urls']);
 		}
 		$own = $reset ? array() : array_diff(self::pattern_lines((int) $state['pattern']), $recorded);
-		// A store plugin that is gone takes what it added with it, and is offered again if it returns.
+		// A plugin that is gone takes what it added with it, and is offered again if it returns.
 		foreach (array_diff_key($state['applied'], $providers) as $id => $applied) {
 			$settings['dont_cache_cookie'] = array_values(array_diff((array) $settings['dont_cache_cookie'], $applied['cookies']));
 			$settings['personal_cookie']   = array_values(array_diff((array) $settings['personal_cookie'], $applied['personal']));
@@ -193,11 +229,13 @@ class flash_cache_store {
 			$state['applied'][$id]	= array('time' => time(), 'cookies' => $added['cookies'], 'personal' => $added['personal'], 'urls' => $preset['urls']);
 			unset($state['dismissed'][$id]);
 		}
-		$settings['refresh_dependents'] = true;
-		if (empty($settings['honor_nocache'])) {
-			$settings['honor_nocache'] = true;
-			$state['signals']		   = true;
+		foreach (self::needed_options() as $option) {
+			if (empty($settings[$option])) {
+				$settings[$option]	= true;
+				$state['options'][] = $option;
+			}
 		}
+		$state['options'] = array_values(array_unique($state['options']));
 		$lines			  = array_values(array_unique(array_merge($lines, $own)));
 		$state['pattern'] = self::save_pattern($lines, (int) $state['pattern'], $reset);
 		update_option('flash_cache_advanced_settings', $settings);
@@ -206,7 +244,7 @@ class flash_cache_store {
 		self::refresh();
 	}
 
-	/** Takes out everything apply() added and the pattern, whichever store plugins are still active. */
+	/** Takes out everything apply() added and the pattern, whichever plugins are still active. */
 	public static function remove() {
 		$state	  = self::state();
 		$settings = flash_cache_get_advanced_settings(true);
@@ -214,8 +252,9 @@ class flash_cache_store {
 			$settings['dont_cache_cookie'] = array_values(array_diff((array) $settings['dont_cache_cookie'], $applied['cookies']));
 			$settings['personal_cookie']   = array_values(array_diff((array) $settings['personal_cookie'], $applied['personal']));
 		}
-		if ($state['signals'] && !self::detected()) {
-			$settings['honor_nocache'] = false;
+		// The options turned on by apply() go off again unless an active plugin still needs them.
+		foreach (array_diff($state['options'], self::needed_options()) as $option) {
+			$settings[$option] = false;
 		}
 		if ($state['pattern'] && 'flash_cache_patterns' === get_post_type($state['pattern'])) {
 			wp_delete_post($state['pattern'], true);
@@ -295,7 +334,7 @@ class flash_cache_store {
 			return;
 		}
 		$state	   = self::state();
-		$providers = self::providers();
+		$providers = self::offered();
 		$labels	   = array();
 		foreach ($providers as $id => $provider) {
 			if (!isset($state['applied'][$id]) && !isset($state['dismissed'][$id])) {
@@ -303,35 +342,35 @@ class flash_cache_store {
 			}
 		}
 		if ($labels) {
-			$apply	 = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_apply'), 'flash_cache_store_apply');
-			$dismiss = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_dismiss'), 'flash_cache_store_dismiss');
+			$apply	 = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_apply'), 'flash_cache_integrations_apply');
+			$dismiss = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_dismiss'), 'flash_cache_integrations_dismiss');
 			echo '<div class="notice notice-info"><p><strong>' . esc_html(sprintf(__('Flash Cache found %s.', 'flash-cache'), implode(', ', $labels))) . '</strong> '
 			. esc_html__('Keep carts, checkouts and accounts out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the store stays cached.', 'flash-cache') . '</p>'
 			. '<p style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><a class="button button-primary" href="' . esc_url($apply) . '">' . esc_html__('Apply recommended settings', 'flash-cache') . '</a> '
-			. '<a class="button" href="' . esc_url(admin_url('admin.php?page=flash_cache_store')) . '">' . esc_html__('Review first', 'flash-cache') . '</a> '
+			. '<a class="button" href="' . esc_url(admin_url('admin.php?page=flash_cache_integrations')) . '">' . esc_html__('Review first', 'flash-cache') . '</a> '
 			. '<a class="button-link" href="' . esc_url($dismiss) . '">' . esc_html__('Not now', 'flash-cache') . '</a></p></div>';
 			return;
 		}
 		$gone = array_diff_key($state['applied'], $providers);
 		if ($gone && !$providers) {
-			$remove = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_remove'), 'flash_cache_store_remove');
+			$remove = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_remove'), 'flash_cache_integrations_remove');
 			echo '<div class="notice notice-info"><p>' . esc_html__('The store plugin Flash Cache was set up for is no longer active.', 'flash-cache') . ' '
 			. '<a class="button" href="' . esc_url($remove) . '">' . esc_html__('Remove its settings', 'flash-cache') . '</a></p></div>';
 		}
 	}
 
 	public static function handle_apply() {
-		flash_cache_verify_admin_request('flash_cache_store_apply');
+		flash_cache_verify_admin_request('flash_cache_integrations_apply');
 		self::apply(!empty($_GET['reset']));
 		flash_cache_notices::add(__('Recommended settings for your store applied. The cache was emptied and fills again as visitors arrive.', 'flash-cache'));
-		wp_safe_redirect(admin_url('admin.php?page=flash_cache_store'));
+		wp_safe_redirect(admin_url('admin.php?page=flash_cache_integrations'));
 		exit;
 	}
 
 	public static function handle_dismiss() {
-		flash_cache_verify_admin_request('flash_cache_store_dismiss');
+		flash_cache_verify_admin_request('flash_cache_integrations_dismiss');
 		$state = self::state();
-		foreach (self::providers() as $id => $provider) {
+		foreach (self::offered() as $id => $provider) {
 			$state['dismissed'][$id] = time();
 		}
 		update_option(self::OPTION, $state);
@@ -339,7 +378,7 @@ class flash_cache_store {
 	}
 
 	public static function handle_remove() {
-		flash_cache_verify_admin_request('flash_cache_store_remove');
+		flash_cache_verify_admin_request('flash_cache_integrations_remove');
 		self::remove();
 		flash_cache_notices::add(__('The store settings were removed.', 'flash-cache'));
 		wp_safe_redirect(admin_url('admin.php?page=flash_cache_setting'));
@@ -350,7 +389,7 @@ class flash_cache_store {
 
 	public static function admin_menu() {
 		if (self::detected() || self::state()['applied']) {
-			add_submenu_page('flash_cache_setting', __('Online store', 'flash-cache'), __('Online store', 'flash-cache'), 'manage_options', 'flash_cache_store', array(__CLASS__, 'page'), 1);
+			add_submenu_page('flash_cache_setting', __('Online store', 'flash-cache'), __('Online store', 'flash-cache'), 'manage_options', 'flash_cache_integrations', array(__CLASS__, 'page'), 1);
 		}
 	}
 
@@ -359,9 +398,9 @@ class flash_cache_store {
 			return $html;
 		}
 		$screen = get_current_screen();
-		$active = $screen && 'flash-cache_page_flash_cache_store' === $screen->id ? ' active' : '';
+		$active = $screen && 'flash-cache_page_flash_cache_integrations' === $screen->id ? ' active' : '';
 		$cart	= '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM1 2v2h2l3.6 7.6-1.4 2.4A2 2 0 0 0 7 17h12v-2H7.4l1.1-2h7.5a2 2 0 0 0 1.8-1l3.6-6.5L20.2 4H5.2L4.3 2z"/></svg>';
-		return $html . '<a class="wpm_menu_link' . $active . '" href="admin.php?page=flash_cache_store"><span class="wpm_link_icon">' . $cart . '</span> <span class="wpm_link_text">' . esc_html__('Online store', 'flash-cache') . '</span></a>';
+		return $html . '<a class="wpm_menu_link' . $active . '" href="admin.php?page=flash_cache_integrations"><span class="wpm_link_icon">' . $cart . '</span> <span class="wpm_link_text">' . esc_html__('Online store', 'flash-cache') . '</span></a>';
 	}
 
 	public static function page() {
@@ -369,16 +408,16 @@ class flash_cache_store {
 			wp_die(esc_html__('You are not allowed to do this.', 'flash-cache'));
 		}
 		$state	   = self::state();
-		$providers = self::providers();
+		$providers = self::offered();
 		$settings  = flash_cache_get_advanced_settings(true);
-		$apply	   = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_apply'), 'flash_cache_store_apply');
-		$remove	   = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_remove'), 'flash_cache_store_remove');
+		$apply	   = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_apply'), 'flash_cache_integrations_apply');
+		$remove	   = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_remove'), 'flash_cache_integrations_remove');
 		// A store not set up yet is added to what is there; resetting is offered once all of them are.
 		$reset	   = $state['applied'] && !array_diff_key($providers, $state['applied']);
 
 		$buttons = '';
 		if ($providers) {
-			$href	  = $reset ? wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_apply&reset=1'), 'flash_cache_store_apply') : $apply;
+			$href	  = $reset ? wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_apply&reset=1'), 'flash_cache_integrations_apply') : $apply;
 			$buttons .= '<a class="button button-primary" href="' . esc_url($href) . '">' . esc_html($reset ? __('Reset to recommended', 'flash-cache') : __('Apply recommended settings', 'flash-cache')) . '</a>';
 			if ($state['applied']) {
 				$buttons .= '<a class="button" href="' . esc_url($remove) . '">' . esc_html__('Remove these settings', 'flash-cache') . '</a>';
@@ -443,4 +482,4 @@ class flash_cache_store {
 	}
 }
 
-flash_cache_store::hooks();
+flash_cache_integrations::hooks();

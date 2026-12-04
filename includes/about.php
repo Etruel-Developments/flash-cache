@@ -176,8 +176,8 @@ class flash_cache_about {
   <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div><h3><?php esc_html_e('One-click setup', 'flash-cache'); ?></h3><p><?php esc_html_e('A notice offers the recommended settings and the Online store screen shows what they do. “Reset to recommended” brings them back after any change.', 'flash-cache'); ?></p></div>
   <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6z"/></svg></div><h3><?php esc_html_e('Respects other plugins', 'flash-cache'); ?></h3><p><?php esc_html_e('Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not stored: ready for memberships, courses and bookings too.', 'flash-cache'); ?></p></div>
  </div>
- <?php if (flash_cache_store::detected()) : ?>
- <p style="margin-top:24px"><a class="fc-btn solid" href="<?php echo esc_url(admin_url('admin.php?page=flash_cache_store')); ?>"><?php echo esc_html(flash_cache_store::state()['applied'] ? __('Review my store settings', 'flash-cache') : __('Set up my store', 'flash-cache')); ?></a></p>
+ <?php if (flash_cache_integrations::detected()) : ?>
+ <p style="margin-top:24px"><a class="fc-btn solid" href="<?php echo esc_url(admin_url('admin.php?page=flash_cache_integrations')); ?>"><?php echo esc_html(flash_cache_integrations::state()['applied'] ? __('Review my store settings', 'flash-cache') : __('Set up my store', 'flash-cache')); ?></a></p>
  <?php endif; ?>
 </section>
 

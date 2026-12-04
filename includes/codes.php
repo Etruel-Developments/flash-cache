@@ -33,7 +33,6 @@ class flash_cache_codes {
 		add_filter('flash_cache_response_html', array(__CLASS__, 'scan'), 1, 2);
 		add_action('deactivated_plugin', array(__CLASS__, 'forget'));
 		add_action('switch_theme', array(__CLASS__, 'forget'));
-		add_filter('flash_cache_expiring_codes', array(__CLASS__, 'without_edd_tokens'), 10, 2);
 	}
 
 	/** WordPress runs this filter each time it makes a code for a visitor who is not logged in. */
@@ -74,9 +73,8 @@ class flash_cache_codes {
 
 	/** The codes printed in a page: action => code. */
 	public static function find($html) {
-		// Codes visitors do not depend on: WooCommerce renews its own while the page is open, and
-		// nothing checks the one Cookie Notice prints.
-		$ignored = (array) apply_filters('flash_cache_ignored_codes', array('wc_store_api', 'cn_save_cases'));
+		// Codes visitors do not depend on, such as the one Cookie Notice prints, which nothing checks.
+		$ignored = (array) apply_filters('flash_cache_ignored_codes', array('cn_save_cases'));
 		$found	 = array();
 		foreach (array_keys(self::$created + self::known()) as $action) {
 			$action = (string) $action;
@@ -90,24 +88,6 @@ class flash_cache_codes {
 		}
 		/** Lets an extension leave out codes a page does not depend on. */
 		return $found ? (array) apply_filters('flash_cache_expiring_codes', $found, $html) : $found;
-	}
-
-	/**
-	 * Easy Digital Downloads also signs its buy buttons with a token that does not expire, so they
-	 * work without the code. Its "Buy Now" buttons do need it.
-	 */
-	public static function without_edd_tokens($found, $html) {
-		foreach ($found as $action => $code) {
-			if (!str_starts_with((string) $action, 'edd-add-to-cart-') || !preg_match_all('#<button\b[^<>]*\sdata-nonce="' . $code . '"[^<>]*>#', $html, $buttons)) {
-				continue;
-			}
-			$signed = preg_grep('#^(?!.*edds-buy-now)(?=.*\sdata-token=")#s', $buttons[0]);
-			// Every place the code is printed is one of those buttons.
-			if (count($signed) === substr_count($html, $code)) {
-				unset($found[$action]);
-			}
-		}
-		return $found;
 	}
 
 	public static function scan($html, $url_to_cache = '') {

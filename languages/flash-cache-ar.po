@@ -48,7 +48,7 @@ msgid "Thank you!"
 msgstr "شكرًا!"
 
 #: includes/about.php:77 includes/functions.php:137 includes/patterns.php:874
-#: includes/store.php:369 includes/votes.php:91
+#: includes/integrations.php:369 includes/votes.php:91
 msgid "You are not allowed to do this."
 msgstr "لا تملك صلاحية القيام بهذا."
 
@@ -1219,7 +1219,7 @@ msgstr ""
 msgid "Visitors who send a cookie whose name contains one of these texts still get the stored page, but the page built for them is not stored, because it may hold their own content, such as a list of recently viewed products. Recommended for online stores, course, membership and booking sites."
 msgstr ""
 
-#: includes/settings.php:424 includes/store.php:438
+#: includes/settings.php:424 includes/integrations.php:438
 msgid "Respect no-cache requests"
 msgstr ""
 
@@ -1648,118 +1648,118 @@ msgstr "إحصاءات الذاكرة المؤقتة"
 msgid "Recount"
 msgstr "إعادة العدّ"
 
-#: includes/store.php:264
+#: includes/integrations.php:264
 msgid "Online store: never cached"
 msgstr ""
 
-#: includes/store.php:308
+#: includes/integrations.php:308
 #, php-format
 msgid "Flash Cache found %s."
 msgstr ""
 
-#: includes/store.php:309
+#: includes/integrations.php:309
 msgid "Keep carts, checkouts and accounts out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the store stays cached."
 msgstr ""
 
-#: includes/store.php:310 includes/store.php:382
+#: includes/integrations.php:310 includes/integrations.php:382
 msgid "Apply recommended settings"
 msgstr ""
 
-#: includes/store.php:311
+#: includes/integrations.php:311
 msgid "Review first"
 msgstr ""
 
-#: includes/store.php:312
+#: includes/integrations.php:312
 msgid "Not now"
 msgstr ""
 
-#: includes/store.php:318
+#: includes/integrations.php:318
 msgid "The store plugin Flash Cache was set up for is no longer active."
 msgstr ""
 
-#: includes/store.php:319
+#: includes/integrations.php:319
 msgid "Remove its settings"
 msgstr ""
 
-#: includes/store.php:326
+#: includes/integrations.php:326
 msgid "Recommended settings for your store applied. The cache was emptied and fills again as visitors arrive."
 msgstr ""
 
-#: includes/store.php:344
+#: includes/integrations.php:344
 msgid "The store settings were removed."
 msgstr ""
 
-#: includes/store.php:353 includes/store.php:364 includes/store.php:388
+#: includes/integrations.php:353 includes/integrations.php:364 includes/integrations.php:388
 msgid "Online store"
 msgstr ""
 
-#: includes/store.php:394
+#: includes/integrations.php:394
 msgid "Detected"
 msgstr ""
 
-#: includes/store.php:396
+#: includes/integrations.php:396
 msgid "No store plugin is active."
 msgstr ""
 
-#: includes/store.php:403
+#: includes/integrations.php:403
 #, php-format
 msgid "recommended settings applied on %s"
 msgstr ""
 
-#: includes/store.php:407
+#: includes/integrations.php:407
 msgid "recommended settings not applied"
 msgstr ""
 
-#: includes/store.php:411
+#: includes/integrations.php:411
 msgid "Carts, checkouts and accounts are personal and change on every visit, so they must never be stored. Everything else in your store, such as the shop, products and categories, stays cached."
 msgstr ""
 
-#: includes/store.php:413
+#: includes/integrations.php:413
 msgid "A store page changed since these settings were applied."
 msgstr ""
 
-#: includes/store.php:413
+#: includes/integrations.php:413
 msgid "Update the addresses"
 msgstr ""
 
-#: includes/store.php:382
+#: includes/integrations.php:382
 msgid "Reset to recommended"
 msgstr ""
 
-#: includes/store.php:384
+#: includes/integrations.php:384
 msgid "Remove these settings"
 msgstr ""
 
-#: includes/store.php:422
+#: includes/integrations.php:422
 msgid "Never cached"
 msgstr ""
 
-#: includes/store.php:427
+#: includes/integrations.php:427
 #, php-format
 msgid "They live in the pattern “%s”, first in the list. You can edit it like any other pattern."
 msgstr ""
 
-#: includes/store.php:427
+#: includes/integrations.php:427
 msgid "Lines you add to it stay until you use “Reset to recommended”."
 msgstr ""
 
-#: includes/store.php:432
+#: includes/integrations.php:432
 msgid "Visitors sent to the live site"
 msgstr ""
 
-#: includes/store.php:436
+#: includes/integrations.php:436
 msgid "A visitor with one of these cookies, such as a cart, always gets the live page. Edit the list in Advanced options."
 msgstr ""
 
-#: includes/store.php:439
+#: includes/integrations.php:439
 msgid "On: pages that ask not to be cached are not stored."
 msgstr ""
 
-#: includes/store.php:439
+#: includes/integrations.php:439
 msgid "Off."
 msgstr ""
 
-#: includes/store.php:440
+#: includes/integrations.php:440
 msgid "Change in Advanced options"
 msgstr ""
 

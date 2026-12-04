@@ -103,7 +103,7 @@ class Flash_Cache {
 		require_once FLASH_CACHE_PLUGIN_DIR . 'includes/preload.php';
 		require_once FLASH_CACHE_PLUGIN_DIR . 'includes/about.php';
 		require_once FLASH_CACHE_PLUGIN_DIR . 'includes/compat.php';
-		require_once FLASH_CACHE_PLUGIN_DIR . 'includes/store.php';
+		require_once FLASH_CACHE_PLUGIN_DIR . 'includes/integrations.php';
 		require_once FLASH_CACHE_PLUGIN_DIR . 'includes/dependencies.php';
 		require_once FLASH_CACHE_PLUGIN_DIR . 'includes/codes.php';
 		require_once FLASH_CACHE_PLUGIN_DIR . 'includes/votes.php';

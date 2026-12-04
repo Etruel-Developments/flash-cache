@@ -150,6 +150,21 @@ Flash Cache connects to a service only when you press a button that says so:
 
 Yes. When either plugin is active, Flash Cache shows a notice offering the recommended settings. Applying them keeps carts, checkouts and customer accounts out of the cache, sends visitors with a cart to the live site and refreshes the pages that show a product when its price or stock changes. You can review everything on the Online store screen. Addresses you add to the store pattern are kept when another store is set up or the pages are updated, and "Reset to recommended" restores the original list.
 
+= Can another plugin get its own recommended settings? =
+
+Yes. WooCommerce, Easy Digital Downloads and AffiliateWP are described in one file each, and developers can add theirs with the `flash_cache_integrations` filter: the pages and addresses never to cache, the cookies of the visitors who get the live site, the options to turn on and the changes that refresh pages. Flash Cache then offers them like the ones it includes.
+
+    add_filter('flash_cache_integrations', function ($integrations) {
+        $integrations['my-plugin'] = array(
+            'label'  => 'My Plugin',
+            'active' => defined('MY_PLUGIN_VERSION'),
+            'preset' => function () {
+                return array('shortcodes' => array('my_account'), 'queries' => array('my_action='), 'cookies' => array('my_session_'));
+            },
+        );
+        return $integrations;
+    });
+
 = A counter or a form stops working on cached pages. What can I do? =
 
 Some plugins print a security code that is good for 12 to 24 hours, and a page cached longer keeps the old one. Cache updates shows which plugin or theme does it, and [this guide](https://etruel.com/question/flash-cache-expiring-codes/) explains how to keep it working.
@@ -188,6 +203,7 @@ Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post
 * Made for online stores: WooCommerce and Easy Digital Downloads are recognised, and one click keeps carts, checkouts and accounts out of the cache while the shop and its products stay static.
 * Prices, stock, sales, reviews and download versions stay right: only the pages that show a changed product are refreshed, even after an import, an order or an API update.
 * New "Online store" screen with the recommended settings and a "Reset to recommended" button. Addresses you add to the store pattern are kept until you use it.
+* AffiliateWP gets its own recommended settings, and developers can describe other plugins with the new `flash_cache_integrations` filter.
 * New option to respect the no-cache requests of other plugins, for stores, courses, memberships and booking sites.
 * New option to leave unstored the pages built for visitors with personal cookies.
 * Cache patterns accept any or all of their URL texts, and URL rules now see the query string, such as add-to-cart.
