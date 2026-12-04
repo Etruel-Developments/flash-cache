@@ -181,6 +181,7 @@ Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post
 * Cache patterns accept any or all of their URL texts, and URL rules now see the query string, such as add-to-cart.
 * A new cache pattern starts with every page type selected, ready for your URL rules, and a restored pattern comes back with all its settings.
 * One cached copy looks right over HTTP and HTTPS: styles, scripts, fonts and media load with each visitor's own protocol.
+* The "News site" browser cache setting keeps front pages and listings checked on every visit on LiteSpeed Enterprise too.
 * Cache updates names the plugins and themes whose expiring security codes end up in cached pages, with a guide to handle them.
 * Forms on cached pages work with cookie-based protections, such as anti-spam checks: the cookies arrive when a visitor starts filling the form.
 

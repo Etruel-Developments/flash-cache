@@ -64,8 +64,12 @@ class flash_cache_version {
 
 	/**
 	 * The cache starts clean: stored pages serve both protocols, and a store keeps no personal page.
+	 * A "News site" gets its rules written again, with the current browser cache headers.
 	 */
 	private static function update_to_4_1() {
+		if (flash_cache_get_general_settings()['activate'] && 'news' === (flash_cache_get_advanced_settings()['site_type'] ?? '') && !flash_cache_enviroment::is_nginx()) {
+			flash_cache_update_htaccess();
+		}
 		flash_cache_purge_all();
 		update_option('flash_cache_updated_4_1', 1);
 	}

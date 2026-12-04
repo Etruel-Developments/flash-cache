@@ -589,6 +589,8 @@ function flash_cache_get_htaccess_info() {
 		$cache_rules[]	 = 'Header set Cache-Control "max-age=' . absint($advanced_settings['ttl_default']) . ', public"';
 		if ('news' === ($advanced_settings['site_type'] ?? '')) {
 			$cache_rules[] = 'Header set Cache-Control "no-cache" env=REDIRECT_FLASH_CACHE_FRESH';
+			// LiteSpeed Enterprise keeps the name through the internal rewrite; Apache adds the prefix.
+			$cache_rules[] = 'Header set Cache-Control "no-cache" env=FLASH_CACHE_FRESH';
 		}
 		$cache_rules[]	 = '</IfModule>';
 		$cache_rules[]	 = '</FilesMatch>';
