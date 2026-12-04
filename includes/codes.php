@@ -33,6 +33,7 @@ class flash_cache_codes {
 		add_filter('flash_cache_response_html', array(__CLASS__, 'scan'), 1, 2);
 		add_action('deactivated_plugin', array(__CLASS__, 'forget'));
 		add_action('switch_theme', array(__CLASS__, 'forget'));
+		add_filter('flash_cache_expiring_codes', array(__CLASS__, 'without_edd_tokens'), 10, 2);
 	}
 
 	/** WordPress runs this filter each time it makes a code for a visitor who is not logged in. */
@@ -84,6 +85,25 @@ class flash_cache_codes {
 			$code = self::current($action);
 			if (false !== strpos($html, $code)) {
 				$found[$action] = $code;
+			}
+		}
+		/** Lets an extension leave out codes a page does not depend on. */
+		return $found ? (array) apply_filters('flash_cache_expiring_codes', $found, $html) : $found;
+	}
+
+	/**
+	 * Easy Digital Downloads also signs its buy buttons with a token that does not expire, so they
+	 * work without the code. Its "Buy Now" buttons do need it.
+	 */
+	public static function without_edd_tokens($found, $html) {
+		foreach ($found as $action => $code) {
+			if (!str_starts_with((string) $action, 'edd-add-to-cart-') || !preg_match_all('#<button\b[^<>]*\sdata-nonce="' . $code . '"[^<>]*>#', $html, $buttons)) {
+				continue;
+			}
+			$signed = preg_grep('#^(?!.*edds-buy-now)(?=.*\sdata-token=")#s', $buttons[0]);
+			// Every place the code is printed is one of those buttons.
+			if (count($signed) === substr_count($html, $code)) {
+				unset($found[$action]);
 			}
 		}
 		return $found;
@@ -166,7 +186,15 @@ class flash_cache_codes {
 
 	public static function send_report($buffer) {
 		if (self::$created && !headers_sent()) {
-			header(self::HEADER . ': ' . wp_json_encode(array_slice(self::$created, 0, 50, true)));
+			// Kept short: servers refuse a response whose headers do not fit their buffer.
+			$send = array();
+			foreach (self::$created as $action => $owner) {
+				if (strlen(wp_json_encode($send + array($action => $owner))) > 1000) {
+					break;
+				}
+				$send[$action] = $owner;
+			}
+			header(self::HEADER . ': ' . wp_json_encode($send));
 		}
 		return $buffer;
 	}
@@ -189,7 +217,7 @@ class flash_cache_codes {
 		}
 		if ('plugin' === $type) {
 			require_once ABSPATH . 'wp-admin/includes/plugin.php';
-			foreach (get_plugins() as $file => $data) {
+			foreach (get_plugins() + get_mu_plugins() as $file => $data) {
 				if (strtok($file, '/') === $folder) {
 					return $data['Name'];
 				}
@@ -225,7 +253,7 @@ class flash_cache_codes {
 		if (!$list) {
 			echo '<p>' . esc_html__('No expiring codes in the pages cached lately.', 'flash-cache') . '</p>';
 		}
-		$help = apply_filters('flash_cache_expiring_codes_help_url', 'https://etruel.com/flash-cache-expiring-codes/');
+		$help = apply_filters('flash_cache_expiring_codes_help_url', 'https://etruel.com/question/flash-cache-expiring-codes/');
 		echo '<p class="description">' . esc_html__('These codes last 12 to 24 hours. A page cached longer may stop working.', 'flash-cache') . ' <a href="' . esc_url($help) . '" target="_blank" rel="noopener">' . esc_html__('How to avoid it', 'flash-cache') . '</a></p>';
 		if ('' !== $choices) {
 			echo $choices;
