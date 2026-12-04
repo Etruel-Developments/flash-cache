@@ -296,13 +296,35 @@ document.addEventListener("focusin", start, true);
 		));
 	}
 
+	private static function is_tracking_name($name) {
+		return (bool) preg_match('/^(utm_[a-z]+|fbclid|gclid|gclsrc|dclid|msclkid|mc_cid|mc_eid|_ga|_gl)$/i', (string) $name);
+	}
+
+	/**
+	 * The query string as the URL rules read it: tracking parameters go last, so a text such as
+	 * "?s=" decides alike for every address that shares a cache key.
+	 */
+	private static function rules_query($query) {
+		$own  = array();
+		$tags = array();
+		foreach (explode('&', (string) $query) as $pair) {
+			$name = explode('=', $pair, 2);
+			if (self::is_tracking_name(urldecode($name[0]))) {
+				$tags[] = $pair;
+			} else {
+				$own[] = $pair;
+			}
+		}
+		return implode('&', array_merge($own, $tags));
+	}
+
 	/**
 	 * Cache key of a request in PHP mode: the query string without tracking parameters, in a
 	 * stable order. includes/cache.tpl computes the same key; both must change together.
 	 */
 	public static function request_key(array $query) {
 		foreach (array_keys($query) as $name) {
-			if (preg_match('/^(utm_[a-z]+|fbclid|gclid|gclsrc|dclid|msclkid|mc_cid|mc_eid|_ga|_gl)$/i', (string) $name)) {
+			if (self::is_tracking_name($name)) {
 				unset($query[$name]);
 			}
 		}
@@ -399,7 +421,7 @@ document.addEventListener("focusin", start, true);
 		// A visit is matched on the address the visitor asked for, query string included.
 		$match_url = $current_url;
 		if (self::$template_redirect && !empty($_SERVER['QUERY_STRING'])) {
-			$match_url .= '?' . wp_unslash($_SERVER['QUERY_STRING']);
+			$match_url .= '?' . self::rules_query(wp_unslash($_SERVER['QUERY_STRING']));
 		}
 
 		$kind = flash_cache_patterns::page_kind($current_query);
