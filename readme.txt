@@ -24,7 +24,7 @@ It is built around one principle: performance comes first. Every feature is desi
 
 **Flash Cache recognises WooCommerce and Easy Digital Downloads and sets itself up for them in one click.** The shop, the products and the categories are served as static files, while the carts, checkouts and accounts of your customers always come live from WordPress.
 
-* **One-click setup.** When a store plugin is active, Flash Cache offers its recommended settings; "Reset to recommended" restores them at any time, and a dedicated Online store screen shows exactly what is kept out of the cache.
+* **One-click setup.** When a store plugin is active, Flash Cache offers its recommended settings; lines you add yourself stay in place when you apply them again, "Reset to recommended" restores them at any time, and a dedicated Online store screen shows exactly what is kept out of the cache.
 * **Carts, checkouts and accounts are never cached,** found by the page options of the store plugin and by their shortcodes or blocks, together with the add-to-cart, listener and download links of the store, and AffiliateWP referral links and affiliate pages.
 * **Visitors with items in their cart always get the live site.** Everyone else gets the cached page in a fraction of a millisecond.
 * **Prices and stock stay right.** When a price, a stock level, a sale, a review or a download version changes, even through an import, an order or the API, only the pages that show that product are refreshed: the product, the shop, its categories and the home page. Large catalogs are refreshed a few pages at a time.
@@ -148,7 +148,7 @@ Flash Cache connects to a service only when you press a button that says so:
 
 = Does Flash Cache work with WooCommerce and Easy Digital Downloads? =
 
-Yes. When either plugin is active, Flash Cache shows a notice offering the recommended settings. Applying them keeps carts, checkouts and customer accounts out of the cache, sends visitors with a cart to the live site and refreshes the pages that show a product when its price or stock changes. You can review everything on the Online store screen and restore it with "Reset to recommended".
+Yes. When either plugin is active, Flash Cache shows a notice offering the recommended settings. Applying them keeps carts, checkouts and customer accounts out of the cache, sends visitors with a cart to the live site and refreshes the pages that show a product when its price or stock changes. You can review everything on the Online store screen. Addresses you add to the store pattern are kept when another store is set up or the pages are updated, and "Reset to recommended" restores the original list.
 
 = A counter or a form stops working on cached pages. What can I do? =
 
@@ -187,7 +187,7 @@ Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post
 
 * Made for online stores: WooCommerce and Easy Digital Downloads are recognised, and one click keeps carts, checkouts and accounts out of the cache while the shop and its products stay static.
 * Prices, stock, sales, reviews and download versions stay right: only the pages that show a changed product are refreshed, even after an import, an order or an API update.
-* New "Online store" screen with the recommended settings and a "Reset to recommended" button.
+* New "Online store" screen with the recommended settings and a "Reset to recommended" button. Addresses you add to the store pattern are kept until you use it.
 * New option to respect the no-cache requests of other plugins, for stores, courses, memberships and booking sites.
 * New option to leave unstored the pages built for visitors with personal cookies.
 * Cache patterns accept any or all of their URL texts, and URL rules now see the query string, such as add-to-cart.

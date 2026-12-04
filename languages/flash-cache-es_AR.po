@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Flash Cache 4.0.1\n"
 "Report-Msgid-Bugs-To: https://etruel.com/my-account/support/\n"
-"POT-Creation-Date: 2026-12-02 15:00+0000\n"
+"POT-Creation-Date: 2026-12-04 15:00+0000\n"
 "PO-Revision-Date: 2026-11-02 15:25+0000\n"
 "Last-Translator: Etruel Developments <translations@etruel.com>\n"
 "Language-Team: Etruel Developments <translations@etruel.com>\n"
@@ -47,8 +47,8 @@ msgstr "No se pudo conectar con flashcache.net. Inténtalo de nuevo en un moment
 msgid "Thank you!"
 msgstr "¡Gracias!"
 
-#: includes/about.php:77 includes/functions.php:137 includes/patterns.php:867
-#: includes/store.php:330 includes/votes.php:91
+#: includes/about.php:77 includes/functions.php:137 includes/patterns.php:874
+#: includes/store.php:369 includes/votes.php:91
 msgid "You are not allowed to do this."
 msgstr "No tenés permiso para hacer esto."
 
@@ -1219,7 +1219,7 @@ msgstr "No guardar páginas de visitantes con cookies"
 msgid "Visitors who send a cookie whose name contains one of these texts still get the stored page, but the page built for them is not stored, because it may hold their own content, such as a list of recently viewed products. Recommended for online stores, course, membership and booking sites."
 msgstr "Los visitantes que envían una cookie cuyo nombre contiene alguno de estos textos siguen recibiendo la página guardada, pero la página creada para ellos no se guarda, porque puede tener su propio contenido, como una lista de productos vistos recientemente. Recomendado para tiendas online y sitios de cursos, membresías y reservas."
 
-#: includes/settings.php:424 includes/store.php:393
+#: includes/settings.php:424 includes/store.php:438
 msgid "Respect no-cache requests"
 msgstr "Respetar los pedidos de no cachear"
 
@@ -1632,110 +1632,118 @@ msgstr "Estadísticas de caché"
 msgid "Recount"
 msgstr "Recontar"
 
-#: includes/store.php:225
+#: includes/store.php:264
 msgid "Online store: never cached"
 msgstr "Tienda online: nunca cacheado"
 
-#: includes/store.php:269
+#: includes/store.php:308
 #, php-format
 msgid "Flash Cache found %s."
 msgstr "Flash Cache encontró %s."
 
-#: includes/store.php:270
+#: includes/store.php:309
 msgid "Keep carts, checkouts and accounts out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the store stays cached."
 msgstr "Mantén carritos, pagos y cuentas fuera de la caché, envía a los visitantes con carrito al sitio en vivo y deja de guardar las páginas que piden no ser cacheadas, mientras el resto de la tienda sigue en caché."
 
-#: includes/store.php:271 includes/store.php:364
+#: includes/store.php:310 includes/store.php:382
 msgid "Apply recommended settings"
 msgstr "Aplicar la configuración recomendada"
 
-#: includes/store.php:272
+#: includes/store.php:311
 msgid "Review first"
 msgstr "Revisar primero"
 
-#: includes/store.php:273
+#: includes/store.php:312
 msgid "Not now"
 msgstr "Ahora no"
 
-#: includes/store.php:279
+#: includes/store.php:318
 msgid "The store plugin Flash Cache was set up for is no longer active."
 msgstr "El plugin de tienda para el que se configuró Flash Cache ya no está activo."
 
-#: includes/store.php:280
+#: includes/store.php:319
 msgid "Remove its settings"
 msgstr "Quitar su configuración"
 
-#: includes/store.php:287
+#: includes/store.php:326
 msgid "Recommended settings for your store applied. The cache was emptied and fills again as visitors arrive."
 msgstr "Configuración recomendada para tu tienda aplicada. La caché se vació y se llena de nuevo a medida que llegan visitantes."
 
-#: includes/store.php:305
+#: includes/store.php:344
 msgid "The store settings were removed."
 msgstr "Se quitó la configuración de la tienda."
 
-#: includes/store.php:314 includes/store.php:325 includes/store.php:338
+#: includes/store.php:353 includes/store.php:364 includes/store.php:388
 msgid "Online store"
 msgstr "Tienda online"
 
-#: includes/store.php:342
+#: includes/store.php:394
 msgid "Detected"
 msgstr "Detectado"
 
-#: includes/store.php:344
+#: includes/store.php:396
 msgid "No store plugin is active."
 msgstr "No hay ningún plugin de tienda activo."
 
-#: includes/store.php:351
+#: includes/store.php:403
 #, php-format
 msgid "recommended settings applied on %s"
 msgstr "configuración recomendada aplicada el %s"
 
-#: includes/store.php:355
+#: includes/store.php:407
 msgid "recommended settings not applied"
 msgstr "configuración recomendada sin aplicar"
 
-#: includes/store.php:359
+#: includes/store.php:411
 msgid "Carts, checkouts and accounts are personal and change on every visit, so they must never be stored. Everything else in your store, such as the shop, products and categories, stays cached."
 msgstr "Los carritos, pagos y cuentas son personales y cambian en cada visita, por eso nunca deben guardarse. Todo lo demás de tu tienda, como la tienda, los productos y las categorías, sigue en caché."
 
-#: includes/store.php:361
-msgid "A store page changed since these settings were applied. Use “Reset to recommended” to update them."
-msgstr "Una página de la tienda cambió desde que se aplicó esta configuración. Usa «Restablecer recomendado» para actualizarla."
+#: includes/store.php:413
+msgid "A store page changed since these settings were applied."
+msgstr "Una página de la tienda cambió desde que se aplicó esta configuración."
 
-#: includes/store.php:364
+#: includes/store.php:413
+msgid "Update the addresses"
+msgstr "Actualizar las direcciones"
+
+#: includes/store.php:382
 msgid "Reset to recommended"
 msgstr "Restablecer recomendado"
 
-#: includes/store.php:366
+#: includes/store.php:384
 msgid "Remove these settings"
 msgstr "Quitar esta configuración"
 
-#: includes/store.php:377
+#: includes/store.php:422
 msgid "Never cached"
 msgstr "Nunca cacheado"
 
-#: includes/store.php:382
+#: includes/store.php:427
 #, php-format
 msgid "They live in the pattern “%s”, first in the list. You can edit it like any other pattern."
 msgstr "Están en el patrón «%s», el primero de la lista. Puedes editarlo como cualquier otro patrón."
 
-#: includes/store.php:387
+#: includes/store.php:427
+msgid "Lines you add to it stay until you use “Reset to recommended”."
+msgstr "Las líneas que agregues se conservan hasta que uses «Restablecer recomendado»."
+
+#: includes/store.php:432
 msgid "Visitors sent to the live site"
 msgstr "Visitantes enviados al sitio en vivo"
 
-#: includes/store.php:391
+#: includes/store.php:436
 msgid "A visitor with one of these cookies, such as a cart, always gets the live page. Edit the list in Advanced options."
 msgstr "Un visitante con una de estas cookies, como la de un carrito, siempre recibe la página en vivo. Edita la lista en Opciones avanzadas."
 
-#: includes/store.php:394
+#: includes/store.php:439
 msgid "On: pages that ask not to be cached are not stored."
 msgstr "Activado: las páginas que piden no ser cacheadas no se guardan."
 
-#: includes/store.php:394
+#: includes/store.php:439
 msgid "Off."
 msgstr "Desactivado."
 
-#: includes/store.php:395
+#: includes/store.php:440
 msgid "Change in Advanced options"
 msgstr "Cambiar en Opciones avanzadas"
 
@@ -1820,6 +1828,9 @@ msgstr "Cómo evitarlo"
 #: includes/codes.php
 msgid "Flash Cache PRO offers better ways to handle it."
 msgstr "Flash Cache PRO ofrece mejores formas de resolverlo."
+
+#~ msgid "A store page changed since these settings were applied. Use “Reset to recommended” to update them."
+#~ msgstr "Una página de la tienda cambió desde que se aplicó esta configuración. Usa «Restablecer recomendado» para actualizarla."
 
 #~ msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
 #~ msgstr "Cada página se obtiene con su propia petición. Es más lento; úsalo cuando otro plugin entre en conflicto con el búfer de salida."

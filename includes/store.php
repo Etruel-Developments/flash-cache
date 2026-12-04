@@ -154,15 +154,28 @@ class flash_cache_store {
 	}
 
 	/**
-	 * Applies the recommended setup of every active store plugin. Run again, it restores it: what an
-	 * earlier run added is removed first, so a page that moved or a name that changed is corrected.
-	 * Names the visitor-facing lists already held before are never recorded, so they are never removed.
+	 * Applies the recommended setup of every active store plugin. Run again, what an earlier run added
+	 * is removed first, so a page that moved or a name that changed is corrected. Names and lines the
+	 * lists already held before are never recorded, so they are never removed; only $reset drops the
+	 * lines added to the pattern and the other changes made to it.
 	 */
-	public static function apply() {
-		$state	  = self::state();
-		$settings = flash_cache_get_advanced_settings(true);
-		$lines	  = array();
-		foreach (self::providers() as $id => $provider) {
+	public static function apply($reset = false) {
+		$state	   = self::state();
+		$settings  = flash_cache_get_advanced_settings(true);
+		$providers = self::providers();
+		$recorded  = array();
+		foreach ($state['applied'] as $applied) {
+			$recorded = array_merge($recorded, (array) $applied['urls']);
+		}
+		$own = $reset ? array() : array_diff(self::pattern_lines((int) $state['pattern']), $recorded);
+		// A store plugin that is gone takes what it added with it, and is offered again if it returns.
+		foreach (array_diff_key($state['applied'], $providers) as $id => $applied) {
+			$settings['dont_cache_cookie'] = array_values(array_diff((array) $settings['dont_cache_cookie'], $applied['cookies']));
+			$settings['personal_cookie']   = array_values(array_diff((array) $settings['personal_cookie'], $applied['personal']));
+			unset($state['applied'][$id]);
+		}
+		$lines = array();
+		foreach ($providers as $id => $provider) {
 			$preset = self::preset($id);
 			$before = $state['applied'][$id] ?? array('cookies' => array(), 'personal' => array());
 			$settings['dont_cache_cookie'] = array_values(array_diff((array) $settings['dont_cache_cookie'], $before['cookies']));
@@ -185,7 +198,8 @@ class flash_cache_store {
 			$settings['honor_nocache'] = true;
 			$state['signals']		   = true;
 		}
-		$state['pattern'] = self::save_pattern($lines, (int) $state['pattern']);
+		$lines			  = array_values(array_unique(array_merge($lines, $own)));
+		$state['pattern'] = self::save_pattern($lines, (int) $state['pattern'], $reset);
 		update_option('flash_cache_advanced_settings', $settings);
 		update_option(self::OPTION, $state);
 		flash_cache_dependencies::create_tables();
@@ -218,13 +232,31 @@ class flash_cache_store {
 		flash_cache_purge_all();
 	}
 
+	private static function has_pattern($pattern_id) {
+		return $pattern_id && 'flash_cache_patterns' === get_post_type($pattern_id) && 'publish' === get_post_status($pattern_id);
+	}
+
+	private static function pattern_lines($pattern_id) {
+		if (!self::has_pattern($pattern_id)) {
+			return array();
+		}
+		return array_filter(array_map('trim', explode("\n", (string) get_post_meta($pattern_id, 'url_must_contain', true))), 'strlen');
+	}
+
 	/**
 	 * The "Don't cache" pattern placed before every other one, with the addresses in "any of these"
-	 * mode. It is a normal pattern: the user can see it, edit it and drag it.
+	 * mode. It is a normal pattern: the user can see it, edit it and drag it, and an existing one only
+	 * gets its addresses updated unless $reset.
 	 */
-	private static function save_pattern(array $lines, $pattern_id) {
+	private static function save_pattern(array $lines, $pattern_id, $reset) {
 		global $wpdb;
-		if (!$pattern_id || 'flash_cache_patterns' !== get_post_type($pattern_id) || 'publish' !== get_post_status($pattern_id)) {
+		$exists = self::has_pattern($pattern_id);
+		if ($exists && !$reset) {
+			update_post_meta($pattern_id, 'url_must_contain', wp_slash(implode("\n", $lines)));
+			update_post_meta($pattern_id, 'url_must_mode', 'any');
+			return (int) $pattern_id;
+		}
+		if (!$exists) {
 			$first = (int) $wpdb->get_var($wpdb->prepare("SELECT MIN(menu_order) FROM {$wpdb->posts} WHERE post_type = %s AND post_status = 'publish'", 'flash_cache_patterns'));
 			// The pattern's own save handler reads the form; this one is written from data.
 			remove_action('save_post', array('flash_cache_patterns', 'save'), 99);
@@ -247,7 +279,7 @@ class flash_cache_store {
 		$fields['update_categories_on_post']	 = 0;
 		$fields = apply_filters('flash_cache_patterns_fields_clean', $fields);
 		foreach ($fields as $field => $value) {
-			update_post_meta($pattern_id, $field, $value);
+			update_post_meta($pattern_id, $field, wp_slash($value));
 		}
 		return (int) $pattern_id;
 	}
@@ -290,7 +322,7 @@ class flash_cache_store {
 
 	public static function handle_apply() {
 		flash_cache_verify_admin_request('flash_cache_store_apply');
-		self::apply();
+		self::apply(!empty($_GET['reset']));
 		flash_cache_notices::add(__('Recommended settings for your store applied. The cache was emptied and fills again as visitors arrive.', 'flash-cache'));
 		wp_safe_redirect(admin_url('admin.php?page=flash_cache_store'));
 		exit;
@@ -341,10 +373,13 @@ class flash_cache_store {
 		$settings  = flash_cache_get_advanced_settings(true);
 		$apply	   = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_apply'), 'flash_cache_store_apply');
 		$remove	   = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_remove'), 'flash_cache_store_remove');
+		// A store not set up yet is added to what is there; resetting is offered once all of them are.
+		$reset	   = $state['applied'] && !array_diff_key($providers, $state['applied']);
 
 		$buttons = '';
 		if ($providers) {
-			$buttons .= '<a class="button button-primary" href="' . esc_url($apply) . '">' . esc_html($state['applied'] ? __('Reset to recommended', 'flash-cache') : __('Apply recommended settings', 'flash-cache')) . '</a>';
+			$href	  = $reset ? wp_nonce_url(admin_url('admin-post.php?action=flash_cache_store_apply&reset=1'), 'flash_cache_store_apply') : $apply;
+			$buttons .= '<a class="button button-primary" href="' . esc_url($href) . '">' . esc_html($reset ? __('Reset to recommended', 'flash-cache') : __('Apply recommended settings', 'flash-cache')) . '</a>';
 			if ($state['applied']) {
 				$buttons .= '<a class="button" href="' . esc_url($remove) . '">' . esc_html__('Remove these settings', 'flash-cache') . '</a>';
 			}
@@ -375,7 +410,7 @@ class flash_cache_store {
 		}
 		echo '<p class="description">' . esc_html__('Carts, checkouts and accounts are personal and change on every visit, so they must never be stored. Everything else in your store, such as the shop, products and categories, stays cached.', 'flash-cache') . '</p>';
 		if ($stale) {
-			echo '<p><strong>' . esc_html__('A store page changed since these settings were applied. Use “Reset to recommended” to update them.', 'flash-cache') . '</strong></p>';
+			echo '<p><strong>' . esc_html__('A store page changed since these settings were applied.', 'flash-cache') . '</strong> <a href="' . esc_url($apply) . '">' . esc_html__('Update the addresses', 'flash-cache') . '</a></p>';
 		}
 		echo '</td></tr>';
 
@@ -389,7 +424,7 @@ class flash_cache_store {
 				echo '<code>' . esc_html($url) . '</code> ';
 			}
 			if ($state['pattern'] && 'flash_cache_patterns' === get_post_type($state['pattern'])) {
-				echo '<p class="description">' . sprintf(esc_html__('They live in the pattern “%s”, first in the list. You can edit it like any other pattern.', 'flash-cache'), '<a href="' . esc_url(get_edit_post_link($state['pattern'])) . '">' . esc_html(get_the_title($state['pattern'])) . '</a>') . '</p>';
+				echo '<p class="description">' . sprintf(esc_html__('They live in the pattern “%s”, first in the list. You can edit it like any other pattern.', 'flash-cache'), '<a href="' . esc_url(get_edit_post_link($state['pattern'])) . '">' . esc_html(get_the_title($state['pattern'])) . '</a>') . ' ' . esc_html__('Lines you add to it stay until you use “Reset to recommended”.', 'flash-cache') . '</p>';
 			}
 			echo '</td></tr>';
 		}
