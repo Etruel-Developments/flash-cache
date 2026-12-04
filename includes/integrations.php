@@ -300,7 +300,7 @@ class flash_cache_integrations {
 			// The pattern's own save handler reads the form; this one is written from data.
 			remove_action('save_post', array('flash_cache_patterns', 'save'), 99);
 			$pattern_id = wp_insert_post(array(
-				'post_title'  => __('Online store: never cached', 'flash-cache'),
+				'post_title'  => __('Integrations: never cached', 'flash-cache'),
 				'post_status' => 'publish',
 				'post_type'	  => 'flash_cache_patterns',
 				'menu_order'  => min(0, $first) - 1,
@@ -345,7 +345,7 @@ class flash_cache_integrations {
 			$apply	 = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_apply'), 'flash_cache_integrations_apply');
 			$dismiss = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_dismiss'), 'flash_cache_integrations_dismiss');
 			echo '<div class="notice notice-info"><p><strong>' . esc_html(sprintf(__('Flash Cache found %s.', 'flash-cache'), implode(', ', $labels))) . '</strong> '
-			. esc_html__('Keep carts, checkouts and accounts out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the store stays cached.', 'flash-cache') . '</p>'
+			. esc_html__('Keep personal pages, such as carts, checkouts and accounts, out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the site stays cached.', 'flash-cache') . '</p>'
 			. '<p style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><a class="button button-primary" href="' . esc_url($apply) . '">' . esc_html__('Apply recommended settings', 'flash-cache') . '</a> '
 			. '<a class="button" href="' . esc_url(admin_url('admin.php?page=flash_cache_integrations')) . '">' . esc_html__('Review first', 'flash-cache') . '</a> '
 			. '<a class="button-link" href="' . esc_url($dismiss) . '">' . esc_html__('Not now', 'flash-cache') . '</a></p></div>';
@@ -354,7 +354,7 @@ class flash_cache_integrations {
 		$gone = array_diff_key($state['applied'], $providers);
 		if ($gone && !$providers) {
 			$remove = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_remove'), 'flash_cache_integrations_remove');
-			echo '<div class="notice notice-info"><p>' . esc_html__('The store plugin Flash Cache was set up for is no longer active.', 'flash-cache') . ' '
+			echo '<div class="notice notice-info"><p>' . esc_html__('The plugin Flash Cache was set up for is no longer active.', 'flash-cache') . ' '
 			. '<a class="button" href="' . esc_url($remove) . '">' . esc_html__('Remove its settings', 'flash-cache') . '</a></p></div>';
 		}
 	}
@@ -362,7 +362,7 @@ class flash_cache_integrations {
 	public static function handle_apply() {
 		flash_cache_verify_admin_request('flash_cache_integrations_apply');
 		self::apply(!empty($_GET['reset']));
-		flash_cache_notices::add(__('Recommended settings for your store applied. The cache was emptied and fills again as visitors arrive.', 'flash-cache'));
+		flash_cache_notices::add(__('Recommended settings applied. The cache was emptied and fills again as visitors arrive.', 'flash-cache'));
 		wp_safe_redirect(admin_url('admin.php?page=flash_cache_integrations'));
 		exit;
 	}
@@ -380,7 +380,7 @@ class flash_cache_integrations {
 	public static function handle_remove() {
 		flash_cache_verify_admin_request('flash_cache_integrations_remove');
 		self::remove();
-		flash_cache_notices::add(__('The store settings were removed.', 'flash-cache'));
+		flash_cache_notices::add(__('The integration settings were removed.', 'flash-cache'));
 		wp_safe_redirect(admin_url('admin.php?page=flash_cache_setting'));
 		exit;
 	}
@@ -389,7 +389,7 @@ class flash_cache_integrations {
 
 	public static function admin_menu() {
 		if (self::detected() || self::state()['applied']) {
-			add_submenu_page('flash_cache_setting', __('Online store', 'flash-cache'), __('Online store', 'flash-cache'), 'manage_options', 'flash_cache_integrations', array(__CLASS__, 'page'), 1);
+			add_submenu_page('flash_cache_setting', __('Integrations', 'flash-cache'), __('Integrations', 'flash-cache'), 'manage_options', 'flash_cache_integrations', array(__CLASS__, 'page'), 1);
 		}
 	}
 
@@ -399,8 +399,8 @@ class flash_cache_integrations {
 		}
 		$screen = get_current_screen();
 		$active = $screen && 'flash-cache_page_flash_cache_integrations' === $screen->id ? ' active' : '';
-		$cart	= '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM1 2v2h2l3.6 7.6-1.4 2.4A2 2 0 0 0 7 17h12v-2H7.4l1.1-2h7.5a2 2 0 0 0 1.8-1l3.6-6.5L20.2 4H5.2L4.3 2z"/></svg>';
-		return $html . '<a class="wpm_menu_link' . $active . '" href="admin.php?page=flash_cache_integrations"><span class="wpm_link_icon">' . $cart . '</span> <span class="wpm_link_text">' . esc_html__('Online store', 'flash-cache') . '</span></a>';
+		$icon	= '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.5 11H19V7a2 2 0 0 0-2-2h-4V3.5a2.5 2.5 0 0 0-5 0V5H4a2 2 0 0 0-2 2v3.8h1.5a2.7 2.7 0 0 1 0 5.4H2V20a2 2 0 0 0 2 2h3.8v-1.5a2.7 2.7 0 0 1 5.4 0V22H17a2 2 0 0 0 2-2v-4h1.5a2.5 2.5 0 0 0 0-5z"/></svg>';
+		return $html . '<a class="wpm_menu_link' . $active . '" href="admin.php?page=flash_cache_integrations"><span class="wpm_link_icon">' . $icon . '</span> <span class="wpm_link_text">' . esc_html__('Integrations', 'flash-cache') . '</span></a>';
 	}
 
 	public static function page() {
@@ -424,7 +424,7 @@ class flash_cache_integrations {
 			}
 		}
 
-		echo '<div class="wrap wpm_container show_menu"><div class="flash-wrap-notices"></div>' . flash_cache_get_header(__('Online store', 'flash-cache')) . '<div class="postbox">';
+		echo '<div class="wrap wpm_container show_menu"><div class="flash-wrap-notices"></div>' . flash_cache_get_header(__('Integrations', 'flash-cache')) . '<div class="postbox">';
 		flash_cache_settings::get_changes_httacess();
 		echo '<div class="wpm_flex">';
 		echo flash_cache_get_menus();
@@ -432,7 +432,7 @@ class flash_cache_integrations {
 
 		echo '<tr valign="top" class="wrap-row"><th scope="row">' . esc_html__('Detected', 'flash-cache') . '</th><td>';
 		if (!$providers) {
-			echo '<p>' . esc_html__('No store plugin is active.', 'flash-cache') . '</p>';
+			echo '<p>' . esc_html__('No supported plugin is active.', 'flash-cache') . '</p>';
 		}
 		$stale = false;
 		foreach ($providers as $id => $provider) {
@@ -447,9 +447,9 @@ class flash_cache_integrations {
 			}
 			echo '</p>';
 		}
-		echo '<p class="description">' . esc_html__('Carts, checkouts and accounts are personal and change on every visit, so they must never be stored. Everything else in your store, such as the shop, products and categories, stays cached.', 'flash-cache') . '</p>';
+		echo '<p class="description">' . esc_html__('Personal pages, such as carts, checkouts and accounts, change from one visitor to the next, so they must never be stored. Everything else, such as your shop, products and categories, stays cached.', 'flash-cache') . '</p>';
 		if ($stale) {
-			echo '<p><strong>' . esc_html__('A store page changed since these settings were applied.', 'flash-cache') . '</strong> <a href="' . esc_url($apply) . '">' . esc_html__('Update the addresses', 'flash-cache') . '</a></p>';
+			echo '<p><strong>' . esc_html__('A page changed since these settings were applied.', 'flash-cache') . '</strong> <a href="' . esc_url($apply) . '">' . esc_html__('Update the addresses', 'flash-cache') . '</a></p>';
 		}
 		echo '</td></tr>';
 

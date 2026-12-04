@@ -410,8 +410,8 @@ msgid "One-click setup"
 msgstr "Configuración en un clic"
 
 #: includes/about.php:176
-msgid "A notice offers the recommended settings and the Online store screen shows what they do. “Reset to recommended” brings them back after any change."
-msgstr "Un aviso ofrece la configuración recomendada y la pantalla Tienda online muestra lo que hace. «Restablecer recomendado» la devuelve después de cualquier cambio."
+msgid "A notice offers the recommended settings and the Integrations screen shows what they do. “Reset to recommended” brings them back after any change."
+msgstr "Un aviso ofrece la configuración recomendada y la pantalla Integraciones muestra lo que hace. «Restablecer recomendado» la devuelve después de cualquier cambio."
 
 #: includes/about.php:177
 msgid "Respects other plugins"
@@ -1633,8 +1633,8 @@ msgid "Recount"
 msgstr "Recontar"
 
 #: includes/integrations.php:264
-msgid "Online store: never cached"
-msgstr "Tienda online: nunca cacheado"
+msgid "Integrations: never cached"
+msgstr "Integraciones: nunca cacheado"
 
 #: includes/integrations.php:308
 #, php-format
@@ -1642,8 +1642,8 @@ msgid "Flash Cache found %s."
 msgstr "Flash Cache encontró %s."
 
 #: includes/integrations.php:309
-msgid "Keep carts, checkouts and accounts out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the store stays cached."
-msgstr "Mantén carritos, pagos y cuentas fuera de la caché, envía a los visitantes con carrito al sitio en vivo y deja de guardar las páginas que piden no ser cacheadas, mientras el resto de la tienda sigue en caché."
+msgid "Keep personal pages, such as carts, checkouts and accounts, out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the site stays cached."
+msgstr "Mantén las páginas personales, como carritos, pagos y cuentas, fuera de la caché, envía a los visitantes con carrito al sitio en vivo y deja de guardar las páginas que piden no ser cacheadas, mientras el resto del sitio sigue en caché."
 
 #: includes/integrations.php:310 includes/integrations.php:382
 msgid "Apply recommended settings"
@@ -1658,32 +1658,33 @@ msgid "Not now"
 msgstr "Ahora no"
 
 #: includes/integrations.php:318
-msgid "The store plugin Flash Cache was set up for is no longer active."
-msgstr "El plugin de tienda para el que se configuró Flash Cache ya no está activo."
+msgid "The plugin Flash Cache was set up for is no longer active."
+msgstr "El plugin para el que se configuró Flash Cache ya no está activo."
 
 #: includes/integrations.php:319
 msgid "Remove its settings"
 msgstr "Quitar su configuración"
 
 #: includes/integrations.php:326
-msgid "Recommended settings for your store applied. The cache was emptied and fills again as visitors arrive."
-msgstr "Configuración recomendada para tu tienda aplicada. La caché se vació y se llena de nuevo a medida que llegan visitantes."
+msgid "Recommended settings applied. The cache was emptied and fills again as visitors arrive."
+msgstr "Configuración recomendada aplicada. La caché se vació y se vuelve a llenar a medida que llegan los visitantes."
 
 #: includes/integrations.php:344
-msgid "The store settings were removed."
-msgstr "Se quitó la configuración de la tienda."
+msgid "The integration settings were removed."
+msgstr "Se quitó la configuración de las integraciones."
 
-#: includes/integrations.php:353 includes/integrations.php:364 includes/integrations.php:388
-msgid "Online store"
-msgstr "Tienda online"
+#: includes/integrations.php:353 includes/integrations.php:364
+#: includes/integrations.php:388
+msgid "Integrations"
+msgstr "Integraciones"
 
 #: includes/integrations.php:394
 msgid "Detected"
 msgstr "Detectado"
 
 #: includes/integrations.php:396
-msgid "No store plugin is active."
-msgstr "No hay ningún plugin de tienda activo."
+msgid "No supported plugin is active."
+msgstr "No hay ningún plugin compatible activo."
 
 #: includes/integrations.php:403
 #, php-format
@@ -1695,12 +1696,12 @@ msgid "recommended settings not applied"
 msgstr "configuración recomendada sin aplicar"
 
 #: includes/integrations.php:411
-msgid "Carts, checkouts and accounts are personal and change on every visit, so they must never be stored. Everything else in your store, such as the shop, products and categories, stays cached."
-msgstr "Los carritos, pagos y cuentas son personales y cambian en cada visita, por eso nunca deben guardarse. Todo lo demás de tu tienda, como la tienda, los productos y las categorías, sigue en caché."
+msgid "Personal pages, such as carts, checkouts and accounts, change from one visitor to the next, so they must never be stored. Everything else, such as your shop, products and categories, stays cached."
+msgstr "Las páginas personales, como carritos, pagos y cuentas, cambian de un visitante a otro, por eso nunca deben guardarse. Todo lo demás, como la tienda, los productos y las categorías, sigue en caché."
 
 #: includes/integrations.php:413
-msgid "A store page changed since these settings were applied."
-msgstr "Una página de la tienda cambió desde que se aplicó esta configuración."
+msgid "A page changed since these settings were applied."
+msgstr "Una página cambió desde que se aplicó esta configuración."
 
 #: includes/integrations.php:413
 msgid "Update the addresses"
@@ -1828,6 +1829,36 @@ msgstr "Cómo evitarlo"
 #: includes/codes.php
 msgid "Flash Cache PRO offers better ways to handle it."
 msgstr "Flash Cache PRO ofrece mejores formas de resolverlo."
+
+#~ msgid "A notice offers the recommended settings and the Online store screen shows what they do. “Reset to recommended” brings them back after any change."
+#~ msgstr "Un aviso ofrece la configuración recomendada y la pantalla Tienda online muestra lo que hace. «Restablecer recomendado» la devuelve después de cualquier cambio."
+
+#~ msgid "Online store: never cached"
+#~ msgstr "Tienda online: nunca cacheado"
+
+#~ msgid "Keep carts, checkouts and accounts out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the store stays cached."
+#~ msgstr "Mantén carritos, pagos y cuentas fuera de la caché, envía a los visitantes con carrito al sitio en vivo y deja de guardar las páginas que piden no ser cacheadas, mientras el resto de la tienda sigue en caché."
+
+#~ msgid "The store plugin Flash Cache was set up for is no longer active."
+#~ msgstr "El plugin de tienda para el que se configuró Flash Cache ya no está activo."
+
+#~ msgid "Recommended settings for your store applied. The cache was emptied and fills again as visitors arrive."
+#~ msgstr "Configuración recomendada para tu tienda aplicada. La caché se vació y se llena de nuevo a medida que llegan visitantes."
+
+#~ msgid "The store settings were removed."
+#~ msgstr "Se quitó la configuración de la tienda."
+
+#~ msgid "Online store"
+#~ msgstr "Tienda online"
+
+#~ msgid "No store plugin is active."
+#~ msgstr "No hay ningún plugin de tienda activo."
+
+#~ msgid "Carts, checkouts and accounts are personal and change on every visit, so they must never be stored. Everything else in your store, such as the shop, products and categories, stays cached."
+#~ msgstr "Los carritos, pagos y cuentas son personales y cambian en cada visita, por eso nunca deben guardarse. Todo lo demás de tu tienda, como la tienda, los productos y las categorías, sigue en caché."
+
+#~ msgid "A store page changed since these settings were applied."
+#~ msgstr "Una página de la tienda cambió desde que se aplicó esta configuración."
 
 #~ msgid "A store page changed since these settings were applied. Use “Reset to recommended” to update them."
 #~ msgstr "Una página de la tienda cambió desde que se aplicó esta configuración. Usa «Restablecer recomendado» para actualizarla."

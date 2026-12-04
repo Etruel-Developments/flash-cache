@@ -410,7 +410,7 @@ msgid "One-click setup"
 msgstr ""
 
 #: includes/about.php:176
-msgid "A notice offers the recommended settings and the Online store screen shows what they do. “Reset to recommended” brings them back after any change."
+msgid "A notice offers the recommended settings and the Integrations screen shows what they do. “Reset to recommended” brings them back after any change."
 msgstr ""
 
 #: includes/about.php:177
@@ -1629,7 +1629,7 @@ msgid "Recount"
 msgstr "重新统计"
 
 #: includes/integrations.php:264
-msgid "Online store: never cached"
+msgid "Integrations: never cached"
 msgstr ""
 
 #: includes/integrations.php:308
@@ -1638,7 +1638,7 @@ msgid "Flash Cache found %s."
 msgstr ""
 
 #: includes/integrations.php:309
-msgid "Keep carts, checkouts and accounts out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the store stays cached."
+msgid "Keep personal pages, such as carts, checkouts and accounts, out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the site stays cached."
 msgstr ""
 
 #: includes/integrations.php:310 includes/integrations.php:382
@@ -1654,7 +1654,7 @@ msgid "Not now"
 msgstr ""
 
 #: includes/integrations.php:318
-msgid "The store plugin Flash Cache was set up for is no longer active."
+msgid "The plugin Flash Cache was set up for is no longer active."
 msgstr ""
 
 #: includes/integrations.php:319
@@ -1662,15 +1662,16 @@ msgid "Remove its settings"
 msgstr ""
 
 #: includes/integrations.php:326
-msgid "Recommended settings for your store applied. The cache was emptied and fills again as visitors arrive."
+msgid "Recommended settings applied. The cache was emptied and fills again as visitors arrive."
 msgstr ""
 
 #: includes/integrations.php:344
-msgid "The store settings were removed."
+msgid "The integration settings were removed."
 msgstr ""
 
-#: includes/integrations.php:353 includes/integrations.php:364 includes/integrations.php:388
-msgid "Online store"
+#: includes/integrations.php:353 includes/integrations.php:364
+#: includes/integrations.php:388
+msgid "Integrations"
 msgstr ""
 
 #: includes/integrations.php:394
@@ -1678,7 +1679,7 @@ msgid "Detected"
 msgstr ""
 
 #: includes/integrations.php:396
-msgid "No store plugin is active."
+msgid "No supported plugin is active."
 msgstr ""
 
 #: includes/integrations.php:403
@@ -1691,11 +1692,11 @@ msgid "recommended settings not applied"
 msgstr ""
 
 #: includes/integrations.php:411
-msgid "Carts, checkouts and accounts are personal and change on every visit, so they must never be stored. Everything else in your store, such as the shop, products and categories, stays cached."
+msgid "Personal pages, such as carts, checkouts and accounts, change from one visitor to the next, so they must never be stored. Everything else, such as your shop, products and categories, stays cached."
 msgstr ""
 
 #: includes/integrations.php:413
-msgid "A store page changed since these settings were applied."
+msgid "A page changed since these settings were applied."
 msgstr ""
 
 #: includes/integrations.php:413
