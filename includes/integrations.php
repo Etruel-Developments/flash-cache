@@ -345,7 +345,7 @@ class flash_cache_integrations {
 			$apply	 = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_apply'), 'flash_cache_integrations_apply');
 			$dismiss = wp_nonce_url(admin_url('admin-post.php?action=flash_cache_integrations_dismiss'), 'flash_cache_integrations_dismiss');
 			echo '<div class="notice notice-info"><p><strong>' . esc_html(sprintf(__('Flash Cache found %s.', 'flash-cache'), implode(', ', $labels))) . '</strong> '
-			. esc_html__('Keep personal pages, such as carts, checkouts and accounts, out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the site stays cached.', 'flash-cache') . '</p>'
+			. esc_html__('Keep personal pages, such as carts, checkouts, accounts and referral links, out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the site stays cached.', 'flash-cache') . '</p>'
 			. '<p style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><a class="button button-primary" href="' . esc_url($apply) . '">' . esc_html__('Apply recommended settings', 'flash-cache') . '</a> '
 			. '<a class="button" href="' . esc_url(admin_url('admin.php?page=flash_cache_integrations')) . '">' . esc_html__('Review first', 'flash-cache') . '</a> '
 			. '<a class="button-link" href="' . esc_url($dismiss) . '">' . esc_html__('Not now', 'flash-cache') . '</a></p></div>';
@@ -477,6 +477,10 @@ class flash_cache_integrations {
 		echo '<tr valign="top" class="wrap-row"><th scope="row">' . esc_html__('Respect no-cache requests', 'flash-cache') . '</th><td>';
 		echo !empty($settings['honor_nocache']) ? esc_html__('On: pages that ask not to be cached are not stored.', 'flash-cache') : esc_html__('Off.', 'flash-cache');
 		echo ' <a href="' . esc_url(admin_url('admin.php?page=flash_cache_advanced_setting')) . '">' . esc_html__('Change in Advanced options', 'flash-cache') . '</a></td></tr>';
+
+		echo '<tr valign="top" class="wrap-row"><th scope="row">' . esc_html__('Is your plugin not here?', 'flash-cache') . '</th><td>';
+		echo '<p>' . esc_html__('Ask its developer to add Flash Cache support: a few lines with the flash_cache_integrations filter describe the pages and cookies of their plugin.', 'flash-cache') . ' <a href="' . esc_url('https://wordpress.org/plugins/flash-cache/#faq') . '" target="_blank" rel="noopener">' . esc_html__('Developer guide', 'flash-cache') . '</a></p>';
+		echo '<p class="description">' . esc_html__('If that is not possible, tell us which plugin you use and which of its pages or cookies are personal, and we will look at adding it.', 'flash-cache') . ' <a href="' . esc_url(defined('FLASH_CACHE_PRO_VERSION') ? 'https://etruel.com/my-account/support/' : 'https://wordpress.org/support/plugin/flash-cache/') . '" target="_blank" rel="noopener">' . esc_html__('Ask us', 'flash-cache') . '</a></p></td></tr>';
 
 		echo '</table><div class="wpm_footer">' . flash_cache_get_menus_social_footer() . '<div class="wpm_buttons">' . $buttons . '</div></div></form></div></div></div></div>';
 	}

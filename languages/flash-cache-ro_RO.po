@@ -12,9 +12,11 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
+"20)) ? 1 : 2);\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
 "X-Poedit-Basepath: ..\n"
 "X-Textdomain-Support: yes\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -23,8 +25,12 @@ msgstr ""
 "X-Domain: flash-cache\n"
 
 #: flash_cache.php:151
-msgid "Flash Cache works on single WordPress sites and cannot be activated on a Multisite network."
-msgstr "Flash Cache funcționează pe site-uri WordPress individuale și nu poate fi activat într-o rețea Multisite."
+msgid ""
+"Flash Cache works on single WordPress sites and cannot be activated on a "
+"Multisite network."
+msgstr ""
+"Flash Cache funcționează pe site-uri WordPress individuale și nu poate fi "
+"activat într-o rețea Multisite."
 
 #: flash_cache.php:151
 msgid "Plugin not activated"
@@ -41,7 +47,8 @@ msgstr "Se lucrează…"
 
 #: includes/about.php:70 includes/votes.php:100
 msgid "Could not reach flashcache.net. Try again in a moment."
-msgstr "Nu s-a putut ajunge la flashcache.net. Încearcă din nou peste puțin timp."
+msgstr ""
+"Nu s-a putut ajunge la flashcache.net. Încearcă din nou peste puțin timp."
 
 #: includes/about.php:71
 msgid "Thank you!"
@@ -57,8 +64,13 @@ msgid "The super accelerator for WordPress"
 msgstr "Super-acceleratorul pentru WordPress"
 
 #: includes/about.php:96
-msgid "Every page of your site becomes a static file that your web server sends straight to the visitor — no PHP, no WordPress, no waiting."
-msgstr "Fiecare pagină a site-ului tău devine un fișier static pe care serverul tău web îl trimite direct vizitatorului, fără PHP, fără WordPress, fără așteptare."
+msgid ""
+"Every page of your site becomes a static file that your web server sends "
+"straight to the visitor — no PHP, no WordPress, no waiting."
+msgstr ""
+"Fiecare pagină a site-ului tău devine un fișier static pe care serverul tău "
+"web îl trimite direct vizitatorului, fără PHP, fără WordPress, fără "
+"așteptare."
 
 #: includes/about.php:97
 msgid "★ Rate on WordPress.org"
@@ -82,10 +94,6 @@ msgid "Performance"
 msgstr "Performanță"
 
 #: includes/about.php:99
-msgid "Online stores"
-msgstr ""
-
-#: includes/about.php:99
 msgid "Servers"
 msgstr "Servere"
 
@@ -98,8 +106,12 @@ msgid "Measured, not promised"
 msgstr "Măsurat, nu promis"
 
 #: includes/about.php:104
-msgid "Home page on our Apache test site (WordPress 7.1, PHP 7.4), warm cache, compared with the same site without any cache plugin."
-msgstr "Pagina principală a site-ului nostru de test cu Apache (WordPress 7.1, PHP 7.4), cu cache cald, comparată cu același site fără niciun modul de cache."
+msgid ""
+"Home page on our Apache test site (WordPress 7.1, PHP 7.4), warm cache, "
+"compared with the same site without any cache plugin."
+msgstr ""
+"Pagina principală a site-ului nostru de test cu Apache (WordPress 7.1, PHP "
+"7.4), cu cache cald, comparată cu același site fără niciun modul de cache."
 
 #: includes/about.php:106 includes/about.php:133
 msgid "0.85 ms"
@@ -138,32 +150,48 @@ msgid "Everything your cache needs"
 msgstr "Tot ce are nevoie cache-ul tău"
 
 #: includes/about.php:111
-msgid "Free and complete: Flash Cache does not hold back its core to sell an upgrade."
-msgstr "Gratuit și complet: Flash Cache nu își ține nucleul în rezervă ca să-ți vândă o actualizare."
+msgid ""
+"Free and complete: Flash Cache does not hold back its core to sell an "
+"upgrade."
+msgstr ""
+"Gratuit și complet: Flash Cache nu își ține nucleul în rezervă ca să-ți "
+"vândă o actualizare."
 
 #: includes/about.php:113
 msgid "Truly static pages"
 msgstr "Pagini cu adevărat statice"
 
 #: includes/about.php:113
-msgid "Served by the web server's own rules. A fresh page never starts WordPress, not even to check its age."
-msgstr "Servite de regulile serverului web însuși. O pagină proaspătă nu pornește niciodată WordPress, nici măcar ca să-și verifice vârsta."
+msgid ""
+"Served by the web server's own rules. A fresh page never starts WordPress, "
+"not even to check its age."
+msgstr ""
+"Servite de regulile serverului web însuși. O pagină proaspătă nu pornește "
+"niciodată WordPress, nici măcar ca să-și verifice vârsta."
 
 #: includes/about.php:114
 msgid "Cache patterns"
 msgstr "Tipare de cache"
 
 #: includes/about.php:114
-msgid "One set of rules for each kind of page, with its own lifetime. Drag them into the order you want."
-msgstr "Un set de reguli pentru fiecare fel de pagină, cu propria durată. Trage-le în ordinea dorită."
+msgid ""
+"One set of rules for each kind of page, with its own lifetime. Drag them "
+"into the order you want."
+msgstr ""
+"Un set de reguli pentru fiecare fel de pagină, cu propria durată. Trage-le "
+"în ordinea dorită."
 
 #: includes/about.php:115
 msgid "Background refreshes"
 msgstr "Reîmprospătări în fundal"
 
 #: includes/about.php:115
-msgid "Visitors never meet an empty cache. One refresh per page, however many arrive when it expires."
-msgstr "Vizitatorii nu dau niciodată peste un cache gol. O singură reîmprospătare pe pagină, oricâți ar sosi când expiră."
+msgid ""
+"Visitors never meet an empty cache. One refresh per page, however many "
+"arrive when it expires."
+msgstr ""
+"Vizitatorii nu dau niciodată peste un cache gol. O singură reîmprospătare pe "
+"pagină, oricâți ar sosi când expiră."
 
 #: includes/about.php:116
 msgid "Preload the site"
@@ -171,39 +199,57 @@ msgstr "Preîncărcarea site-ului"
 
 #: includes/about.php:116
 msgid "A background crawler warms the cache in small batches you control."
-msgstr "Un crawler în fundal încălzește cache-ul în loturi mici pe care le controlezi tu."
+msgstr ""
+"Un crawler în fundal încălzește cache-ul în loturi mici pe care le "
+"controlezi tu."
 
 #: includes/about.php:117
 msgid "Lighter pages"
 msgstr "Pagini mai ușoare"
 
 #: includes/about.php:117
-msgid "Styles and scripts combined into fewer files, shared by every page, pre-compressed with gzip."
-msgstr "Stiluri și scripturi combinate în mai puține fișiere, partajate de toate paginile și precomprimate cu gzip."
+msgid ""
+"Styles and scripts combined into fewer files, shared by every page, pre-"
+"compressed with gzip."
+msgstr ""
+"Stiluri și scripturi combinate în mai puține fișiere, partajate de toate "
+"paginile și precomprimate cu gzip."
 
 #: includes/about.php:118
 msgid "Always in the know"
 msgstr "Mereu la curent"
 
 #: includes/about.php:118
-msgid "Live statistics of pages, styles, scripts and fonts, loaded instantly at any cache size."
-msgstr "Statistici în direct despre pagini, stiluri, scripturi și fonturi, încărcate instant la orice dimensiune a cache-ului."
+msgid ""
+"Live statistics of pages, styles, scripts and fonts, loaded instantly at any "
+"cache size."
+msgstr ""
+"Statistici în direct despre pagini, stiluri, scripturi și fonturi, încărcate "
+"instant la orice dimensiune a cache-ului."
 
 #: includes/about.php:119
 msgid "Clean and portable"
 msgstr "Curat și portabil"
 
 #: includes/about.php:119
-msgid "No drop-in files, no wp-config.php changes. Deactivate it and the rules and the cache are gone."
-msgstr "Fără fișiere drop-in, fără modificări în wp-config.php. Dacă îl dezactivezi, regulile și cache-ul dispar."
+msgid ""
+"No drop-in files, no wp-config.php changes. Deactivate it and the rules and "
+"the cache are gone."
+msgstr ""
+"Fără fișiere drop-in, fără modificări în wp-config.php. Dacă îl dezactivezi, "
+"regulile și cache-ul dispar."
 
 #: includes/about.php:120
 msgid "Made for autoblogs"
 msgstr "Făcut pentru autoblogs"
 
 #: includes/about.php:120
-msgid "Bulk publishing, like a WPeMatico fetch, refreshes the home page and each archive once per batch."
-msgstr "Publicarea în masă, precum o preluare WPeMatico, reîmprospătează pagina principală și fiecare arhivă o singură dată pe lot."
+msgid ""
+"Bulk publishing, like a WPeMatico fetch, refreshes the home page and each "
+"archive once per batch."
+msgstr ""
+"Publicarea în masă, precum o preluare WPeMatico, reîmprospătează pagina "
+"principală și fiecare arhivă o singură dată pe lot."
 
 #: includes/about.php:120
 msgid "Let's autoblog →"
@@ -214,8 +260,12 @@ msgid "Go further with Pro"
 msgstr "Mergi mai departe cu Pro"
 
 #: includes/about.php:121
-msgid "Live blocks and widgets, shared widget cache, minify, local fonts and more. Not required, but it keeps the free plugin growing."
-msgstr "Blocuri și piese în direct, cache de piese partajat, minificare, fonturi locale și altele. Nu este obligatoriu, dar ajută modulul gratuit să crească."
+msgid ""
+"Live blocks and widgets, shared widget cache, minify, local fonts and more. "
+"Not required, but it keeps the free plugin growing."
+msgstr ""
+"Blocuri și piese în direct, cache de piese partajat, minificare, fonturi "
+"locale și altele. Nu este obligatoriu, dar ajută modulul gratuit să crească."
 
 #: includes/about.php:121
 msgid "Compare Free vs Pro →"
@@ -226,8 +276,13 @@ msgid "Same server, with and without Flash Cache"
 msgstr "Același server, cu și fără Flash Cache"
 
 #: includes/about.php:129
-msgid "Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, home page, ApacheBench 3,000 requests at 10 concurrent. Bars start at the same baseline."
-msgstr "Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, pagina principală, ApacheBench cu 3.000 de cereri și 10 simultane. Barele pornesc de la aceeași linie de bază."
+msgid ""
+"Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, home page, ApacheBench 3,000 "
+"requests at 10 concurrent. Bars start at the same baseline."
+msgstr ""
+"Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, pagina principală, ApacheBench "
+"cu 3.000 de cereri și 10 simultane. Barele pornesc de la aceeași linie de "
+"bază."
 
 #: includes/about.php:131
 msgid "Time to first byte"
@@ -274,24 +329,39 @@ msgid "Honest reading:"
 msgstr "Citire cinstită:"
 
 #: includes/about.php:148
-msgid "against plugins that also serve static files, raw speed is equal. Flash Cache sends 7–9× fewer bytes per visit, lets the browser keep the page for a day, and keeps itself up to date when you publish — all by default."
-msgstr "față de modulele care servesc și fișiere statice, viteza brută este egală. Flash Cache trimite de 7–9× mai puțini octeți la fiecare vizită, lasă navigatorul să păstreze pagina o zi și se actualizează singur când publici, toate implicit."
+msgid ""
+"against plugins that also serve static files, raw speed is equal. Flash "
+"Cache sends 7–9× fewer bytes per visit, lets the browser keep the page for a "
+"day, and keeps itself up to date when you publish — all by default."
+msgstr ""
+"față de modulele care servesc și fișiere statice, viteza brută este egală. "
+"Flash Cache trimite de 7–9× mai puțini octeți la fiecare vizită, lasă "
+"navigatorul să păstreze pagina o zi și se actualizează singur când publici, "
+"toate implicit."
 
 #: includes/about.php:149
 msgid "Even faster with Pro"
 msgstr "Și mai rapid cu Pro"
 
 #: includes/about.php:150
-msgid "Optimizations that add performance on top of the free plugin, and fund its development."
-msgstr "Optimizări care adaugă performanță modulului gratuit și îi finanțează dezvoltarea."
+msgid ""
+"Optimizations that add performance on top of the free plugin, and fund its "
+"development."
+msgstr ""
+"Optimizări care adaugă performanță modulului gratuit și îi finanțează "
+"dezvoltarea."
 
 #: includes/about.php:152
 msgid "Minify CSS and JavaScript"
 msgstr "Minifică CSS și JavaScript"
 
 #: includes/about.php:152
-msgid "The combined files lose spaces and comments, so every visit carries fewer bytes."
-msgstr "Fișierele combinate pierd spațiile și comentariile, așa că fiecare vizită transportă mai puțini octeți."
+msgid ""
+"The combined files lose spaces and comments, so every visit carries fewer "
+"bytes."
+msgstr ""
+"Fișierele combinate pierd spațiile și comentariile, așa că fiecare vizită "
+"transportă mai puțini octeți."
 
 #: includes/about.php:153 includes/about.php:220
 msgid "Google Fonts on your server"
@@ -299,31 +369,44 @@ msgstr "Google Fonts pe serverul tău"
 
 #: includes/about.php:153
 msgid "Fewer requests to other sites and no wait for third-party hosts."
-msgstr "Mai puține cereri către alte site-uri și nicio așteptare după gazde terțe."
+msgstr ""
+"Mai puține cereri către alte site-uri și nicio așteptare după gazde terțe."
 
 #: includes/about.php:154 includes/about.php:222 includes/settings.php:520
 msgid "Shared widget cache"
 msgstr "Cache de piese partajat"
 
 #: includes/about.php:154
-msgid "Widgets that look the same on every page are built once and shared, so rebuilding pages is cheaper."
-msgstr "Piesele care arată la fel pe fiecare pagină sunt construite o dată și partajate, așa că reconstruirea paginilor costă mai puțin."
+msgid ""
+"Widgets that look the same on every page are built once and shared, so "
+"rebuilding pages is cheaper."
+msgstr ""
+"Piesele care arată la fel pe fiecare pagină sunt construite o dată și "
+"partajate, așa că reconstruirea paginilor costă mai puțin."
 
 #: includes/about.php:155
 msgid "Live blocks without losing the cache"
 msgstr "Blocuri în direct fără a pierde cache-ul"
 
 #: includes/about.php:155
-msgid "Only the marked block or widget renders on each visit, even refreshed every few minutes. The rest stays static."
-msgstr "Doar blocul sau piesa marcată se randează la fiecare vizită, chiar reîmprospătată la câteva minute. Restul rămâne static."
+msgid ""
+"Only the marked block or widget renders on each visit, even refreshed every "
+"few minutes. The rest stays static."
+msgstr ""
+"Doar blocul sau piesa marcată se randează la fiecare vizită, chiar "
+"reîmprospătată la câteva minute. Restul rămâne static."
 
 #: includes/about.php:156 includes/about.php:223
 msgid "Scripts in place, plugin by plugin"
 msgstr "Scripturi la locul lor, modul cu modul"
 
 #: includes/about.php:156
-msgid "Keep a problematic plugin's scripts out of the combined file without giving up optimization for the rest."
-msgstr "Ține în afara fișierului combinat scripturile unui modul cu probleme, fără a renunța la optimizarea restului."
+msgid ""
+"Keep a problematic plugin's scripts out of the combined file without giving "
+"up optimization for the rest."
+msgstr ""
+"Ține în afara fișierului combinat scripturile unui modul cu probleme, fără a "
+"renunța la optimizarea restului."
 
 #: includes/about.php:157
 msgid "Clear or rebuild a single post"
@@ -335,111 +418,114 @@ msgstr "Din lista de articole și automat la salvare."
 
 #: includes/about.php:163
 msgid "Made for online stores"
-msgstr ""
+msgstr "Creat pentru magazinele online"
 
 #: includes/about.php:164
-msgid "WooCommerce test store with 27 products, nginx 1.26, WordPress 7.1, PHP 8.5, the shop page, ApacheBench 3,000 requests at 10 concurrent, compared with the same store without Flash Cache."
-msgstr ""
+msgid ""
+"WooCommerce test store with 27 products, nginx 1.26, WordPress 7.1, PHP 8.5, "
+"the shop page, ApacheBench 3,000 requests at 10 concurrent, compared with "
+"the same store without Flash Cache."
+msgstr "Magazin de test WooCommerce cu 27 de produse, nginx 1.26, WordPress 7.1, PHP 8.5, pagina magazinului, ApacheBench cu 3.000 de cereri, 10 simultane, comparat cu același magazin fără Flash Cache."
 
 #: includes/about.php:166
 msgid "shop page requests per second"
-msgstr ""
+msgstr "cereri pe secundă pentru pagina magazinului"
 
 #: includes/about.php:166
 msgid "50 without cache"
-msgstr ""
+msgstr "50 fără cache"
 
 #: includes/about.php:167
 msgid "0.44 ms"
-msgstr ""
+msgstr "0,44 ms"
 
 #: includes/about.php:167
 msgid "per request"
-msgstr ""
+msgstr "per cerere"
 
 #: includes/about.php:167
 msgid "99 ms without cache"
-msgstr ""
+msgstr "99 ms fără cache"
 
 #: includes/about.php:168
 msgid "1 click"
-msgstr ""
+msgstr "1 clic"
 
 #: includes/about.php:168
 msgid "to set the store up"
-msgstr ""
+msgstr "pentru a configura magazinul"
 
 #: includes/about.php:168
 msgid "and one to reset it"
-msgstr ""
-
-#: includes/about.php:170
-msgid "Fast shop, correct checkout"
-msgstr ""
-
-#: includes/about.php:171
-msgid "WooCommerce and Easy Digital Downloads are recognised automatically. Free and complete, like the rest of Flash Cache."
-msgstr ""
+msgstr "și unul pentru a-l reseta"
 
 #: includes/about.php:173
 msgid "Carts, checkouts and accounts stay live"
-msgstr ""
+msgstr "Coșurile, finalizările comenzilor și conturile rămân live"
 
 #: includes/about.php:173
-msgid "Found by the page options of the store plugin and by their shortcodes or blocks, never stored, together with the add-to-cart, listener and download links."
-msgstr ""
+msgid ""
+"Found by the page options of the store plugin and by their shortcodes or "
+"blocks, never stored, together with the add-to-cart, listener and download "
+"links."
+msgstr "Recunoscute după opțiunile de pagină ale pluginului magazinului și după shortcode-urile sau blocurile lor, nu sunt stocate niciodată, împreună cu linkurile de adăugare în coș, de ascultare și de descărcare."
 
 #: includes/about.php:174
 msgid "Customers with a cart see the live site"
-msgstr ""
+msgstr "Clienții cu un coș văd site-ul live"
 
 #: includes/about.php:174
-msgid "Everyone else gets the static page. A visitor who adds a product is sent to WordPress until the cart is empty again."
-msgstr ""
+msgid ""
+"Everyone else gets the static page. A visitor who adds a product is sent to "
+"WordPress until the cart is empty again."
+msgstr "Toți ceilalți primesc pagina statică. Un vizitator care adaugă un produs este trimis la WordPress până când coșul este din nou gol."
 
 #: includes/about.php:175
 msgid "Prices and stock stay right"
-msgstr ""
+msgstr "Prețurile și stocul rămân corecte"
 
 #: includes/about.php:175
-msgid "When a price, stock, sale, review or download version changes, even through an import or an order, only the pages that show that product are refreshed, a few at a time on large catalogs."
-msgstr ""
+msgid ""
+"When a price, stock, sale, review or download version changes, even through "
+"an import or an order, only the pages that show that product are refreshed, "
+"a few at a time on large catalogs."
+msgstr "Când se schimbă un preț, stocul, o reducere, o recenzie sau o versiune de descărcare, chiar și printr-un import sau o comandă, se reîmprospătează doar paginile care afișează acel produs, câteva odată în cazul cataloagelor mari."
 
 #: includes/about.php:176
 msgid "One-click setup"
-msgstr ""
+msgstr "Configurare dintr-un clic"
 
 #: includes/about.php:176
-msgid "A notice offers the recommended settings and the Integrations screen shows what they do. “Reset to recommended” brings them back after any change."
-msgstr ""
+msgid ""
+"A notice offers the recommended settings and the Integrations screen shows "
+"what they do. “Reset to recommended” brings them back after any change."
+msgstr "O notificare oferă setările recomandate, iar ecranul Integrări arată ce fac ele. „Resetează la valorile recomandate” le readuce după orice modificare."
 
 #: includes/about.php:177
 msgid "Respects other plugins"
-msgstr ""
+msgstr "Respectă celelalte pluginuri"
 
 #: includes/about.php:177
-msgid "Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not stored: ready for memberships, courses and bookings too."
-msgstr ""
-
-#: includes/about.php:180
-msgid "Review my store settings"
-msgstr ""
-
-#: includes/about.php:180
-msgid "Set up my store"
-msgstr ""
+msgid ""
+"Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not "
+"stored: ready for memberships, courses and bookings too."
+msgstr "Paginile care cer să nu fie păstrate în cache (DONOTCACHEPAGE, no-store, private) nu sunt stocate: potrivit și pentru abonamente, cursuri și rezervări."
 
 #: includes/about.php:186
 msgid "Works where your site runs"
 msgstr "Funcționează unde rulează site-ul tău"
 
 #: includes/about.php:187
-msgid "Flash Cache writes the rules for your server and tells you whether it is running them."
-msgstr "Flash Cache scrie regulile pentru serverul tău și îți spune dacă le rulează."
+msgid ""
+"Flash Cache writes the rules for your server and tells you whether it is "
+"running them."
+msgstr ""
+"Flash Cache scrie regulile pentru serverul tău și îți spune dacă le rulează."
 
 #: includes/about.php:189
 msgid "Rules written to .htaccess in their own marked blocks. Zero setup."
-msgstr "Reguli scrise în .htaccess în propriile blocuri marcate. Fără inițializare."
+msgstr ""
+"Reguli scrise în .htaccess în propriile blocuri marcate. Fără inițializare."
 
 #: includes/about.php:189 includes/about.php:190
 msgid "automatic"
@@ -450,8 +536,12 @@ msgid "Enterprise: same .htaccess rules, same static speed."
 msgstr "Enterprise: aceleași reguli .htaccess, aceeași viteză statică."
 
 #: includes/about.php:191
-msgid "Cached pages straight from disk, compressed by the server. 48,000+ req/s measured."
-msgstr "Pagini din cache servite direct de pe disc, comprimate de server. Peste 48.000 de cereri/s măsurate."
+msgid ""
+"Cached pages straight from disk, compressed by the server. 48,000+ req/s "
+"measured."
+msgstr ""
+"Pagini din cache servite direct de pe disc, comprimate de server. Peste "
+"48.000 de cereri/s măsurate."
 
 #: includes/about.php:191
 msgid "restart once"
@@ -466,16 +556,27 @@ msgid "copy & paste"
 msgstr "copiază și lipește"
 
 #: includes/about.php:195
-msgid "PHP 7.2 or later · WordPress 5.9 or later · single sites · tested with WPeMatico and its add-ons."
-msgstr "PHP 7.2 sau mai nou · WordPress 5.9 sau mai nou · site-uri individuale · testat cu WPeMatico și modulele sale suplimentare."
+msgid ""
+"PHP 7.2 or later · WordPress 5.9 or later · single sites · tested with "
+"WPeMatico and its add-ons."
+msgstr ""
+"PHP 7.2 sau mai nou · WordPress 5.9 sau mai nou · site-uri individuale · "
+"testat cu WPeMatico și modulele sale suplimentare."
 
 #: includes/about.php:200
 msgid "You don't need Pro. But it helps a lot."
 msgstr "Nu ai nevoie de Pro. Dar ajută foarte mult."
 
 #: includes/about.php:201
-msgid "Flash Cache is complete and free. Pro is not required to get the best of it: it adds a few extras, and every license — priced so low on purpose — pays for support and for new improvements to the free plugin."
-msgstr "Flash Cache este complet și gratuit. Pro nu este necesar ca să obții tot ce e mai bun din el: adaugă câteva extra, iar fiecare licență, cu un preț intenționat mic, finanțează suportul și noile îmbunătățiri ale modulului gratuit."
+msgid ""
+"Flash Cache is complete and free. Pro is not required to get the best of it: "
+"it adds a few extras, and every license — priced so low on purpose — pays "
+"for support and for new improvements to the free plugin."
+msgstr ""
+"Flash Cache este complet și gratuit. Pro nu este necesar ca să obții tot ce "
+"e mai bun din el: adaugă câteva extra, iar fiecare licență, cu un preț "
+"intenționat mic, finanțează suportul și noile îmbunătățiri ale modulului "
+"gratuit."
 
 #: includes/about.php:205
 msgid "Static pages served without PHP"
@@ -499,15 +600,24 @@ msgstr "Apache, LiteSpeed, OpenLiteSpeed și nginx"
 
 #: includes/about.php:210
 msgid "Pages with query strings cached, without tracking-parameter duplicates"
-msgstr "Pagini cu șiruri de interogare în cache, fără duplicate cauzate de parametrii de urmărire"
+msgstr ""
+"Pagini cu șiruri de interogare în cache, fără duplicate cauzate de "
+"parametrii de urmărire"
 
 #: includes/about.php:211
-msgid "Cache refreshed by itself when you publish, comment or change widgets, menus and themes"
-msgstr "Cache reîmprospătat singur când publici, comentezi sau schimbi piese, meniuri și teme"
+msgid ""
+"Cache refreshed by itself when you publish, comment or change widgets, menus "
+"and themes"
+msgstr ""
+"Cache reîmprospătat singur când publici, comentezi sau schimbi piese, "
+"meniuri și teme"
 
 #: includes/about.php:212
-msgid "Only one refresh per page at a time, so visitors never meet an empty cache"
-msgstr "O singură reîmprospătare pe pagină la un moment dat, ca vizitatorii să nu dea niciodată peste un cache gol"
+msgid ""
+"Only one refresh per page at a time, so visitors never meet an empty cache"
+msgstr ""
+"O singură reîmprospătare pe pagină la un moment dat, ca vizitatorii să nu "
+"dea niciodată peste un cache gol"
 
 #: includes/about.php:213
 msgid "Browser cache time of your choice"
@@ -531,7 +641,9 @@ msgstr "Minifică CSS și JS"
 
 #: includes/about.php:219
 msgid "The combined files lose spaces and comments, so they weigh less."
-msgstr "Fișierele combinate pierd spațiile și comentariile, așa că cântăresc mai puțin."
+msgstr ""
+"Fișierele combinate pierd spațiile și comentariile, așa că cântăresc mai "
+"puțin."
 
 #: includes/about.php:220
 msgid "Pages make fewer requests to other sites."
@@ -542,12 +654,20 @@ msgid "Widgets and blocks without cache"
 msgstr "Piese și blocuri fără cache"
 
 #: includes/about.php:221
-msgid "Render a block or legacy widget live on every visit while the page stays cached."
-msgstr "Randează un bloc sau o piesă veche în direct la fiecare vizită, în timp ce pagina rămâne în cache."
+msgid ""
+"Render a block or legacy widget live on every visit while the page stays "
+"cached."
+msgstr ""
+"Randează un bloc sau o piesă veche în direct la fiecare vizită, în timp ce "
+"pagina rămâne în cache."
 
 #: includes/about.php:222
-msgid "Widgets built once and shared by every page; updating them never empties the cache."
-msgstr "Piesele sunt construite o dată și partajate de toate paginile; actualizarea lor nu golește niciodată cache-ul."
+msgid ""
+"Widgets built once and shared by every page; updating them never empties the "
+"cache."
+msgstr ""
+"Piesele sunt construite o dată și partajate de toate paginile; actualizarea "
+"lor nu golește niciodată cache-ul."
 
 #: includes/about.php:223
 msgid "Leave chosen plugins' scripts where they are."
@@ -558,8 +678,12 @@ msgid "Per-post tools"
 msgstr "Unelte pentru fiecare articol"
 
 #: includes/about.php:224
-msgid "Clear a single post's cache from the posts list, and rebuild it when you save."
-msgstr "Golește cache-ul unui singur articol din lista de articole și reconstruiește-l la salvare."
+msgid ""
+"Clear a single post's cache from the posts list, and rebuild it when you "
+"save."
+msgstr ""
+"Golește cache-ul unui singur articol din lista de articole și reconstruiește-"
+"l la salvare."
 
 #: includes/about.php:225
 msgid "Updates and support"
@@ -575,7 +699,8 @@ msgstr "Mulțumim că susții Flash Cache"
 
 #: includes/about.php:229
 msgid "Your license funds support and new improvements for the free plugin."
-msgstr "Licența ta finanțează suportul și noile îmbunătățiri ale modulului gratuit."
+msgstr ""
+"Licența ta finanțează suportul și noile îmbunătățiri ale modulului gratuit."
 
 #: includes/about.php:230
 msgid "Manage your license"
@@ -586,8 +711,12 @@ msgid "Support Flash Cache and unlock the extras"
 msgstr "Susține Flash Cache și deblochează extra"
 
 #: includes/about.php:232
-msgid "Every Pro license funds the free plugin's development. Pick the plan that fits your sites."
-msgstr "Fiecare licență Pro finanțează dezvoltarea modulului gratuit. Alege planul potrivit site-urilor tale."
+msgid ""
+"Every Pro license funds the free plugin's development. Pick the plan that "
+"fits your sites."
+msgstr ""
+"Fiecare licență Pro finanțează dezvoltarea modulului gratuit. Alege planul "
+"potrivit site-urilor tale."
 
 #: includes/about.php:233
 msgid "Get Flash Cache Pro →"
@@ -618,8 +747,15 @@ msgstr "Flash Cache Pro are nevoie de o actualizare."
 #. translators: 1: installed Pro version, 2: Flash Cache version, 3: Pro version to install.
 #: includes/compat.php:54
 #, php-format
-msgid "Flash Cache Pro %1$s does not work with Flash Cache %2$s: its blocks and widgets without cache may show old content. Update Flash Cache Pro to %3$s or later from the Plugins screen; updates need an active license."
-msgstr "Flash Cache Pro %1$s nu funcționează cu Flash Cache %2$s: blocurile și piesele sale fără cache pot afișa conținut vechi. Actualizează Flash Cache Pro la %3$s sau mai nou din ecranul Module; actualizările necesită o licență activă."
+msgid ""
+"Flash Cache Pro %1$s does not work with Flash Cache %2$s: its blocks and "
+"widgets without cache may show old content. Update Flash Cache Pro to %3$s "
+"or later from the Plugins screen; updates need an active license."
+msgstr ""
+"Flash Cache Pro %1$s nu funcționează cu Flash Cache %2$s: blocurile și "
+"piesele sale fără cache pot afișa conținut vechi. Actualizează Flash Cache "
+"Pro la %3$s sau mai nou din ecranul Module; actualizările necesită o licență "
+"activă."
 
 #: includes/compat.php:59
 msgid "Go to Plugins"
@@ -693,7 +829,9 @@ msgstr "Treci la Pro"
 
 #: includes/functions.php:1199
 msgid "Cache files have been removed to fit the new permalinks structure."
-msgstr "Fișierele de cache au fost eliminate pentru a se potrivi cu noua structură a legăturilor permanente."
+msgstr ""
+"Fișierele de cache au fost eliminate pentru a se potrivi cu noua structură a "
+"legăturilor permanente."
 
 #: includes/patterns.php:205
 msgid "Pattern"
@@ -748,20 +886,31 @@ msgid "Pattern Data"
 msgstr "Datele tiparului"
 
 #: includes/patterns.php:356
-msgid "This is the fallback pattern: it is always last in the list, so it caches every page that no other pattern takes."
-msgstr "Acesta este tiparul de rezervă: este mereu ultimul din listă, așa că pune în cache orice pagină pe care nu o preia alt tipar."
+msgid ""
+"This is the fallback pattern: it is always last in the list, so it caches "
+"every page that no other pattern takes."
+msgstr ""
+"Acesta este tiparul de rezervă: este mereu ultimul din listă, așa că pune în "
+"cache orice pagină pe care nu o preia alt tipar."
 
 #: includes/patterns.php:361
 msgid "Page types"
 msgstr "Tipuri de pagini"
 
 #: includes/patterns.php:365
-msgid "The kinds of pages this pattern applies to; unchecked types are left to the other patterns. Each page follows the first pattern in the Patterns list that applies to it, and the Default pattern is always last."
-msgstr "Felurile de pagini cărora li se aplică acest tipar; tipurile nebifate sunt lăsate celorlalte tipare. Fiecare pagină urmează primul tipar din lista de tipare care i se potrivește, iar tiparul implicit este mereu ultimul."
+msgid ""
+"The kinds of pages this pattern applies to; unchecked types are left to the "
+"other patterns. Each page follows the first pattern in the Patterns list "
+"that applies to it, and the Default pattern is always last."
+msgstr ""
+"Felurile de pagini cărora li se aplică acest tipar; tipurile nebifate sunt "
+"lăsate celorlalte tipare. Fiecare pagină urmează primul tipar din lista de "
+"tipare care i se potrivește, iar tiparul implicit este mereu ultimul."
 
 #: includes/patterns.php:368
-msgid "A page must be one of the checked types and also meet the URL rules below."
-msgstr ""
+msgid ""
+"A page must be one of the checked types and also meet the URL rules below."
+msgstr "O pagină trebuie să fie de unul dintre tipurile bifate și să respecte și regulile de URL de mai jos."
 
 #: includes/patterns.php:367
 msgid "Single posts and pages"
@@ -769,7 +918,8 @@ msgstr "Articole și pagini individuale"
 
 #: includes/patterns.php:386
 msgid "With no post type selected, every post type is included."
-msgstr "Dacă nu e selectat niciun tip de conținut, sunt incluse toate tipurile."
+msgstr ""
+"Dacă nu e selectat niciun tip de conținut, sunt incluse toate tipurile."
 
 #: includes/patterns.php:388
 msgid "Cache the post when it is published or updated"
@@ -777,7 +927,9 @@ msgstr "Pune articolul în cache când este publicat sau actualizat"
 
 #: includes/patterns.php:390
 msgid "Refresh the home page when a post is published or updated"
-msgstr "Reîmprospătează pagina principală când un articol este publicat sau actualizat"
+msgstr ""
+"Reîmprospătează pagina principală când un articol este publicat sau "
+"actualizat"
 
 #: includes/patterns.php:392
 msgid "Refresh the first page of its categories and tags"
@@ -797,7 +949,8 @@ msgstr "Pagina de articole (is_home)"
 
 #: includes/patterns.php:404
 msgid "The list of latest posts when the front page is a static page."
-msgstr "Lista celor mai recente articole când pagina din față este o pagină statică."
+msgstr ""
+"Lista celor mai recente articole când pagina din față este o pagină statică."
 
 #: includes/patterns.php:407
 msgid "Categories (is_category)"
@@ -817,7 +970,8 @@ msgstr "Alte arhive (is_archive)"
 
 #: includes/patterns.php:417
 msgid "Date archives, custom taxonomies and post type archives."
-msgstr "Arhive pe date, taxonomii personalizate și arhive ale tipurilor de conținut."
+msgstr ""
+"Arhive pe date, taxonomii personalizate și arhive ale tipurilor de conținut."
 
 #: includes/patterns.php:420
 msgid "Feeds (is_feed)"
@@ -833,15 +987,17 @@ msgstr "URL-ul trebuie să conțină"
 
 #: includes/patterns.php:437
 msgid "Any of these texts"
-msgstr ""
+msgstr "Oricare dintre aceste texte"
 
 #: includes/patterns.php:438
 msgid "All of these texts"
-msgstr ""
+msgstr "Toate aceste texte"
 
 #: includes/patterns.php:440
-msgid "Only pages whose URL contains these texts use this pattern. The URL includes its query string, for example “add-to-cart=”."
-msgstr ""
+msgid ""
+"Only pages whose URL contains these texts use this pattern. The URL includes "
+"its query string, for example “add-to-cart=”."
+msgstr "Doar paginile al căror URL conține aceste texte folosesc acest tipar. URL-ul include șirul de interogare, de exemplu „add-to-cart=”."
 
 #: includes/patterns.php:441 includes/patterns.php:449
 msgid "One text per line."
@@ -852,8 +1008,12 @@ msgid "URL should not contain"
 msgstr "URL-ul nu trebuie să conțină"
 
 #: includes/patterns.php:448
-msgid "Pages whose URL contains any of these texts skip this pattern, for example “login”."
-msgstr "Paginile al căror URL conține oricare dintre aceste texte omit acest tipar, de exemplu „login”."
+msgid ""
+"Pages whose URL contains any of these texts skip this pattern, for example "
+"“login”."
+msgstr ""
+"Paginile al căror URL conține oricare dintre aceste texte omit acest tipar, "
+"de exemplu „login”."
 
 #: includes/patterns.php:456
 msgid "Cache type"
@@ -864,40 +1024,63 @@ msgid "Static HTML (fastest)"
 msgstr "HTML static (cel mai rapid)"
 
 #: includes/patterns.php:463
-msgid "The web server delivers the stored page without running PHP. Pages with a query string are not served from this cache."
-msgstr "Serverul web livrează pagina stocată fără a rula PHP. Paginile cu șir de interogare nu sunt servite din acest cache."
+msgid ""
+"The web server delivers the stored page without running PHP. Pages with a "
+"query string are not served from this cache."
+msgstr ""
+"Serverul web livrează pagina stocată fără a rula PHP. Paginile cu șir de "
+"interogare nu sunt servite din acest cache."
 
 #: includes/patterns.php:470
 msgid "PHP (pages with query strings)"
 msgstr "PHP (pagini cu șiruri de interogare)"
 
 #: includes/patterns.php:471
-msgid "A small PHP file keeps one copy per query string, which suits searches and feeds. A bit slower than static HTML; form submissions always reach WordPress."
-msgstr "Un mic fișier PHP păstrează o copie pentru fiecare șir de interogare, ceea ce se potrivește căutărilor și fluxurilor. Puțin mai lent decât HTML static; trimiterile de formulare ajung mereu la WordPress."
+msgid ""
+"A small PHP file keeps one copy per query string, which suits searches and "
+"feeds. A bit slower than static HTML; form submissions always reach "
+"WordPress."
+msgstr ""
+"Un mic fișier PHP păstrează o copie pentru fiecare șir de interogare, ceea "
+"ce se potrivește căutărilor și fluxurilor. Puțin mai lent decât HTML static; "
+"trimiterile de formulare ajung mereu la WordPress."
 
 #: includes/patterns.php:478 includes/patterns.php:781
 msgid "Don't cache"
 msgstr "Fără cache"
 
 #: includes/patterns.php:479
-msgid "The pages this pattern applies to are always served live by WordPress. Place it above the patterns it must override."
-msgstr "Paginile cărora li se aplică acest tipar sunt mereu servite în direct de WordPress. Pune-l deasupra tiparelor pe care trebuie să le contramandeze."
+msgid ""
+"The pages this pattern applies to are always served live by WordPress. Place "
+"it above the patterns it must override."
+msgstr ""
+"Paginile cărora li se aplică acest tipar sunt mereu servite în direct de "
+"WordPress. Pune-l deasupra tiparelor pe care trebuie să le contramandeze."
 
 #: includes/patterns.php:488
 msgid "Refresh after"
 msgstr "Reîmprospătează după"
 
 #: includes/patterns.php:491
-msgid "Seconds a cached page is served before a visit asks for a fresh copy. 86400 is one day."
-msgstr "Secunde cât o pagină din cache este servită înainte ca o vizită să ceară o copie nouă. 86400 înseamnă o zi."
+msgid ""
+"Seconds a cached page is served before a visit asks for a fresh copy. 86400 "
+"is one day."
+msgstr ""
+"Secunde cât o pagină din cache este servită înainte ca o vizită să ceară o "
+"copie nouă. 86400 înseamnă o zi."
 
 #: includes/patterns.php:495
 msgid "Preload refresh after"
 msgstr "Reîmprospătarea preîncărcării după"
 
 #: includes/patterns.php:498
-msgid "Seconds before the preload rebuilds a cached page. With “Refresh expired pages: from the preload only”, the preload uses “Refresh after” instead."
-msgstr "Secunde înainte ca preîncărcarea să reconstruiască o pagină din cache. Cu „Reîmprospătează paginile expirate: doar din preîncărcare”, preîncărcarea folosește în schimb „Reîmprospătează după”."
+msgid ""
+"Seconds before the preload rebuilds a cached page. With “Refresh expired "
+"pages: from the preload only”, the preload uses “Refresh after” instead."
+msgstr ""
+"Secunde înainte ca preîncărcarea să reconstruiască o pagină din cache. Cu "
+"„Reîmprospătează paginile expirate: doar din preîncărcare”, preîncărcarea "
+"folosește în schimb „Reîmprospătează după”."
 
 #: includes/patterns.php:762
 msgid "Order"
@@ -921,7 +1104,9 @@ msgstr "Trage pentru a schimba ordinea"
 
 #: includes/patterns.php:777
 msgid "Fallback: always last, it caches every page no other pattern takes."
-msgstr "Rezervă: mereu ultimul, pune în cache orice pagină pe care nu o preia alt tipar."
+msgstr ""
+"Rezervă: mereu ultimul, pune în cache orice pagină pe care nu o preia alt "
+"tipar."
 
 #. translators: 1: Cache type (HTML or PHP), 2: Time span such as "1 day".
 #: includes/patterns.php:784
@@ -982,12 +1167,12 @@ msgstr "URL-ul nu conține: %s"
 #: includes/patterns.php:820
 #, php-format
 msgid "URL contains any of: %s"
-msgstr ""
+msgstr "URL-ul conține oricare dintre: %s"
 
 #: includes/patterns.php:820
 #, php-format
 msgid "URL contains all of: %s"
-msgstr ""
+msgstr "URL-ul conține toate: %s"
 
 #: includes/patterns.php:909 includes/preload.php:446 includes/settings.php:854
 #: includes/settings.php:874
@@ -1032,12 +1217,19 @@ msgid "Execute Preload"
 msgstr "Execută preîncărcarea"
 
 #: includes/preload.php:298
-msgid "Preload builds the cache of the public pages, and optionally their categories and tags, following your patterns, so visitors find them already cached."
-msgstr "Preîncărcarea construiește cache-ul paginilor publice, și opțional al categoriilor și etichetelor lor, după tiparele tale, ca vizitatorii să le găsească deja în cache."
+msgid ""
+"Preload builds the cache of the public pages, and optionally their "
+"categories and tags, following your patterns, so visitors find them already "
+"cached."
+msgstr ""
+"Preîncărcarea construiește cache-ul paginilor publice, și opțional al "
+"categoriilor și etichetelor lor, după tiparele tale, ca vizitatorii să le "
+"găsească deja în cache."
 
 #: includes/preload.php:299
 msgid "It runs in small batches in the background to keep the server load low."
-msgstr "Rulează în loturi mici în fundal pentru a ține încărcarea serverului scăzută."
+msgstr ""
+"Rulează în loturi mici în fundal pentru a ține încărcarea serverului scăzută."
 
 #. translators: %1$s: $execution_offset, %2$s: $next_page, %3$s: $current_post_url
 #: includes/preload.php:324
@@ -1080,32 +1272,48 @@ msgid "Include categories and tags"
 msgstr "Include categoriile și etichetele"
 
 #: includes/preload.php:363
-msgid "Also caches the archive pages of the categories and tags of each preloaded post."
-msgstr "Pune în cache și paginile de arhivă ale categoriilor și etichetelor fiecărui articol preîncărcat."
+msgid ""
+"Also caches the archive pages of the categories and tags of each preloaded "
+"post."
+msgstr ""
+"Pune în cache și paginile de arhivă ale categoriilor și etichetelor fiecărui "
+"articol preîncărcat."
 
 #: includes/preload.php:367
 msgid "Pages per batch"
 msgstr "Pagini pe lot"
 
 #: includes/preload.php:370
-msgid "How many pages each batch caches. Lower it if the server struggles while preloading."
-msgstr "Câte pagini pune în cache fiecare lot. Redu valoarea dacă serverul se chinuie în timpul preîncărcării."
+msgid ""
+"How many pages each batch caches. Lower it if the server struggles while "
+"preloading."
+msgstr ""
+"Câte pagini pune în cache fiecare lot. Redu valoarea dacă serverul se "
+"chinuie în timpul preîncărcării."
 
 #: includes/preload.php:374
 msgid "Pause between batches"
 msgstr "Pauză între loturi"
 
 #: includes/preload.php:377
-msgid "Seconds to wait before the next batch. Raise it if preloading runs into PHP timeouts."
-msgstr "Secunde de așteptare înainte de lotul următor. Mărește valoarea dacă preîncărcarea depășește limitele de timp ale PHP."
+msgid ""
+"Seconds to wait before the next batch. Raise it if preloading runs into PHP "
+"timeouts."
+msgstr ""
+"Secunde de așteptare înainte de lotul următor. Mărește valoarea dacă "
+"preîncărcarea depășește limitele de timp ale PHP."
 
 #: includes/preload.php:381
 msgid "Stop after one full pass"
 msgstr "Oprește după o trecere completă"
 
 #: includes/preload.php:392
-msgid "Preload turns itself off once every page has been processed. Leave it off to keep preloading continuously."
-msgstr "Preîncărcarea se oprește singură după ce fiecare pagină a fost procesată. Las-o oprită pentru a preîncărca continuu."
+msgid ""
+"Preload turns itself off once every page has been processed. Leave it off to "
+"keep preloading continuously."
+msgstr ""
+"Preîncărcarea se oprește singură după ce fiecare pagină a fost procesată. "
+"Las-o oprită pentru a preîncărca continuu."
 
 #: includes/preload.php:424 includes/settings.php:759 includes/settings.php:820
 msgid "Settings updated"
@@ -1113,7 +1321,8 @@ msgstr "Setări actualizate"
 
 #: includes/preload.php:433
 msgid "Turn on the preload first: it runs only while enabled."
-msgstr "Activează mai întâi preîncărcarea: rulează doar cât timp este activată."
+msgstr ""
+"Activează mai întâi preîncărcarea: rulează doar cât timp este activată."
 
 #: includes/preload.php:438
 msgid "The preload has started and runs in the background."
@@ -1132,16 +1341,24 @@ msgid "Enable cache"
 msgstr "Activează cache-ul"
 
 #: includes/settings.php:166
-msgid "Turn it off to stop creating new cached pages. Pages already cached are deleted with the button below."
-msgstr "Dezactivează-l pentru a nu mai crea pagini noi în cache. Paginile deja puse în cache se șterg cu butonul de mai jos."
+msgid ""
+"Turn it off to stop creating new cached pages. Pages already cached are "
+"deleted with the button below."
+msgstr ""
+"Dezactivează-l pentru a nu mai crea pagini noi în cache. Paginile deja puse "
+"în cache se șterg cu butonul de mai jos."
 
 #: includes/settings.php:174
 msgid "Delete cache"
 msgstr "Șterge cache-ul"
 
 #: includes/settings.php:177
-msgid "Removes every cached page and combined file. Pages are cached again as they are visited or preloaded."
-msgstr "Elimină fiecare pagină din cache și fiecare fișier combinat. Paginile sunt puse din nou în cache când sunt vizitate sau preîncărcate."
+msgid ""
+"Removes every cached page and combined file. Pages are cached again as they "
+"are visited or preloaded."
+msgstr ""
+"Elimină fiecare pagină din cache și fiecare fișier combinat. Paginile sunt "
+"puse din nou în cache când sunt vizitate sau preîncărcate."
 
 #: includes/settings.php:201
 msgid "News site"
@@ -1164,8 +1381,12 @@ msgid "Cache folder"
 msgstr "Dosar de cache"
 
 #: includes/settings.php:353
-msgid "Where cached pages and combined files are stored, relative to the path shown. It must be a folder of its own, outside the WordPress folders."
-msgstr "Unde sunt stocate paginile din cache și fișierele combinate, relativ la calea afișată. Trebuie să fie un dosar propriu, în afara dosarelor WordPress."
+msgid ""
+"Where cached pages and combined files are stored, relative to the path "
+"shown. It must be a folder of its own, outside the WordPress folders."
+msgstr ""
+"Unde sunt stocate paginile din cache și fișierele combinate, relativ la "
+"calea afișată. Trebuie să fie un dosar propriu, în afara dosarelor WordPress."
 
 #: includes/settings.php:357
 msgid "HTTPS"
@@ -1184,28 +1405,59 @@ msgid "Redirect HTTP to HTTPS"
 msgstr "Redirecționează HTTP către HTTPS"
 
 #: includes/settings.php:367
-msgid "Visitors arriving over HTTP are redirected to HTTPS, and browsers are told to keep using HTTPS for a day (Strict-Transport-Security header)."
-msgstr "Vizitatorii care sosesc prin HTTP sunt redirecționați către HTTPS, iar navigatoarele sunt instruite să folosească în continuare HTTPS timp de o zi (antet Strict-Transport-Security)."
+msgid ""
+"Visitors arriving over HTTP are redirected to HTTPS, and browsers are told "
+"to keep using HTTPS for a day (Strict-Transport-Security header)."
+msgstr ""
+"Vizitatorii care sosesc prin HTTP sunt redirecționați către HTTPS, iar "
+"navigatoarele sunt instruite să folosească în continuare HTTPS timp de o zi "
+"(antet Strict-Transport-Security)."
 
 #: includes/settings.php:371
-msgid "This admin page is open over HTTP, so cached pages are served as the site is reached. The option to redirect visitors to HTTPS appears here when the admin is opened over HTTPS."
-msgstr "Această pagină de administrare este deschisă prin HTTP, așa că paginile din cache sunt servite așa cum este accesat site-ul. Opțiunea de a redirecționa vizitatorii către HTTPS apare aici când administrarea este deschisă prin HTTPS."
+msgid ""
+"This admin page is open over HTTP, so cached pages are served as the site is "
+"reached. The option to redirect visitors to HTTPS appears here when the "
+"admin is opened over HTTPS."
+msgstr ""
+"Această pagină de administrare este deschisă prin HTTP, așa că paginile din "
+"cache sunt servite așa cum este accesat site-ul. Opțiunea de a redirecționa "
+"vizitatorii către HTTPS apare aici când administrarea este deschisă prin "
+"HTTPS."
 
 #: includes/settings.php:381
 msgid "Browser cache time"
 msgstr "Timp de cache al navigatorului"
 
 #: includes/settings.php:385
-msgid "Seconds a browser may keep a cached page before asking for it again, sent in the Cache-Control header. Choosing a kind of site fills in its usual time, which you can change. News site also makes browsers check the front page, categories, tags, authors and feeds on every visit, so new posts show at once. 300 is five minutes and 86400 is one day."
-msgstr "Secunde cât un navigator poate păstra o pagină din cache înainte de a o cere din nou, trimise în antetul Cache-Control. Alegerea unui tip de site completează timpul obișnuit al acestuia, pe care îl puteți modifica. „Site de știri” face ca navigatoarele să verifice la fiecare vizită și pagina principală, categoriile, etichetele, autorii și fluxurile, astfel încât articolele noi să apară imediat. 300 înseamnă cinci minute, iar 86400 înseamnă o zi."
+msgid ""
+"Seconds a browser may keep a cached page before asking for it again, sent in "
+"the Cache-Control header. Choosing a kind of site fills in its usual time, "
+"which you can change. News site also makes browsers check the front page, "
+"categories, tags, authors and feeds on every visit, so new posts show at "
+"once. 300 is five minutes and 86400 is one day."
+msgstr ""
+"Secunde cât un navigator poate păstra o pagină din cache înainte de a o cere "
+"din nou, trimise în antetul Cache-Control. Alegerea unui tip de site "
+"completează timpul obișnuit al acestuia, pe care îl puteți modifica. „Site "
+"de știri” face ca navigatoarele să verifice la fiecare vizită și pagina "
+"principală, categoriile, etichetele, autorii și fluxurile, astfel încât "
+"articolele noi să apară imediat. 300 înseamnă cinci minute, iar 86400 "
+"înseamnă o zi."
 
 #: includes/settings.php:390
 msgid "Skip visitors with cookies"
 msgstr "Omite vizitatorii cu cookie-uri"
 
 #: includes/settings.php:395
-msgid "Visitors who send a cookie whose name contains one of these texts always get the live page. Logged-in users, commenters and visitors of password-protected posts are listed by default."
-msgstr "Vizitatorii care trimit un cookie al cărui nume conține unul dintre aceste texte primesc mereu pagina în direct. Utilizatorii autentificați, cei care comentează și vizitatorii articolelor protejate cu parolă sunt listați implicit."
+msgid ""
+"Visitors who send a cookie whose name contains one of these texts always get "
+"the live page. Logged-in users, commenters and visitors of password-"
+"protected posts are listed by default."
+msgstr ""
+"Vizitatorii care trimit un cookie al cărui nume conține unul dintre aceste "
+"texte primesc mereu pagina în direct. Utilizatorii autentificați, cei care "
+"comentează și vizitatorii articolelor protejate cu parolă sunt listați "
+"implicit."
 
 #: includes/settings.php:407 includes/settings.php:420
 msgid "Add"
@@ -1213,31 +1465,44 @@ msgstr "Adaugă"
 
 #: includes/settings.php:412
 msgid "Do not store pages for visitors with cookies"
-msgstr ""
+msgstr "Nu stoca paginile pentru vizitatorii cu cookie-uri"
 
 #: includes/settings.php:414
-msgid "Visitors who send a cookie whose name contains one of these texts still get the stored page, but the page built for them is not stored, because it may hold their own content, such as a list of recently viewed products. Recommended for online stores, course, membership and booking sites."
-msgstr ""
+msgid ""
+"Visitors who send a cookie whose name contains one of these texts still get "
+"the stored page, but the page built for them is not stored, because it may "
+"hold their own content, such as a list of recently viewed products. "
+"Recommended for online stores, course, membership and booking sites."
+msgstr "Vizitatorii care trimit un cookie al cărui nume conține unul dintre aceste texte primesc în continuare pagina stocată, dar pagina construită pentru ei nu este stocată, deoarece poate conține conținutul lor, cum ar fi o listă cu produsele vizualizate recent. Recomandat pentru magazine online și site-uri de cursuri, abonamente și rezervări."
 
 #: includes/settings.php:424 includes/integrations.php:438
 msgid "Respect no-cache requests"
-msgstr ""
+msgstr "Respectă cererile de a nu folosi cache"
 
 #: includes/settings.php:427
 msgid "Do not store pages that ask not to be cached"
-msgstr ""
+msgstr "Nu stoca paginile care cer să nu fie păstrate în cache"
 
 #: includes/settings.php:428
-msgid "Plugins mark pages that are personal or change on every visit, such as carts, checkouts and accounts, with a no-cache request: the DONOTCACHEPAGE constant, a Cache-Control header of no-store, no-cache or private, or a cookie from the list above. With this on, those pages are never stored. Recommended for online stores, course, membership, booking and community sites; it is on by default while WooCommerce or Easy Digital Downloads is active."
-msgstr ""
+msgid ""
+"Plugins mark pages that are personal or change on every visit, such as "
+"carts, checkouts and accounts, with a no-cache request: the DONOTCACHEPAGE "
+"constant, a Cache-Control header of no-store, no-cache or private, or a "
+"cookie from the list above. With this on, those pages are never stored. "
+"Recommended for online stores, course, membership, booking and community "
+"sites; it is on by default while WooCommerce or Easy Digital Downloads is "
+"active."
+msgstr "Pluginurile marchează paginile personale sau care se schimbă la fiecare vizită, precum coșurile, finalizările comenzilor și conturile, cu o cerere de a nu folosi cache: constanta DONOTCACHEPAGE, un antet Cache-Control cu no-store, no-cache sau private ori un cookie din lista de mai sus. Cu această opțiune activată, acele pagini nu sunt stocate niciodată. Recomandat pentru magazine online și site-uri de cursuri, abonamente, rezervări și comunități; este activată implicit cât timp WooCommerce sau Easy Digital Downloads este activ."
 
 #: includes/settings.php:429
-msgid "A plugin that sends these headers on every page leaves the cache empty: turn this off if the list below fills with ordinary pages."
-msgstr ""
+msgid ""
+"A plugin that sends these headers on every page leaves the cache empty: turn "
+"this off if the list below fills with ordinary pages."
+msgstr "Un plugin care trimite aceste antete pe fiecare pagină lasă cache-ul gol: dezactivează această opțiune dacă lista de mai jos se umple cu pagini obișnuite."
 
 #: includes/settings.php:432
 msgid "Latest pages that asked not to be cached"
-msgstr ""
+msgstr "Ultimele pagini care au cerut să nu fie păstrate în cache"
 
 #: includes/settings.php:441
 msgid "Lock"
@@ -1248,16 +1513,24 @@ msgid "Files (Recommended)"
 msgstr "Fișiere (recomandat)"
 
 #: includes/settings.php:444
-msgid "A lock file per page keeps two visitors from building the same page at the same time."
-msgstr "Un fișier de blocare pe pagină împiedică doi vizitatori să construiască aceeași pagină în același timp."
+msgid ""
+"A lock file per page keeps two visitors from building the same page at the "
+"same time."
+msgstr ""
+"Un fișier de blocare pe pagină împiedică doi vizitatori să construiască "
+"aceeași pagină în același timp."
 
 #: includes/settings.php:446
 msgid "Database"
 msgstr "Bază de date"
 
 #: includes/settings.php:447
-msgid "A MySQL lock does the same. Useful when several servers share the database but not the disk."
-msgstr "O blocare MySQL face același lucru. Utilă când mai multe servere partajează baza de date, dar nu discul."
+msgid ""
+"A MySQL lock does the same. Useful when several servers share the database "
+"but not the disk."
+msgstr ""
+"O blocare MySQL face același lucru. Utilă când mai multe servere partajează "
+"baza de date, dar nu discul."
 
 #: includes/settings.php:455
 msgid "Cache creation"
@@ -1268,16 +1541,24 @@ msgid "Capture the visited page (Recommended)"
 msgstr "Captează pagina vizitată (recomandat)"
 
 #: includes/settings.php:457
-msgid "The page a visitor receives is stored as it is sent; later refreshes request the page again in the background."
-msgstr "Pagina primită de un vizitator este stocată așa cum este trimisă; reîmprospătările ulterioare cer din nou pagina în fundal."
+msgid ""
+"The page a visitor receives is stored as it is sent; later refreshes request "
+"the page again in the background."
+msgstr ""
+"Pagina primită de un vizitator este stocată așa cum este trimisă; "
+"reîmprospătările ulterioare cer din nou pagina în fundal."
 
 #: includes/settings.php:459
 msgid "Request the page separately"
 msgstr "Cere pagina separat"
 
 #: includes/settings.php:460
-msgid "Every new copy is built by a separate request, as a first-time visitor sees the site. The visitor who triggers it waits a little longer. Choose it if cached pages show what another visitor chose, such as accepted cookies, or if another plugin conflicts with output buffering."
-msgstr ""
+msgid ""
+"Every new copy is built by a separate request, as a first-time visitor sees "
+"the site. The visitor who triggers it waits a little longer. Choose it if "
+"cached pages show what another visitor chose, such as accepted cookies, or "
+"if another plugin conflicts with output buffering."
+msgstr "Fiecare copie nouă este creată printr-o cerere separată, așa cum vede site-ul un vizitator la prima vizită. Vizitatorul care o declanșează așteaptă puțin mai mult. Alege această opțiune dacă paginile din cache arată ce a ales alt vizitator, cum ar fi cookie-urile acceptate, sau dacă un alt plugin intră în conflict cu bufferizarea ieșirii."
 
 #: includes/settings.php:465
 msgid "Refresh expired pages"
@@ -1288,32 +1569,51 @@ msgid "On visits (Recommended)"
 msgstr "La vizite (recomandat)"
 
 #: includes/settings.php:468
-msgid "A visit to a page whose “Refresh after” time has passed asks the server to rebuild it in the background. Fresh pages make no extra request."
-msgstr "O vizită la o pagină al cărei timp „Reîmprospătează după” a trecut cere serverului s-o reconstruiască în fundal. Paginile proaspete nu fac nicio cerere suplimentară."
+msgid ""
+"A visit to a page whose “Refresh after” time has passed asks the server to "
+"rebuild it in the background. Fresh pages make no extra request."
+msgstr ""
+"O vizită la o pagină al cărei timp „Reîmprospătează după” a trecut cere "
+"serverului s-o reconstruiască în fundal. Paginile proaspete nu fac nicio "
+"cerere suplimentară."
 
 #: includes/settings.php:470
 msgid "From the preload only"
 msgstr "Doar din preîncărcare"
 
 #: includes/settings.php:471
-msgid "Cached pages carry no refresh script. Expired pages are rebuilt by the Preload process, so keep it enabled."
-msgstr "Paginile din cache nu poartă script de reîmprospătare. Paginile expirate sunt reconstruite de procesul de preîncărcare, așa că păstrează-l activat."
+msgid ""
+"Cached pages carry no refresh script. Expired pages are rebuilt by the "
+"Preload process, so keep it enabled."
+msgstr ""
+"Paginile din cache nu poartă script de reîmprospătare. Paginile expirate "
+"sunt reconstruite de procesul de preîncărcare, așa că păstrează-l activat."
 
 #: includes/settings.php:478
 #, php-format
 msgid "This site has %s published post, so its cache is refreshed gradually."
-msgid_plural "This site has %s published posts, so its cache is refreshed gradually."
-msgstr[0] "Acest site are %s articol publicat, așa că cache-ul său este reîmprospătat treptat."
-msgstr[1] "Acest site are %s articole publicate, așa că cache-ul său este reîmprospătat treptat."
-msgstr[2] "Acest site are %s de articole publicate, așa că cache-ul său este reîmprospătat treptat."
+msgid_plural ""
+"This site has %s published posts, so its cache is refreshed gradually."
+msgstr[0] ""
+"Acest site are %s articol publicat, așa că cache-ul său este reîmprospătat "
+"treptat."
+msgstr[1] ""
+"Acest site are %s articole publicate, așa că cache-ul său este reîmprospătat "
+"treptat."
+msgstr[2] ""
+"Acest site are %s de articole publicate, așa că cache-ul său este "
+"reîmprospătat treptat."
 
 #: includes/settings.php:479
 #, php-format
 msgid "This site has %s published post, so its whole cache is deleted."
 msgid_plural "This site has %s published posts, so its whole cache is deleted."
-msgstr[0] "Acest site are %s articol publicat, așa că tot cache-ul său este șters."
-msgstr[1] "Acest site are %s articole publicate, așa că tot cache-ul său este șters."
-msgstr[2] "Acest site are %s de articole publicate, așa că tot cache-ul său este șters."
+msgstr[0] ""
+"Acest site are %s articol publicat, așa că tot cache-ul său este șters."
+msgstr[1] ""
+"Acest site are %s articole publicate, așa că tot cache-ul său este șters."
+msgstr[2] ""
+"Acest site are %s de articole publicate, așa că tot cache-ul său este șters."
 
 #: includes/settings.php:481
 msgid "After design changes"
@@ -1325,24 +1625,38 @@ msgstr "Automat (recomandat)"
 
 #: includes/settings.php:484
 #, php-format
-msgid "Deletes the whole cache on sites with up to %s published posts and refreshes it gradually on larger ones."
-msgstr "Șterge tot cache-ul pe site-uri cu până la %s articole publicate și îl reîmprospătează treptat pe cele mai mari."
+msgid ""
+"Deletes the whole cache on sites with up to %s published posts and refreshes "
+"it gradually on larger ones."
+msgstr ""
+"Șterge tot cache-ul pe site-uri cu până la %s articole publicate și îl "
+"reîmprospătează treptat pe cele mai mari."
 
 #: includes/settings.php:487
 msgid "Delete the whole cache"
 msgstr "Șterge tot cache-ul"
 
 #: includes/settings.php:488
-msgid "Pages are cached again as they are visited or preloaded. Best for small and medium sites."
-msgstr "Paginile sunt puse din nou în cache când sunt vizitate sau preîncărcate. Cel mai bun pentru site-uri mici și medii."
+msgid ""
+"Pages are cached again as they are visited or preloaded. Best for small and "
+"medium sites."
+msgstr ""
+"Paginile sunt puse din nou în cache când sunt vizitate sau preîncărcate. Cel "
+"mai bun pentru site-uri mici și medii."
 
 #: includes/settings.php:490
 msgid "Refresh gradually"
 msgstr "Reîmprospătează treptat"
 
 #: includes/settings.php:491
-msgid "Visitors keep getting the current pages while they are replaced a few at a time, by the preload or on their next visit. No empty cache, no load spike. Best for large sites."
-msgstr "Vizitatorii primesc în continuare paginile curente în timp ce acestea sunt înlocuite câteva odată, de preîncărcare sau la următoarea vizită. Fără cache gol, fără vârf de încărcare. Cel mai bun pentru site-uri mari."
+msgid ""
+"Visitors keep getting the current pages while they are replaced a few at a "
+"time, by the preload or on their next visit. No empty cache, no load spike. "
+"Best for large sites."
+msgstr ""
+"Vizitatorii primesc în continuare paginile curente în timp ce acestea sunt "
+"înlocuite câteva odată, de preîncărcare sau la următoarea vizită. Fără cache "
+"gol, fără vârf de încărcare. Cel mai bun pentru site-uri mari."
 
 #: includes/settings.php:493
 msgid "Do nothing"
@@ -1353,20 +1667,32 @@ msgid "Delete the cache yourself after each change."
 msgstr "Șterge singur cache-ul după fiecare modificare."
 
 #: includes/settings.php:496
-msgid "Applies when widgets, menus, Customizer settings, block theme templates or synced patterns are saved. Switching themes always deletes the whole cache."
-msgstr "Se aplică când sunt salvate piese, meniuri, setări Personalizator, șabloane de teme cu blocuri sau tipare sincronizate. Schimbarea temei șterge mereu tot cache-ul."
+msgid ""
+"Applies when widgets, menus, Customizer settings, block theme templates or "
+"synced patterns are saved. Switching themes always deletes the whole cache."
+msgstr ""
+"Se aplică când sunt salvate piese, meniuri, setări Personalizator, șabloane "
+"de teme cu blocuri sau tipare sincronizate. Schimbarea temei șterge mereu "
+"tot cache-ul."
 
 #: includes/settings.php:500
 msgid "Pages that show a post"
-msgstr ""
+msgstr "Pagini care afișează un articol"
 
 #: includes/settings.php:503
 msgid "Refresh the pages that show a post when it changes"
-msgstr ""
+msgstr "Reîmprospătează paginile care afișează un articol când acesta se schimbă"
 
 #: includes/settings.php:504
-msgid "Each stored page remembers the posts it shows. When one changes, such as a price, its stock, a title or a new version, only the pages that show it are refreshed, for example the shop, its categories and the home page. Recommended for online stores, course and membership sites and any site whose lists show data that changes without publishing a post. It is on by default while WooCommerce or Easy Digital Downloads is active, and uses two small database tables."
-msgstr ""
+msgid ""
+"Each stored page remembers the posts it shows. When one changes, such as a "
+"price, its stock, a title or a new version, only the pages that show it are "
+"refreshed, for example the shop, its categories and the home page. "
+"Recommended for online stores, course and membership sites and any site "
+"whose lists show data that changes without publishing a post. It is on by "
+"default while WooCommerce or Easy Digital Downloads is active, and uses two "
+"small database tables."
+msgstr "Fiecare pagină stocată ține minte articolele pe care le afișează. Când unul se schimbă, de exemplu un preț, stocul său, un titlu sau o versiune nouă, se reîmprospătează doar paginile care îl afișează, cum ar fi magazinul, categoriile lui și pagina principală. Recomandat pentru magazine online, site-uri de cursuri și abonamente și orice site ale cărui liste afișează date care se schimbă fără a publica un articol. Este activată implicit cât timp WooCommerce sau Easy Digital Downloads este activ și folosește două tabele mici de baze de date."
 
 #: includes/settings.php:509
 msgid "Widgets/blocks without cache"
@@ -1377,44 +1703,68 @@ msgid "Widget cache disabling is available in the Pro version."
 msgstr "Dezactivarea cache-ului pieselor este disponibilă în versiunea Pro."
 
 #: includes/settings.php:522
-msgid "Building each widget once for the whole site, and updating it inside the cached pages when it is saved, is available in the Pro version."
-msgstr "Construirea fiecărei piese o singură dată pentru tot site-ul și actualizarea ei în paginile din cache când este salvată este disponibilă în versiunea Pro."
+msgid ""
+"Building each widget once for the whole site, and updating it inside the "
+"cached pages when it is saved, is available in the Pro version."
+msgstr ""
+"Construirea fiecărei piese o singură dată pentru tot site-ul și actualizarea "
+"ei în paginile din cache când este salvată este disponibilă în versiunea Pro."
 
 #: includes/settings.php:539
 msgid "Optimize styles"
 msgstr "Optimizează stilurile"
 
 #: includes/settings.php:550
-msgid "Joins the stylesheets of each page into shared files, in their order and with their media, so pages load fewer files."
-msgstr "Unește foile de stil ale fiecărei pagini în fișiere partajate, în ordinea și cu media lor, ca paginile să încarce mai puține fișiere."
+msgid ""
+"Joins the stylesheets of each page into shared files, in their order and "
+"with their media, so pages load fewer files."
+msgstr ""
+"Unește foile de stil ale fiecărei pagini în fișiere partajate, în ordinea și "
+"cu media lor, ca paginile să încarce mai puține fișiere."
 
 #: includes/settings.php:552
 msgid "Minify styles"
 msgstr "Minifică stilurile"
 
 #: includes/settings.php:552
-msgid "Removes spaces and comments from the combined stylesheets, so they weigh less."
-msgstr "Elimină spațiile și comentariile din foile de stil combinate, ca să cântărească mai puțin."
+msgid ""
+"Removes spaces and comments from the combined stylesheets, so they weigh "
+"less."
+msgstr ""
+"Elimină spațiile și comentariile din foile de stil combinate, ca să "
+"cântărească mai puțin."
 
 #: includes/settings.php:554
 msgid "Cache Google fonts"
 msgstr "Pune în cache Google Fonts"
 
 #: includes/settings.php:554
-msgid "Keeps a copy of Google Fonts on your server, so pages make fewer requests to other sites."
-msgstr "Păstrează o copie a Google Fonts pe serverul tău, ca paginile să facă mai puține cereri către alte site-uri."
+msgid ""
+"Keeps a copy of Google Fonts on your server, so pages make fewer requests to "
+"other sites."
+msgstr ""
+"Păstrează o copie a Google Fonts pe serverul tău, ca paginile să facă mai "
+"puține cereri către alte site-uri."
 
 #: includes/settings.php:560
 msgid "Optimize scripts"
 msgstr "Optimizează scripturile"
 
 #: includes/settings.php:571
-msgid "Joins consecutive scripts into shared files, keeping their order and their place in the page, so pages load fewer files."
-msgstr "Unește scripturile consecutive în fișiere partajate, păstrându-le ordinea și locul în pagină, ca paginile să încarce mai puține fișiere."
+msgid ""
+"Joins consecutive scripts into shared files, keeping their order and their "
+"place in the page, so pages load fewer files."
+msgstr ""
+"Unește scripturile consecutive în fișiere partajate, păstrându-le ordinea și "
+"locul în pagină, ca paginile să încarce mai puține fișiere."
 
 #: includes/settings.php:575
-msgid "If something stops working with optimized scripts, leave the scripts involved in place:"
-msgstr "Dacă ceva nu mai funcționează cu scripturile optimizate, lasă la locul lor scripturile implicate:"
+msgid ""
+"If something stops working with optimized scripts, leave the scripts "
+"involved in place:"
+msgstr ""
+"Dacă ceva nu mai funcționează cu scripturile optimizate, lasă la locul lor "
+"scripturile implicate:"
 
 #: includes/settings.php:579
 msgid "Leave inline scripts in place"
@@ -1429,7 +1779,8 @@ msgid "Leave theme scripts in place"
 msgstr "Lasă la locul lor scripturile temei"
 
 #: includes/settings.php:605
-msgid "Scripts of the active theme, and of its parent theme, stay as separate files."
+msgid ""
+"Scripts of the active theme, and of its parent theme, stay as separate files."
 msgstr "Scripturile temei active și ale temei părinte rămân fișiere separate."
 
 #: includes/settings.php:609
@@ -1457,16 +1808,25 @@ msgid "Scripts from other domains"
 msgstr "Scripturi de pe alte domenii"
 
 #: includes/settings.php:637
-msgid "Off (recommended): analytics, ads, social and other third-party scripts keep loading from their own servers, where they stay up to date. On: they are copied into the combined files."
-msgstr "Oprit (recomandat): scripturile de analiză, reclame, rețele sociale și alte scripturi terțe continuă să se încarce de pe serverele lor, unde rămân actualizate. Pornit: sunt copiate în fișierele combinate."
+msgid ""
+"Off (recommended): analytics, ads, social and other third-party scripts keep "
+"loading from their own servers, where they stay up to date. On: they are "
+"copied into the combined files."
+msgstr ""
+"Oprit (recomandat): scripturile de analiză, reclame, rețele sociale și alte "
+"scripturi terțe continuă să se încarce de pe serverele lor, unde rămân "
+"actualizate. Pornit: sunt copiate în fișierele combinate."
 
 #: includes/settings.php:644
 msgid "Minify scripts"
 msgstr "Minifică scripturile"
 
 #: includes/settings.php:644
-msgid "Removes spaces and comments from the combined scripts, so they weigh less."
-msgstr "Elimină spațiile și comentariile din scripturile combinate, ca să cântărească mai puțin."
+msgid ""
+"Removes spaces and comments from the combined scripts, so they weigh less."
+msgstr ""
+"Elimină spațiile și comentariile din scripturile combinate, ca să "
+"cântărească mai puțin."
 
 #: includes/settings.php:658 includes/settings.php:687
 msgid "Check again"
@@ -1482,23 +1842,41 @@ msgstr "nginx servește paginile din cache cu regulile curente."
 
 #: includes/settings.php:662
 msgid "After changing settings, reload nginx so it reads the updated rules."
-msgstr "După schimbarea setărilor, reîncarcă nginx ca să citească regulile actualizate."
+msgstr ""
+"După schimbarea setărilor, reîncarcă nginx ca să citească regulile "
+"actualizate."
 
 #: includes/settings.php:666
-msgid "nginx is running an older version of the Flash Cache rules. Reload nginx to apply the current settings."
-msgstr "nginx rulează o versiune mai veche a regulilor Flash Cache. Reîncarcă nginx pentru a aplica setările curente."
+msgid ""
+"nginx is running an older version of the Flash Cache rules. Reload nginx to "
+"apply the current settings."
+msgstr ""
+"nginx rulează o versiune mai veche a regulilor Flash Cache. Reîncarcă nginx "
+"pentru a aplica setările curente."
 
 #: includes/settings.php:669
-msgid "The site could not be reached to check whether nginx reads the Flash Cache rules."
-msgstr "Nu s-a putut ajunge la site pentru a verifica dacă nginx citește regulile Flash Cache."
+msgid ""
+"The site could not be reached to check whether nginx reads the Flash Cache "
+"rules."
+msgstr ""
+"Nu s-a putut ajunge la site pentru a verifica dacă nginx citește regulile "
+"Flash Cache."
 
 #: includes/settings.php:669
-msgid "nginx is not reading the Flash Cache rules yet: pages are cached but still built by PHP."
-msgstr "nginx nu citește încă regulile Flash Cache: paginile sunt în cache, dar sunt tot construite de PHP."
+msgid ""
+"nginx is not reading the Flash Cache rules yet: pages are cached but still "
+"built by PHP."
+msgstr ""
+"nginx nu citește încă regulile Flash Cache: paginile sunt în cache, dar sunt "
+"tot construite de PHP."
 
 #: includes/settings.php:670
-msgid "Add this line inside the server { } block of your site, before its location rules, and reload nginx:"
-msgstr "Adaugă această linie în blocul server { } al site-ului tău, înainte de regulile sale location, și reîncarcă nginx:"
+msgid ""
+"Add this line inside the server { } block of your site, before its location "
+"rules, and reload nginx:"
+msgstr ""
+"Adaugă această linie în blocul server { } al site-ului tău, înainte de "
+"regulile sale location, și reîncarcă nginx:"
 
 #: includes/settings.php:672 includes/settings.php:703
 msgid "Copied"
@@ -1509,28 +1887,49 @@ msgid "Copy"
 msgstr "Copiază"
 
 #: includes/settings.php:673
-msgid "Flash Cache keeps that file up to date; reload nginx after changing settings."
-msgstr "Flash Cache păstrează acel fișier actualizat; reîncarcă nginx după schimbarea setărilor."
+msgid ""
+"Flash Cache keeps that file up to date; reload nginx after changing settings."
+msgstr ""
+"Flash Cache păstrează acel fișier actualizat; reîncarcă nginx după "
+"schimbarea setărilor."
 
 #: includes/settings.php:682
 msgid "OpenLiteSpeed is serving cached pages with the current rules."
 msgstr "OpenLiteSpeed servește paginile din cache cu regulile curente."
 
 #: includes/settings.php:683
-msgid "OpenLiteSpeed reads .htaccess only when it restarts: restart it after changing settings."
-msgstr "OpenLiteSpeed citește .htaccess doar la repornire: repornește-l după schimbarea setărilor."
+msgid ""
+"OpenLiteSpeed reads .htaccess only when it restarts: restart it after "
+"changing settings."
+msgstr ""
+"OpenLiteSpeed citește .htaccess doar la repornire: repornește-l după "
+"schimbarea setărilor."
 
 #: includes/settings.php:685
-msgid "The site could not be reached to check whether OpenLiteSpeed runs the current Flash Cache rules."
-msgstr "Nu s-a putut ajunge la site pentru a verifica dacă OpenLiteSpeed rulează regulile curente Flash Cache."
+msgid ""
+"The site could not be reached to check whether OpenLiteSpeed runs the "
+"current Flash Cache rules."
+msgstr ""
+"Nu s-a putut ajunge la site pentru a verifica dacă OpenLiteSpeed rulează "
+"regulile curente Flash Cache."
 
 #: includes/settings.php:685
-msgid "OpenLiteSpeed is not running the current Flash Cache rules yet. Restart it to apply them: Graceful Restart in WebAdmin, or the LiteSpeed restart of your hosting panel."
-msgstr "OpenLiteSpeed nu rulează încă regulile curente Flash Cache. Repornește-l pentru a le aplica: Graceful Restart în WebAdmin sau repornirea LiteSpeed din panoul tău de găzduire."
+msgid ""
+"OpenLiteSpeed is not running the current Flash Cache rules yet. Restart it "
+"to apply them: Graceful Restart in WebAdmin, or the LiteSpeed restart of "
+"your hosting panel."
+msgstr ""
+"OpenLiteSpeed nu rulează încă regulile curente Flash Cache. Repornește-l "
+"pentru a le aplica: Graceful Restart în WebAdmin sau repornirea LiteSpeed "
+"din panoul tău de găzduire."
 
 #: includes/settings.php:686
-msgid "Required: until then, pages follow the rules OpenLiteSpeed loaded last, or are built by PHP."
-msgstr "Obligatoriu: până atunci, paginile urmează regulile pe care OpenLiteSpeed le-a încărcat ultima dată sau sunt construite de PHP."
+msgid ""
+"Required: until then, pages follow the rules OpenLiteSpeed loaded last, or "
+"are built by PHP."
+msgstr ""
+"Obligatoriu: până atunci, paginile urmează regulile pe care OpenLiteSpeed le-"
+"a încărcat ultima dată sau sunt construite de PHP."
 
 #: includes/settings.php:695
 msgid "Optional: browser cache headers"
@@ -1539,34 +1938,71 @@ msgstr "Opțional: antete de cache ale navigatorului"
 #. translators: %s: browser cache time, such as "1 day".
 #: includes/settings.php:697
 #, php-format
-msgid "Cached pages already work without this. OpenLiteSpeed ignores the headers in .htaccess, so browsers get no caching instructions for them. Add this context to the virtual host of your site to let browsers keep each page for %s, so return visits load faster, then restart OpenLiteSpeed:"
-msgstr "Paginile din cache funcționează deja și fără asta. OpenLiteSpeed ignoră antetele din .htaccess, așa că navigatoarele nu primesc instrucțiuni de cache pentru ele. Adaugă acest context la gazda virtuală a site-ului tău ca navigatoarele să păstreze fiecare pagină %s, iar vizitele repetate să se încarce mai repede, apoi repornește OpenLiteSpeed:"
+msgid ""
+"Cached pages already work without this. OpenLiteSpeed ignores the headers "
+"in .htaccess, so browsers get no caching instructions for them. Add this "
+"context to the virtual host of your site to let browsers keep each page for "
+"%s, so return visits load faster, then restart OpenLiteSpeed:"
+msgstr ""
+"Paginile din cache funcționează deja și fără asta. OpenLiteSpeed ignoră "
+"antetele din .htaccess, așa că navigatoarele nu primesc instrucțiuni de "
+"cache pentru ele. Adaugă acest context la gazda virtuală a site-ului tău ca "
+"navigatoarele să păstreze fiecare pagină %s, iar vizitele repetate să se "
+"încarce mai repede, apoi repornește OpenLiteSpeed:"
 
 #. translators: %s: a header line for the OpenLiteSpeed configuration.
 #: includes/settings.php:701
 #, php-format
-msgid "For \"Redirect HTTP to HTTPS\", also add %s to the Header Operations of the / context."
-msgstr "Pentru „Redirecționează HTTP către HTTPS”, adaugă și %s la operațiunile de antet ale contextului /."
+msgid ""
+"For \"Redirect HTTP to HTTPS\", also add %s to the Header Operations of "
+"the / context."
+msgstr ""
+"Pentru „Redirecționează HTTP către HTTPS”, adaugă și %s la operațiunile de "
+"antet ale contextului /."
 
 #: includes/settings.php:704
 msgid "Dismiss until the next update"
 msgstr "Ignoră până la următoarea actualizare"
 
 #: includes/settings.php:727
-msgid "A difference between the rules in your <strong>nginx.conf</strong> file and the Flash Cache rules has been found. This could be simple whitespace differences, but you should compare the rules in the file with those below as soon as possible. Click the &#8217;Update Rules&#8217; button to update the rules."
-msgstr "S-a găsit o diferență între regulile din fișierul tău <strong>nginx.conf</strong> și regulile Flash Cache. Pot fi simple diferențe de spații, dar ar trebui să compari cât mai curând regulile din fișier cu cele de mai jos. Apasă butonul &#8217;Actualizează regulile&#8217; pentru a actualiza regulile."
+msgid ""
+"A difference between the rules in your <strong>nginx.conf</strong> file and "
+"the Flash Cache rules has been found. This could be simple whitespace "
+"differences, but you should compare the rules in the file with those below "
+"as soon as possible. Click the &#8217;Update Rules&#8217; button to update "
+"the rules."
+msgstr ""
+"S-a găsit o diferență între regulile din fișierul tău <strong>nginx.conf</"
+"strong> și regulile Flash Cache. Pot fi simple diferențe de spații, dar ar "
+"trebui să compari cât mai curând regulile din fișier cu cele de mai jos. "
+"Apasă butonul &#8217;Actualizează regulile&#8217; pentru a actualiza "
+"regulile."
 
 #: includes/settings.php:729
-msgid "A difference between the rules in your <strong>.htaccess</strong> file and the plugin rewrite rules has been found. This could be simple whitespace differences, but you should compare the rules in the file with those below as soon as possible. Click the &#8217;Update Rules&#8217; button to update the rules."
-msgstr "S-a găsit o diferență între regulile din fișierul tău <strong>.htaccess</strong> și regulile de rescriere ale modulului. Pot fi simple diferențe de spații, dar ar trebui să compari cât mai curând regulile din fișier cu cele de mai jos. Apasă butonul &#8217;Actualizează regulile&#8217; pentru a actualiza regulile."
+msgid ""
+"A difference between the rules in your <strong>.htaccess</strong> file and "
+"the plugin rewrite rules has been found. This could be simple whitespace "
+"differences, but you should compare the rules in the file with those below "
+"as soon as possible. Click the &#8217;Update Rules&#8217; button to update "
+"the rules."
+msgstr ""
+"S-a găsit o diferență între regulile din fișierul tău <strong>.htaccess</"
+"strong> și regulile de rescriere ale modulului. Pot fi simple diferențe de "
+"spații, dar ar trebui să compari cât mai curând regulile din fișier cu cele "
+"de mai jos. Apasă butonul &#8217;Actualizează regulile&#8217; pentru a "
+"actualiza regulile."
 
 #: includes/settings.php:739
 msgid "Update Rules"
 msgstr "Actualizează regulile"
 
 #: includes/settings.php:785
-msgid "The cache folder must be a folder inside the site, such as flash_cache/, outside the WordPress folders. The current folder was kept."
-msgstr "Dosarul de cache trebuie să fie un dosar din interiorul site-ului, precum flash_cache/, în afara dosarelor WordPress. Dosarul curent a fost păstrat."
+msgid ""
+"The cache folder must be a folder inside the site, such as flash_cache/, "
+"outside the WordPress folders. The current folder was kept."
+msgstr ""
+"Dosarul de cache trebuie să fie un dosar din interiorul site-ului, precum "
+"flash_cache/, în afara dosarelor WordPress. Dosarul curent a fost păstrat."
 
 #: includes/settings.php:832
 msgid "Web server rules updated"
@@ -1638,119 +2074,124 @@ msgstr "Numără din nou"
 
 #: includes/integrations.php:264
 msgid "Integrations: never cached"
-msgstr ""
+msgstr "Integrări: niciodată în cache"
 
 #: includes/integrations.php:308
 #, php-format
 msgid "Flash Cache found %s."
-msgstr ""
-
-#: includes/integrations.php:309
-msgid "Keep personal pages, such as carts, checkouts and accounts, out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the site stays cached."
-msgstr ""
+msgstr "Flash Cache a găsit %s."
 
 #: includes/integrations.php:310 includes/integrations.php:382
 msgid "Apply recommended settings"
-msgstr ""
+msgstr "Aplică setările recomandate"
 
 #: includes/integrations.php:311
 msgid "Review first"
-msgstr ""
+msgstr "Verifică mai întâi"
 
 #: includes/integrations.php:312
 msgid "Not now"
-msgstr ""
+msgstr "Nu acum"
 
 #: includes/integrations.php:318
 msgid "The plugin Flash Cache was set up for is no longer active."
-msgstr ""
+msgstr "Pluginul pentru care a fost configurat Flash Cache nu mai este activ."
 
 #: includes/integrations.php:319
 msgid "Remove its settings"
-msgstr ""
+msgstr "Elimină setările lui"
 
 #: includes/integrations.php:326
-msgid "Recommended settings applied. The cache was emptied and fills again as visitors arrive."
-msgstr ""
+msgid ""
+"Recommended settings applied. The cache was emptied and fills again as "
+"visitors arrive."
+msgstr "Setări recomandate aplicate. Cache-ul a fost golit și se umple din nou pe măsură ce sosesc vizitatorii."
 
 #: includes/integrations.php:344
 msgid "The integration settings were removed."
-msgstr ""
+msgstr "Setările integrării au fost eliminate."
 
 #: includes/integrations.php:353 includes/integrations.php:364
 #: includes/integrations.php:388
 msgid "Integrations"
-msgstr ""
+msgstr "Integrări"
 
 #: includes/integrations.php:394
 msgid "Detected"
-msgstr ""
+msgstr "Detectat"
 
 #: includes/integrations.php:396
 msgid "No supported plugin is active."
-msgstr ""
+msgstr "Niciun plugin acceptat nu este activ."
 
 #: includes/integrations.php:403
 #, php-format
 msgid "recommended settings applied on %s"
-msgstr ""
+msgstr "setări recomandate aplicate la %s"
 
 #: includes/integrations.php:407
 msgid "recommended settings not applied"
-msgstr ""
+msgstr "setări recomandate neaplicate"
 
 #: includes/integrations.php:411
-msgid "Personal pages, such as carts, checkouts and accounts, change from one visitor to the next, so they must never be stored. Everything else, such as your shop, products and categories, stays cached."
-msgstr ""
+msgid ""
+"Personal pages, such as carts, checkouts and accounts, change from one "
+"visitor to the next, so they must never be stored. Everything else, such as "
+"your shop, products and categories, stays cached."
+msgstr "Paginile personale, precum coșurile, finalizările comenzilor și conturile, se schimbă de la un vizitator la altul, așa că nu trebuie stocate niciodată. Tot restul, precum magazinul tău, produsele și categoriile, rămâne în cache."
 
 #: includes/integrations.php:413
 msgid "A page changed since these settings were applied."
-msgstr ""
+msgstr "O pagină s-a schimbat de la aplicarea acestor setări."
 
 #: includes/integrations.php:413
 msgid "Update the addresses"
-msgstr ""
+msgstr "Actualizează adresele"
 
 #: includes/integrations.php:382
 msgid "Reset to recommended"
-msgstr ""
+msgstr "Resetează la valorile recomandate"
 
 #: includes/integrations.php:384
 msgid "Remove these settings"
-msgstr ""
+msgstr "Elimină aceste setări"
 
 #: includes/integrations.php:422
 msgid "Never cached"
-msgstr ""
+msgstr "Niciodată în cache"
 
 #: includes/integrations.php:427
 #, php-format
-msgid "They live in the pattern “%s”, first in the list. You can edit it like any other pattern."
-msgstr ""
+msgid ""
+"They live in the pattern “%s”, first in the list. You can edit it like any "
+"other pattern."
+msgstr "Se află în tiparul „%s”, primul din listă. Îl poți edita ca pe orice alt tipar."
 
 #: includes/integrations.php:427
 msgid "Lines you add to it stay until you use “Reset to recommended”."
-msgstr ""
+msgstr "Rândurile pe care le adaugi rămân până folosești „Resetează la valorile recomandate”."
 
 #: includes/integrations.php:432
 msgid "Visitors sent to the live site"
-msgstr ""
+msgstr "Vizitatori trimiși la site-ul live"
 
 #: includes/integrations.php:436
-msgid "A visitor with one of these cookies, such as a cart, always gets the live page. Edit the list in Advanced options."
-msgstr ""
+msgid ""
+"A visitor with one of these cookies, such as a cart, always gets the live "
+"page. Edit the list in Advanced options."
+msgstr "Un vizitator cu unul dintre aceste cookie-uri, precum cel al unui coș, primește întotdeauna pagina live. Editează lista în Opțiuni avansate."
 
 #: includes/integrations.php:439
 msgid "On: pages that ask not to be cached are not stored."
-msgstr ""
+msgstr "Activat: paginile care cer să nu fie păstrate în cache nu sunt stocate."
 
 #: includes/integrations.php:439
 msgid "Off."
-msgstr ""
+msgstr "Dezactivat."
 
 #: includes/integrations.php:440
 msgid "Change in Advanced options"
-msgstr ""
+msgstr "Modifică în Opțiuni avansate"
 
 #. translators: %d: number of people who asked for it.
 #: includes/votes.php:86
@@ -1778,16 +2219,28 @@ msgid "Are you using or want to use LiteSpeed Enterprise?"
 msgstr "Folosești sau vrei să folosești LiteSpeed Enterprise?"
 
 #: includes/votes.php:152
-msgid "We are evaluating a faster mode for LiteSpeed Enterprise. If enough people ask for it, we will build it. Press the button to let us know you are interested and add one more to the list."
-msgstr "Evaluăm un mod mai rapid pentru LiteSpeed Enterprise. Dacă îl cer destui oameni, îl vom construi. Apasă butonul ca să ne spui că te interesează și să mai adaugi unul pe listă."
+msgid ""
+"We are evaluating a faster mode for LiteSpeed Enterprise. If enough people "
+"ask for it, we will build it. Press the button to let us know you are "
+"interested and add one more to the list."
+msgstr ""
+"Evaluăm un mod mai rapid pentru LiteSpeed Enterprise. Dacă îl cer destui "
+"oameni, îl vom construi. Apasă butonul ca să ne spui că te interesează și să "
+"mai adaugi unul pe listă."
 
 #: includes/votes.php:154
 msgid "I'm interested in LiteSpeed Enterprise"
 msgstr "Mă interesează LiteSpeed Enterprise"
 
 #: includes/votes.php:155
-msgid "It sends your choice, whether this site runs LiteSpeed Enterprise, the Flash Cache and PHP versions, the site language and a random anonymous ID to flashcache.net: no email and no site address. One vote per site."
-msgstr "Trimite alegerea ta, dacă acest site folosește LiteSpeed Enterprise, versiunile Flash Cache și PHP, limba site-ului și un ID anonim aleatoriu către flashcache.net: fără email și fără adresa site-ului. Un vot pe site."
+msgid ""
+"It sends your choice, whether this site runs LiteSpeed Enterprise, the Flash "
+"Cache and PHP versions, the site language and a random anonymous ID to "
+"flashcache.net: no email and no site address. One vote per site."
+msgstr ""
+"Trimite alegerea ta, dacă acest site folosește LiteSpeed Enterprise, "
+"versiunile Flash Cache și PHP, limba site-ului și un ID anonim aleatoriu "
+"către flashcache.net: fără email și fără adresa site-ului. Un vot pe site."
 
 #: includes/votes.php:158
 msgid "Thanks, you're on the list."
@@ -1799,7 +2252,9 @@ msgstr "Cum l-ai folosi? (opțional)"
 
 #: includes/votes.php:164
 msgid "Email me when it is ready. I agree to share my email address for that."
-msgstr "Trimite-mi un email când e gata. Sunt de acord să-mi partajez adresa de email pentru asta."
+msgstr ""
+"Trimite-mi un email când e gata. Sunt de acord să-mi partajez adresa de "
+"email pentru asta."
 
 #: includes/votes.php:165
 msgid "Your email"
@@ -1811,32 +2266,140 @@ msgstr "Trimite"
 
 #: includes/codes.php
 msgid "Expiring codes"
-msgstr ""
+msgstr "Coduri cu expirare"
 
 #. translators: 1: plugin or theme name, 2: link to a page
 #: includes/codes.php
 #, php-format
 msgid "%1$s, seen on %2$s"
-msgstr ""
+msgstr "%1$s, văzut pe %2$s"
 
 #: includes/codes.php
 msgid "No expiring codes in the pages cached lately."
-msgstr ""
+msgstr "Niciun cod cu expirare în paginile păstrate recent în cache."
 
 #: includes/codes.php
 msgid "These codes last 12 to 24 hours. A page cached longer may stop working."
-msgstr ""
+msgstr "Aceste coduri durează între 12 și 24 de ore. O pagină păstrată în cache mai mult timp poate înceta să funcționeze."
 
 #: includes/codes.php
 msgid "How to avoid it"
-msgstr ""
+msgstr "Cum se evită"
 
 #: includes/codes.php
 msgid "Flash Cache PRO offers better ways to handle it."
-msgstr ""
+msgstr "Flash Cache PRO oferă modalități mai bune de a gestiona acest lucru."
 
-#~ msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
-#~ msgstr "Fiecare pagină este preluată cu propria cerere. Mai lent; folosește-l când alt modul intră în conflict cu stocarea în buffer a ieșirii."
+#: includes/about.php:165
+msgid "Ready for the plugins you use"
+msgstr "Pregătit pentru pluginurile pe care le folosești"
 
-#~ msgid "Only pages whose URL contains every one of these texts use this pattern."
-#~ msgstr "Doar paginile al căror URL conține toate aceste texte folosesc acest tipar."
+#: includes/about.php:166
+msgid ""
+"Some plugins print pages that change from one visitor to the next: a cart, "
+"an account, a referral link. Flash Cache recognises them, keeps those pages "
+"live and sets itself up in one click. Free and complete, like the rest of "
+"Flash Cache."
+msgstr "Unele pluginuri generează pagini care se schimbă de la un vizitator la altul: un coș, un cont, un link de recomandare. Flash Cache le recunoaște, ține acele pagini live și se configurează dintr-un clic. Gratuit și complet, ca restul Flash Cache."
+
+#: includes/about.php:168
+msgid "Recognised today"
+msgstr "Recunoscute astăzi"
+
+#: includes/about.php:168
+msgid ""
+"WooCommerce, Easy Digital Downloads and AffiliateWP, each with its own "
+"recommended settings."
+msgstr "WooCommerce, Easy Digital Downloads și AffiliateWP, fiecare cu propriile setări recomandate."
+
+#: includes/about.php:171
+msgid "Open to more plugins"
+msgstr "Deschis către mai multe pluginuri"
+
+#: includes/about.php:171
+msgid ""
+"Any plugin can describe its own settings with the flash_cache_integrations "
+"filter, and Flash Cache offers them like the ones it includes."
+msgstr "Orice plugin își poate descrie propriile setări cu filtrul flash_cache_integrations, iar Flash Cache le oferă ca pe cele pe care le include."
+
+#: includes/about.php:187 includes/integrations.php:481
+msgid "Is your plugin not here?"
+msgstr "Pluginul tău nu este aici?"
+
+#: includes/about.php:188
+msgid ""
+"Ask for it, in this order. Whoever makes a plugin knows best which of its "
+"pages must stay live, and one integration then helps every user of that "
+"plugin."
+msgstr "Cere-l în această ordine. Cine creează un plugin știe cel mai bine ce pagini trebuie să rămână live, iar o integrare îi ajută apoi pe toți utilizatorii acelui plugin."
+
+#: includes/about.php:190
+msgid "1. Ask the plugin's developer"
+msgstr "1. Cere dezvoltatorului pluginului"
+
+#: includes/about.php:190
+msgid ""
+"Ask them to add Flash Cache support: a few lines with the "
+"flash_cache_integrations filter describe the pages and cookies of their "
+"plugin. The developer guide shows how."
+msgstr "Roagă-l să adauge suport pentru Flash Cache: câteva rânduri cu filtrul flash_cache_integrations descriu paginile și cookie-urile pluginului său. Ghidul pentru dezvoltatori arată cum."
+
+#: includes/about.php:191
+msgid "2. As a last resort, ask us"
+msgstr "2. Ca ultimă soluție, cere-ne nouă"
+
+#: includes/about.php:191
+msgid ""
+"Tell us which plugin you use and which of its pages or cookies are personal. "
+"We will look at adding it to Flash Cache."
+msgstr "Spune-ne ce plugin folosești și care dintre paginile sau cookie-urile lui sunt personale. Vom analiza adăugarea lui în Flash Cache."
+
+#: includes/about.php:193 includes/integrations.php:482
+msgid "Developer guide"
+msgstr "Ghid pentru dezvoltatori"
+
+#: includes/about.php:193 includes/integrations.php:483
+msgid "Ask us"
+msgstr "Cere-ne nouă"
+
+#: includes/about.php:195
+msgid "Review my integrations"
+msgstr "Verifică integrările mele"
+
+#: includes/about.php:195
+msgid "Set up my integrations"
+msgstr "Configurează integrările mele"
+
+#: includes/integrations.php:348
+msgid ""
+"Keep personal pages, such as carts, checkouts, accounts and referral links, "
+"out of the cache, send visitors with a cart to the live site and stop "
+"storing pages that ask not to be cached, while the rest of the site stays "
+"cached."
+msgstr "Ține paginile personale, precum coșurile, finalizările comenzilor, conturile și linkurile de recomandare, în afara cache-ului, trimite vizitatorii cu un coș la site-ul live și nu mai stoca paginile care cer să nu fie păstrate în cache, în timp ce restul site-ului rămâne în cache."
+
+#: includes/integrations.php:482
+msgid ""
+"Ask its developer to add Flash Cache support: a few lines with the "
+"flash_cache_integrations filter describe the pages and cookies of their "
+"plugin."
+msgstr "Roagă dezvoltatorul să adauge suport pentru Flash Cache: câteva rânduri cu filtrul flash_cache_integrations descriu paginile și cookie-urile pluginului său."
+
+#: includes/integrations.php:483
+msgid ""
+"If that is not possible, tell us which plugin you use and which of its pages "
+"or cookies are personal, and we will look at adding it."
+msgstr "Dacă nu este posibil, spune-ne ce plugin folosești și care dintre paginile sau cookie-urile lui sunt personale, și vom analiza adăugarea lui."
+
+#~ msgid ""
+#~ "Every page is fetched with its own request. Slower; use it when another "
+#~ "plugin conflicts with output buffering."
+#~ msgstr ""
+#~ "Fiecare pagină este preluată cu propria cerere. Mai lent; folosește-l "
+#~ "când alt modul intră în conflict cu stocarea în buffer a ieșirii."
+
+#~ msgid ""
+#~ "Only pages whose URL contains every one of these texts use this pattern."
+#~ msgstr ""
+#~ "Doar paginile al căror URL conține toate aceste texte folosesc acest "
+#~ "tipar."

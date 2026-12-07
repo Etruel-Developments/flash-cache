@@ -84,6 +84,8 @@ class flash_cache_about {
 			'docs'		=> 'https://etruel.com/faqs/flash-cache/',
 			'support'	=> 'https://etruel.com/my-account/support/',
 			'translate'	=> 'https://translate.wordpress.org/projects/wp-plugins/flash-cache',
+			'forum'		=> 'https://wordpress.org/support/plugin/flash-cache/',
+			'developers'	=> 'https://wordpress.org/plugins/flash-cache/#faq',
 			'checkout'	=> 'https://etruel.com/checkout/?edd_action=add_to_cart&download_id=15114',
 		));
 		echo '<div class="wrap"><hr class="wp-header-end"/>';
@@ -96,7 +98,7 @@ class flash_cache_about {
  <p><?php esc_html_e('Every page of your site becomes a static file that your web server sends straight to the visitor — no PHP, no WordPress, no waiting.', 'flash-cache'); ?></p>
  <div class="fc-actions"><a class="fc-btn solid" href="<?php echo esc_url($links['review']); ?>" target="_blank" rel="noopener"><?php esc_html_e('★ Rate on WordPress.org', 'flash-cache'); ?></a><a class="fc-btn" href="<?php echo esc_url($links['docs']); ?>" target="_blank" rel="noopener"><?php esc_html_e('Documentation', 'flash-cache'); ?></a><a class="fc-btn" href="<?php echo esc_url($links['support']); ?>" target="_blank" rel="noopener"><?php esc_html_e('Support', 'flash-cache'); ?></a></div>
 </header>
-<nav class="fc-tabs"><button data-tab="overview"><?php esc_html_e('Overview', 'flash-cache'); ?></button><button data-tab="speed"><?php esc_html_e('Performance', 'flash-cache'); ?></button><button data-tab="stores"><?php esc_html_e('Online stores', 'flash-cache'); ?></button><button data-tab="servers"><?php esc_html_e('Servers', 'flash-cache'); ?></button><button data-tab="pro" class="pro"><?php esc_html_e('Free vs Pro ★', 'flash-cache'); ?></button></nav>
+<nav class="fc-tabs"><button data-tab="overview"><?php esc_html_e('Overview', 'flash-cache'); ?></button><button data-tab="speed"><?php esc_html_e('Performance', 'flash-cache'); ?></button><button data-tab="integrations"><?php esc_html_e('Integrations', 'flash-cache'); ?></button><button data-tab="servers"><?php esc_html_e('Servers', 'flash-cache'); ?></button><button data-tab="pro" class="pro"><?php esc_html_e('Free vs Pro ★', 'flash-cache'); ?></button></nav>
 
 <!-- OVERVIEW -->
 <section class="fc-pane" id="fc-overview">
@@ -158,8 +160,17 @@ class flash_cache_about {
  </div>
 </section>
 
-<!-- ONLINE STORES -->
-<section class="fc-pane" id="fc-stores">
+<!-- INTEGRATIONS -->
+<section class="fc-pane" id="fc-integrations">
+ <h2><?php esc_html_e('Ready for the plugins you use', 'flash-cache'); ?></h2>
+ <p class="lead"><?php esc_html_e('Some plugins print pages that change from one visitor to the next: a cart, an account, a referral link. Flash Cache recognises them, keeps those pages live and sets itself up in one click. Free and complete, like the rest of Flash Cache.', 'flash-cache'); ?></p>
+ <div class="fc-grid">
+  <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/></svg></div><h3><?php esc_html_e('Recognised today', 'flash-cache'); ?></h3><p><?php esc_html_e('WooCommerce, Easy Digital Downloads and AffiliateWP, each with its own recommended settings.', 'flash-cache'); ?></p></div>
+  <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div><h3><?php esc_html_e('One-click setup', 'flash-cache'); ?></h3><p><?php esc_html_e('A notice offers the recommended settings and the Integrations screen shows what they do. “Reset to recommended” brings them back after any change.', 'flash-cache'); ?></p></div>
+  <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6z"/></svg></div><h3><?php esc_html_e('Respects other plugins', 'flash-cache'); ?></h3><p><?php esc_html_e('Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not stored: ready for memberships, courses and bookings too.', 'flash-cache'); ?></p></div>
+  <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div><h3><?php esc_html_e('Open to more plugins', 'flash-cache'); ?></h3><p><?php esc_html_e('Any plugin can describe its own settings with the flash_cache_integrations filter, and Flash Cache offers them like the ones it includes.', 'flash-cache'); ?></p></div>
+ </div>
+
  <h2><?php esc_html_e('Made for online stores', 'flash-cache'); ?></h2>
  <p class="lead"><?php esc_html_e('WooCommerce test store with 27 products, nginx 1.26, WordPress 7.1, PHP 8.5, the shop page, ApacheBench 3,000 requests at 10 concurrent, compared with the same store without Flash Cache.', 'flash-cache'); ?></p>
  <div class="fc-stats">
@@ -167,18 +178,23 @@ class flash_cache_about {
   <div class="fc-stat"><strong><?php esc_html_e('0.44 ms', 'flash-cache'); ?></strong><span><?php esc_html_e('per request', 'flash-cache'); ?></span><em><?php esc_html_e('99 ms without cache', 'flash-cache'); ?></em></div>
   <div class="fc-stat"><strong><?php esc_html_e('1 click', 'flash-cache'); ?></strong><span><?php esc_html_e('to set the store up', 'flash-cache'); ?></span><em><?php esc_html_e('and one to reset it', 'flash-cache'); ?></em></div>
  </div>
- <h2><?php esc_html_e('Fast shop, correct checkout', 'flash-cache'); ?></h2>
- <p class="lead"><?php esc_html_e('WooCommerce and Easy Digital Downloads are recognised automatically. Free and complete, like the rest of Flash Cache.', 'flash-cache'); ?></p>
  <div class="fc-grid">
   <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11l2-8H6"/></svg></div><h3><?php esc_html_e('Carts, checkouts and accounts stay live', 'flash-cache'); ?></h3><p><?php esc_html_e('Found by the page options of the store plugin and by their shortcodes or blocks, never stored, together with the add-to-cart, listener and download links.', 'flash-cache'); ?></p></div>
   <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></div><h3><?php esc_html_e('Customers with a cart see the live site', 'flash-cache'); ?></h3><p><?php esc_html_e('Everyone else gets the static page. A visitor who adds a product is sent to WordPress until the cart is empty again.', 'flash-cache'); ?></p></div>
   <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div><h3><?php esc_html_e('Prices and stock stay right', 'flash-cache'); ?></h3><p><?php esc_html_e('When a price, stock, sale, review or download version changes, even through an import or an order, only the pages that show that product are refreshed, a few at a time on large catalogs.', 'flash-cache'); ?></p></div>
-  <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div><h3><?php esc_html_e('One-click setup', 'flash-cache'); ?></h3><p><?php esc_html_e('A notice offers the recommended settings and the Integrations screen shows what they do. “Reset to recommended” brings them back after any change.', 'flash-cache'); ?></p></div>
-  <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6z"/></svg></div><h3><?php esc_html_e('Respects other plugins', 'flash-cache'); ?></h3><p><?php esc_html_e('Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not stored: ready for memberships, courses and bookings too.', 'flash-cache'); ?></p></div>
  </div>
+
+ <h2><?php esc_html_e('Is your plugin not here?', 'flash-cache'); ?></h2>
+ <p class="lead"><?php esc_html_e('Ask for it, in this order. Whoever makes a plugin knows best which of its pages must stay live, and one integration then helps every user of that plugin.', 'flash-cache'); ?></p>
+ <div class="fc-grid">
+  <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg></div><h3><?php esc_html_e('1. Ask the plugin\'s developer', 'flash-cache'); ?></h3><p><?php esc_html_e('Ask them to add Flash Cache support: a few lines with the flash_cache_integrations filter describe the pages and cookies of their plugin. The developer guide shows how.', 'flash-cache'); ?></p></div>
+  <div class="fc-card"><div class="fc-ico"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3><?php esc_html_e('2. As a last resort, ask us', 'flash-cache'); ?></h3><p><?php esc_html_e('Tell us which plugin you use and which of its pages or cookies are personal. We will look at adding it to Flash Cache.', 'flash-cache'); ?></p></div>
+ </div>
+ <p style="margin-top:24px"><a class="fc-btn" href="<?php echo esc_url($links['developers']); ?>" target="_blank" rel="noopener"><?php esc_html_e('Developer guide', 'flash-cache'); ?></a> <a class="fc-btn" href="<?php echo esc_url($has_pro ? $links['support'] : $links['forum']); ?>" target="_blank" rel="noopener"><?php esc_html_e('Ask us', 'flash-cache'); ?></a>
  <?php if (flash_cache_integrations::detected()) : ?>
- <p style="margin-top:24px"><a class="fc-btn solid" href="<?php echo esc_url(admin_url('admin.php?page=flash_cache_integrations')); ?>"><?php echo esc_html(flash_cache_integrations::state()['applied'] ? __('Review my store settings', 'flash-cache') : __('Set up my store', 'flash-cache')); ?></a></p>
+ <a class="fc-btn solid" href="<?php echo esc_url(admin_url('admin.php?page=flash_cache_integrations')); ?>"><?php echo esc_html(flash_cache_integrations::state()['applied'] ? __('Review my integrations', 'flash-cache') : __('Set up my integrations', 'flash-cache')); ?></a>
  <?php endif; ?>
+ </p>
 </section>
 
 <!-- SERVERS -->

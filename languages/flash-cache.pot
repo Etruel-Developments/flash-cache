@@ -82,10 +82,6 @@ msgid "Performance"
 msgstr ""
 
 #: includes/about.php:99
-msgid "Online stores"
-msgstr ""
-
-#: includes/about.php:99
 msgid "Servers"
 msgstr ""
 
@@ -373,14 +369,6 @@ msgstr ""
 msgid "and one to reset it"
 msgstr ""
 
-#: includes/about.php:170
-msgid "Fast shop, correct checkout"
-msgstr ""
-
-#: includes/about.php:171
-msgid "WooCommerce and Easy Digital Downloads are recognised automatically. Free and complete, like the rest of Flash Cache."
-msgstr ""
-
 #: includes/about.php:173
 msgid "Carts, checkouts and accounts stay live"
 msgstr ""
@@ -419,14 +407,6 @@ msgstr ""
 
 #: includes/about.php:177
 msgid "Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not stored: ready for memberships, courses and bookings too."
-msgstr ""
-
-#: includes/about.php:180
-msgid "Review my store settings"
-msgstr ""
-
-#: includes/about.php:180
-msgid "Set up my store"
 msgstr ""
 
 #: includes/about.php:186
@@ -1641,10 +1621,6 @@ msgstr ""
 msgid "Flash Cache found %s."
 msgstr ""
 
-#: includes/integrations.php:309
-msgid "Keep personal pages, such as carts, checkouts and accounts, out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the site stays cached."
-msgstr ""
-
 #: includes/integrations.php:310 includes/integrations.php:382
 msgid "Apply recommended settings"
 msgstr ""
@@ -1827,4 +1803,105 @@ msgstr ""
 
 #: includes/codes.php
 msgid "Flash Cache PRO offers better ways to handle it."
+msgstr ""
+
+#: includes/about.php:165
+msgid "Ready for the plugins you use"
+msgstr ""
+
+#: includes/about.php:166
+msgid ""
+"Some plugins print pages that change from one visitor to the next: a cart, "
+"an account, a referral link. Flash Cache recognises them, keeps those pages "
+"live and sets itself up in one click. Free and complete, like the rest of "
+"Flash Cache."
+msgstr ""
+
+#: includes/about.php:168
+msgid "Recognised today"
+msgstr ""
+
+#: includes/about.php:168
+msgid ""
+"WooCommerce, Easy Digital Downloads and AffiliateWP, each with its own "
+"recommended settings."
+msgstr ""
+
+#: includes/about.php:171
+msgid "Open to more plugins"
+msgstr ""
+
+#: includes/about.php:171
+msgid ""
+"Any plugin can describe its own settings with the flash_cache_integrations "
+"filter, and Flash Cache offers them like the ones it includes."
+msgstr ""
+
+#: includes/about.php:187 includes/integrations.php:481
+msgid "Is your plugin not here?"
+msgstr ""
+
+#: includes/about.php:188
+msgid ""
+"Ask for it, in this order. Whoever makes a plugin knows best which of its "
+"pages must stay live, and one integration then helps every user of that "
+"plugin."
+msgstr ""
+
+#: includes/about.php:190
+msgid "1. Ask the plugin's developer"
+msgstr ""
+
+#: includes/about.php:190
+msgid ""
+"Ask them to add Flash Cache support: a few lines with the "
+"flash_cache_integrations filter describe the pages and cookies of their "
+"plugin. The developer guide shows how."
+msgstr ""
+
+#: includes/about.php:191
+msgid "2. As a last resort, ask us"
+msgstr ""
+
+#: includes/about.php:191
+msgid ""
+"Tell us which plugin you use and which of its pages or cookies are personal. "
+"We will look at adding it to Flash Cache."
+msgstr ""
+
+#: includes/about.php:193 includes/integrations.php:482
+msgid "Developer guide"
+msgstr ""
+
+#: includes/about.php:193 includes/integrations.php:483
+msgid "Ask us"
+msgstr ""
+
+#: includes/about.php:195
+msgid "Review my integrations"
+msgstr ""
+
+#: includes/about.php:195
+msgid "Set up my integrations"
+msgstr ""
+
+#: includes/integrations.php:348
+msgid ""
+"Keep personal pages, such as carts, checkouts, accounts and referral links, "
+"out of the cache, send visitors with a cart to the live site and stop "
+"storing pages that ask not to be cached, while the rest of the site stays "
+"cached."
+msgstr ""
+
+#: includes/integrations.php:482
+msgid ""
+"Ask its developer to add Flash Cache support: a few lines with the "
+"flash_cache_integrations filter describe the pages and cookies of their "
+"plugin."
+msgstr ""
+
+#: includes/integrations.php:483
+msgid ""
+"If that is not possible, tell us which plugin you use and which of its pages "
+"or cookies are personal, and we will look at adding it."
 msgstr ""

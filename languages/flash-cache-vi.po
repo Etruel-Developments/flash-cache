@@ -14,7 +14,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
 "X-Poedit-Basepath: ..\n"
 "X-Textdomain-Support: yes\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -23,8 +24,12 @@ msgstr ""
 "X-Domain: flash-cache\n"
 
 #: flash_cache.php:151
-msgid "Flash Cache works on single WordPress sites and cannot be activated on a Multisite network."
-msgstr "Flash Cache hoạt động trên các trang web WordPress đơn lẻ và không thể kích hoạt trên mạng multisite."
+msgid ""
+"Flash Cache works on single WordPress sites and cannot be activated on a "
+"Multisite network."
+msgstr ""
+"Flash Cache hoạt động trên các trang web WordPress đơn lẻ và không thể kích "
+"hoạt trên mạng multisite."
 
 #: flash_cache.php:151
 msgid "Plugin not activated"
@@ -57,8 +62,12 @@ msgid "The super accelerator for WordPress"
 msgstr "Bộ tăng tốc siêu việt cho WordPress"
 
 #: includes/about.php:96
-msgid "Every page of your site becomes a static file that your web server sends straight to the visitor — no PHP, no WordPress, no waiting."
-msgstr "Mỗi trang trên trang web của bạn trở thành một file tĩnh mà máy chủ web gửi thẳng đến khách truy cập, không PHP, không WordPress, không chờ đợi."
+msgid ""
+"Every page of your site becomes a static file that your web server sends "
+"straight to the visitor — no PHP, no WordPress, no waiting."
+msgstr ""
+"Mỗi trang trên trang web của bạn trở thành một file tĩnh mà máy chủ web gửi "
+"thẳng đến khách truy cập, không PHP, không WordPress, không chờ đợi."
 
 #: includes/about.php:97
 msgid "★ Rate on WordPress.org"
@@ -82,10 +91,6 @@ msgid "Performance"
 msgstr "Hiệu năng"
 
 #: includes/about.php:99
-msgid "Online stores"
-msgstr ""
-
-#: includes/about.php:99
 msgid "Servers"
 msgstr "Máy chủ"
 
@@ -98,8 +103,13 @@ msgid "Measured, not promised"
 msgstr "Đã đo lường, không phải lời hứa"
 
 #: includes/about.php:104
-msgid "Home page on our Apache test site (WordPress 7.1, PHP 7.4), warm cache, compared with the same site without any cache plugin."
-msgstr "Trang chủ của trang web thử nghiệm Apache của chúng tôi (WordPress 7.1, PHP 7.4), bộ nhớ đệm đã làm nóng, so với chính trang web đó khi không có plugin bộ nhớ đệm nào."
+msgid ""
+"Home page on our Apache test site (WordPress 7.1, PHP 7.4), warm cache, "
+"compared with the same site without any cache plugin."
+msgstr ""
+"Trang chủ của trang web thử nghiệm Apache của chúng tôi (WordPress 7.1, PHP "
+"7.4), bộ nhớ đệm đã làm nóng, so với chính trang web đó khi không có plugin "
+"bộ nhớ đệm nào."
 
 #: includes/about.php:106 includes/about.php:133
 msgid "0.85 ms"
@@ -138,32 +148,48 @@ msgid "Everything your cache needs"
 msgstr "Mọi thứ bộ nhớ đệm của bạn cần"
 
 #: includes/about.php:111
-msgid "Free and complete: Flash Cache does not hold back its core to sell an upgrade."
-msgstr "Miễn phí và đầy đủ: Flash Cache không giữ lại phần cốt lõi để bán cho bạn một bản nâng cấp."
+msgid ""
+"Free and complete: Flash Cache does not hold back its core to sell an "
+"upgrade."
+msgstr ""
+"Miễn phí và đầy đủ: Flash Cache không giữ lại phần cốt lõi để bán cho bạn "
+"một bản nâng cấp."
 
 #: includes/about.php:113
 msgid "Truly static pages"
 msgstr "Trang tĩnh đúng nghĩa"
 
 #: includes/about.php:113
-msgid "Served by the web server's own rules. A fresh page never starts WordPress, not even to check its age."
-msgstr "Được phục vụ bởi chính các quy tắc của máy chủ web. Một trang còn mới không bao giờ khởi động WordPress, ngay cả để kiểm tra tuổi của nó."
+msgid ""
+"Served by the web server's own rules. A fresh page never starts WordPress, "
+"not even to check its age."
+msgstr ""
+"Được phục vụ bởi chính các quy tắc của máy chủ web. Một trang còn mới không "
+"bao giờ khởi động WordPress, ngay cả để kiểm tra tuổi của nó."
 
 #: includes/about.php:114
 msgid "Cache patterns"
 msgstr "Mẫu bộ nhớ đệm"
 
 #: includes/about.php:114
-msgid "One set of rules for each kind of page, with its own lifetime. Drag them into the order you want."
-msgstr "Một bộ quy tắc cho mỗi loại trang, với thời hạn riêng. Kéo chúng theo thứ tự bạn muốn."
+msgid ""
+"One set of rules for each kind of page, with its own lifetime. Drag them "
+"into the order you want."
+msgstr ""
+"Một bộ quy tắc cho mỗi loại trang, với thời hạn riêng. Kéo chúng theo thứ tự "
+"bạn muốn."
 
 #: includes/about.php:115
 msgid "Background refreshes"
 msgstr "Làm mới ở nền"
 
 #: includes/about.php:115
-msgid "Visitors never meet an empty cache. One refresh per page, however many arrive when it expires."
-msgstr "Khách truy cập không bao giờ gặp bộ nhớ đệm trống. Chỉ một lần làm mới cho mỗi trang, dù có bao nhiêu người đến khi nó hết hạn."
+msgid ""
+"Visitors never meet an empty cache. One refresh per page, however many "
+"arrive when it expires."
+msgstr ""
+"Khách truy cập không bao giờ gặp bộ nhớ đệm trống. Chỉ một lần làm mới cho "
+"mỗi trang, dù có bao nhiêu người đến khi nó hết hạn."
 
 #: includes/about.php:116
 msgid "Preload the site"
@@ -171,39 +197,57 @@ msgstr "Tải trước trang web"
 
 #: includes/about.php:116
 msgid "A background crawler warms the cache in small batches you control."
-msgstr "Một trình thu thập chạy nền làm nóng bộ nhớ đệm theo từng lô nhỏ do bạn kiểm soát."
+msgstr ""
+"Một trình thu thập chạy nền làm nóng bộ nhớ đệm theo từng lô nhỏ do bạn kiểm "
+"soát."
 
 #: includes/about.php:117
 msgid "Lighter pages"
 msgstr "Trang nhẹ hơn"
 
 #: includes/about.php:117
-msgid "Styles and scripts combined into fewer files, shared by every page, pre-compressed with gzip."
-msgstr "Style và script được gộp thành ít file hơn, dùng chung cho mọi trang và được nén trước bằng gzip."
+msgid ""
+"Styles and scripts combined into fewer files, shared by every page, pre-"
+"compressed with gzip."
+msgstr ""
+"Style và script được gộp thành ít file hơn, dùng chung cho mọi trang và được "
+"nén trước bằng gzip."
 
 #: includes/about.php:118
 msgid "Always in the know"
 msgstr "Luôn nắm bắt kịp thời"
 
 #: includes/about.php:118
-msgid "Live statistics of pages, styles, scripts and fonts, loaded instantly at any cache size."
-msgstr "Thống kê trực tiếp về trang, style, script và font chữ, tải ngay lập tức ở mọi kích thước bộ nhớ đệm."
+msgid ""
+"Live statistics of pages, styles, scripts and fonts, loaded instantly at any "
+"cache size."
+msgstr ""
+"Thống kê trực tiếp về trang, style, script và font chữ, tải ngay lập tức ở "
+"mọi kích thước bộ nhớ đệm."
 
 #: includes/about.php:119
 msgid "Clean and portable"
 msgstr "Sạch sẽ và dễ di chuyển"
 
 #: includes/about.php:119
-msgid "No drop-in files, no wp-config.php changes. Deactivate it and the rules and the cache are gone."
-msgstr "Không có file drop-in, không thay đổi wp-config.php. Tắt nó đi thì các quy tắc và bộ nhớ đệm biến mất."
+msgid ""
+"No drop-in files, no wp-config.php changes. Deactivate it and the rules and "
+"the cache are gone."
+msgstr ""
+"Không có file drop-in, không thay đổi wp-config.php. Tắt nó đi thì các quy "
+"tắc và bộ nhớ đệm biến mất."
 
 #: includes/about.php:120
 msgid "Made for autoblogs"
 msgstr "Dành cho autoblog"
 
 #: includes/about.php:120
-msgid "Bulk publishing, like a WPeMatico fetch, refreshes the home page and each archive once per batch."
-msgstr "Đăng hàng loạt, như một lần lấy bài của WPeMatico, chỉ làm mới trang chủ và từng trang lưu trữ một lần cho mỗi lô."
+msgid ""
+"Bulk publishing, like a WPeMatico fetch, refreshes the home page and each "
+"archive once per batch."
+msgstr ""
+"Đăng hàng loạt, như một lần lấy bài của WPeMatico, chỉ làm mới trang chủ và "
+"từng trang lưu trữ một lần cho mỗi lô."
 
 #: includes/about.php:120
 msgid "Let's autoblog →"
@@ -214,8 +258,13 @@ msgid "Go further with Pro"
 msgstr "Đi xa hơn với Pro"
 
 #: includes/about.php:121
-msgid "Live blocks and widgets, shared widget cache, minify, local fonts and more. Not required, but it keeps the free plugin growing."
-msgstr "Block và widget trực tiếp, bộ nhớ đệm widget dùng chung, thu nhỏ, font chữ cục bộ và nhiều hơn nữa. Không bắt buộc, nhưng giúp plugin miễn phí phát triển."
+msgid ""
+"Live blocks and widgets, shared widget cache, minify, local fonts and more. "
+"Not required, but it keeps the free plugin growing."
+msgstr ""
+"Block và widget trực tiếp, bộ nhớ đệm widget dùng chung, thu nhỏ, font chữ "
+"cục bộ và nhiều hơn nữa. Không bắt buộc, nhưng giúp plugin miễn phí phát "
+"triển."
 
 #: includes/about.php:121
 msgid "Compare Free vs Pro →"
@@ -226,8 +275,13 @@ msgid "Same server, with and without Flash Cache"
 msgstr "Cùng một máy chủ, có và không có Flash Cache"
 
 #: includes/about.php:129
-msgid "Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, home page, ApacheBench 3,000 requests at 10 concurrent. Bars start at the same baseline."
-msgstr "Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, trang chủ, ApacheBench với 3.000 yêu cầu và 10 yêu cầu đồng thời. Các cột bắt đầu từ cùng một đường cơ sở."
+msgid ""
+"Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, home page, ApacheBench 3,000 "
+"requests at 10 concurrent. Bars start at the same baseline."
+msgstr ""
+"Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, trang chủ, ApacheBench với "
+"3.000 yêu cầu và 10 yêu cầu đồng thời. Các cột bắt đầu từ cùng một đường cơ "
+"sở."
 
 #: includes/about.php:131
 msgid "Time to first byte"
@@ -274,24 +328,38 @@ msgid "Honest reading:"
 msgstr "Nhận định thẳng thắn:"
 
 #: includes/about.php:148
-msgid "against plugins that also serve static files, raw speed is equal. Flash Cache sends 7–9× fewer bytes per visit, lets the browser keep the page for a day, and keeps itself up to date when you publish — all by default."
-msgstr "so với các plugin cũng phục vụ file tĩnh, tốc độ thuần là như nhau. Flash Cache gửi ít byte hơn 7–9× mỗi lượt truy cập, để trình duyệt giữ trang trong một ngày, và tự cập nhật khi bạn đăng bài, tất cả đều mặc định."
+msgid ""
+"against plugins that also serve static files, raw speed is equal. Flash "
+"Cache sends 7–9× fewer bytes per visit, lets the browser keep the page for a "
+"day, and keeps itself up to date when you publish — all by default."
+msgstr ""
+"so với các plugin cũng phục vụ file tĩnh, tốc độ thuần là như nhau. Flash "
+"Cache gửi ít byte hơn 7–9× mỗi lượt truy cập, để trình duyệt giữ trang trong "
+"một ngày, và tự cập nhật khi bạn đăng bài, tất cả đều mặc định."
 
 #: includes/about.php:149
 msgid "Even faster with Pro"
 msgstr "Nhanh hơn nữa với Pro"
 
 #: includes/about.php:150
-msgid "Optimizations that add performance on top of the free plugin, and fund its development."
-msgstr "Các tối ưu hóa bổ sung hiệu năng cho plugin miễn phí và tài trợ cho việc phát triển nó."
+msgid ""
+"Optimizations that add performance on top of the free plugin, and fund its "
+"development."
+msgstr ""
+"Các tối ưu hóa bổ sung hiệu năng cho plugin miễn phí và tài trợ cho việc "
+"phát triển nó."
 
 #: includes/about.php:152
 msgid "Minify CSS and JavaScript"
 msgstr "Thu nhỏ CSS và JavaScript"
 
 #: includes/about.php:152
-msgid "The combined files lose spaces and comments, so every visit carries fewer bytes."
-msgstr "Các file đã gộp mất khoảng trắng và chú thích, nên mỗi lượt truy cập mang ít byte hơn."
+msgid ""
+"The combined files lose spaces and comments, so every visit carries fewer "
+"bytes."
+msgstr ""
+"Các file đã gộp mất khoảng trắng và chú thích, nên mỗi lượt truy cập mang ít "
+"byte hơn."
 
 #: includes/about.php:153 includes/about.php:220
 msgid "Google Fonts on your server"
@@ -299,31 +367,45 @@ msgstr "Google Fonts trên máy chủ của bạn"
 
 #: includes/about.php:153
 msgid "Fewer requests to other sites and no wait for third-party hosts."
-msgstr "Ít yêu cầu hơn đến các trang web khác và không phải chờ máy chủ của bên thứ ba."
+msgstr ""
+"Ít yêu cầu hơn đến các trang web khác và không phải chờ máy chủ của bên thứ "
+"ba."
 
 #: includes/about.php:154 includes/about.php:222 includes/settings.php:520
 msgid "Shared widget cache"
 msgstr "Bộ nhớ đệm widget dùng chung"
 
 #: includes/about.php:154
-msgid "Widgets that look the same on every page are built once and shared, so rebuilding pages is cheaper."
-msgstr "Các widget trông giống nhau trên mọi trang chỉ được tạo một lần và dùng chung, nên việc dựng lại trang rẻ hơn."
+msgid ""
+"Widgets that look the same on every page are built once and shared, so "
+"rebuilding pages is cheaper."
+msgstr ""
+"Các widget trông giống nhau trên mọi trang chỉ được tạo một lần và dùng "
+"chung, nên việc dựng lại trang rẻ hơn."
 
 #: includes/about.php:155
 msgid "Live blocks without losing the cache"
 msgstr "Block trực tiếp mà không mất bộ nhớ đệm"
 
 #: includes/about.php:155
-msgid "Only the marked block or widget renders on each visit, even refreshed every few minutes. The rest stays static."
-msgstr "Chỉ block hoặc widget đã đánh dấu được hiển thị mỗi lượt truy cập, kể cả khi làm mới vài phút một lần. Phần còn lại vẫn tĩnh."
+msgid ""
+"Only the marked block or widget renders on each visit, even refreshed every "
+"few minutes. The rest stays static."
+msgstr ""
+"Chỉ block hoặc widget đã đánh dấu được hiển thị mỗi lượt truy cập, kể cả khi "
+"làm mới vài phút một lần. Phần còn lại vẫn tĩnh."
 
 #: includes/about.php:156 includes/about.php:223
 msgid "Scripts in place, plugin by plugin"
 msgstr "Script giữ nguyên vị trí, từng plugin một"
 
 #: includes/about.php:156
-msgid "Keep a problematic plugin's scripts out of the combined file without giving up optimization for the rest."
-msgstr "Giữ script của một plugin gặp vấn đề ra ngoài file đã gộp mà không bỏ tối ưu hóa phần còn lại."
+msgid ""
+"Keep a problematic plugin's scripts out of the combined file without giving "
+"up optimization for the rest."
+msgstr ""
+"Giữ script của một plugin gặp vấn đề ra ngoài file đã gộp mà không bỏ tối ưu "
+"hóa phần còn lại."
 
 #: includes/about.php:157
 msgid "Clear or rebuild a single post"
@@ -335,111 +417,116 @@ msgstr "Từ danh sách bài viết và tự động khi lưu."
 
 #: includes/about.php:163
 msgid "Made for online stores"
-msgstr ""
+msgstr "Dành cho cửa hàng trực tuyến"
 
 #: includes/about.php:164
-msgid "WooCommerce test store with 27 products, nginx 1.26, WordPress 7.1, PHP 8.5, the shop page, ApacheBench 3,000 requests at 10 concurrent, compared with the same store without Flash Cache."
-msgstr ""
+msgid ""
+"WooCommerce test store with 27 products, nginx 1.26, WordPress 7.1, PHP 8.5, "
+"the shop page, ApacheBench 3,000 requests at 10 concurrent, compared with "
+"the same store without Flash Cache."
+msgstr "Cửa hàng thử nghiệm WooCommerce với 27 sản phẩm, nginx 1.26, WordPress 7.1, PHP 8.5, trang cửa hàng, ApacheBench 3.000 yêu cầu với 10 yêu cầu đồng thời, so với chính cửa hàng đó khi không có Flash Cache."
 
 #: includes/about.php:166
 msgid "shop page requests per second"
-msgstr ""
+msgstr "yêu cầu mỗi giây của trang cửa hàng"
 
 #: includes/about.php:166
 msgid "50 without cache"
-msgstr ""
+msgstr "50 khi không có bộ nhớ đệm"
 
 #: includes/about.php:167
 msgid "0.44 ms"
-msgstr ""
+msgstr "0,44 ms"
 
 #: includes/about.php:167
 msgid "per request"
-msgstr ""
+msgstr "mỗi yêu cầu"
 
 #: includes/about.php:167
 msgid "99 ms without cache"
-msgstr ""
+msgstr "99 ms khi không có bộ nhớ đệm"
 
 #: includes/about.php:168
 msgid "1 click"
-msgstr ""
+msgstr "1 cú nhấp"
 
 #: includes/about.php:168
 msgid "to set the store up"
-msgstr ""
+msgstr "để thiết lập cửa hàng"
 
 #: includes/about.php:168
 msgid "and one to reset it"
-msgstr ""
-
-#: includes/about.php:170
-msgid "Fast shop, correct checkout"
-msgstr ""
-
-#: includes/about.php:171
-msgid "WooCommerce and Easy Digital Downloads are recognised automatically. Free and complete, like the rest of Flash Cache."
-msgstr ""
+msgstr "và một cú nhấp để đặt lại"
 
 #: includes/about.php:173
 msgid "Carts, checkouts and accounts stay live"
-msgstr ""
+msgstr "Giỏ hàng, thanh toán và tài khoản luôn ở dạng trực tiếp"
 
 #: includes/about.php:173
-msgid "Found by the page options of the store plugin and by their shortcodes or blocks, never stored, together with the add-to-cart, listener and download links."
-msgstr ""
+msgid ""
+"Found by the page options of the store plugin and by their shortcodes or "
+"blocks, never stored, together with the add-to-cart, listener and download "
+"links."
+msgstr "Được nhận biết qua tuỳ chọn trang của plugin cửa hàng và qua shortcode hoặc khối của chúng, không bao giờ được lưu, cùng với các liên kết thêm vào giỏ, trình lắng nghe và tải xuống."
 
 #: includes/about.php:174
 msgid "Customers with a cart see the live site"
-msgstr ""
+msgstr "Khách có giỏ hàng thấy trang trực tiếp"
 
 #: includes/about.php:174
-msgid "Everyone else gets the static page. A visitor who adds a product is sent to WordPress until the cart is empty again."
-msgstr ""
+msgid ""
+"Everyone else gets the static page. A visitor who adds a product is sent to "
+"WordPress until the cart is empty again."
+msgstr "Mọi người khác nhận trang tĩnh. Khách thêm sản phẩm sẽ được chuyển sang WordPress cho đến khi giỏ hàng trống trở lại."
 
 #: includes/about.php:175
 msgid "Prices and stock stay right"
-msgstr ""
+msgstr "Giá và tồn kho luôn chính xác"
 
 #: includes/about.php:175
-msgid "When a price, stock, sale, review or download version changes, even through an import or an order, only the pages that show that product are refreshed, a few at a time on large catalogs."
-msgstr ""
+msgid ""
+"When a price, stock, sale, review or download version changes, even through "
+"an import or an order, only the pages that show that product are refreshed, "
+"a few at a time on large catalogs."
+msgstr "Khi giá, tồn kho, khuyến mãi, đánh giá hoặc phiên bản tải xuống thay đổi, kể cả qua nhập dữ liệu hay đơn hàng, chỉ những trang hiển thị sản phẩm đó được làm mới, mỗi lần vài trang với danh mục lớn."
 
 #: includes/about.php:176
 msgid "One-click setup"
-msgstr ""
+msgstr "Thiết lập chỉ với một cú nhấp"
 
 #: includes/about.php:176
-msgid "A notice offers the recommended settings and the Integrations screen shows what they do. “Reset to recommended” brings them back after any change."
-msgstr ""
+msgid ""
+"A notice offers the recommended settings and the Integrations screen shows "
+"what they do. “Reset to recommended” brings them back after any change."
+msgstr "Một thông báo đề xuất các cài đặt khuyến nghị và màn hình Tích hợp cho thấy chúng làm gì. “Đặt lại về khuyến nghị” đưa chúng trở lại sau mọi thay đổi."
 
 #: includes/about.php:177
 msgid "Respects other plugins"
-msgstr ""
+msgstr "Tôn trọng các plugin khác"
 
 #: includes/about.php:177
-msgid "Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not stored: ready for memberships, courses and bookings too."
-msgstr ""
-
-#: includes/about.php:180
-msgid "Review my store settings"
-msgstr ""
-
-#: includes/about.php:180
-msgid "Set up my store"
-msgstr ""
+msgid ""
+"Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not "
+"stored: ready for memberships, courses and bookings too."
+msgstr "Các trang yêu cầu không được lưu vào bộ nhớ đệm (DONOTCACHEPAGE, no-store, private) sẽ không được lưu: cũng sẵn sàng cho thành viên, khoá học và đặt chỗ."
 
 #: includes/about.php:186
 msgid "Works where your site runs"
 msgstr "Chạy ở bất cứ nơi nào trang web của bạn chạy"
 
 #: includes/about.php:187
-msgid "Flash Cache writes the rules for your server and tells you whether it is running them."
-msgstr "Flash Cache viết các quy tắc cho máy chủ của bạn và cho bạn biết nó có đang chạy chúng không."
+msgid ""
+"Flash Cache writes the rules for your server and tells you whether it is "
+"running them."
+msgstr ""
+"Flash Cache viết các quy tắc cho máy chủ của bạn và cho bạn biết nó có đang "
+"chạy chúng không."
 
 #: includes/about.php:189
 msgid "Rules written to .htaccess in their own marked blocks. Zero setup."
-msgstr "Các quy tắc được ghi vào .htaccess trong các khối được đánh dấu riêng. Không cần thiết lập."
+msgstr ""
+"Các quy tắc được ghi vào .htaccess trong các khối được đánh dấu riêng. Không "
+"cần thiết lập."
 
 #: includes/about.php:189 includes/about.php:190
 msgid "automatic"
@@ -450,8 +537,12 @@ msgid "Enterprise: same .htaccess rules, same static speed."
 msgstr "Enterprise: cùng quy tắc .htaccess, cùng tốc độ tĩnh."
 
 #: includes/about.php:191
-msgid "Cached pages straight from disk, compressed by the server. 48,000+ req/s measured."
-msgstr "Các trang trong bộ nhớ đệm được phục vụ thẳng từ đĩa, do máy chủ nén. Đo được hơn 48.000 yêu cầu/giây."
+msgid ""
+"Cached pages straight from disk, compressed by the server. 48,000+ req/s "
+"measured."
+msgstr ""
+"Các trang trong bộ nhớ đệm được phục vụ thẳng từ đĩa, do máy chủ nén. Đo "
+"được hơn 48.000 yêu cầu/giây."
 
 #: includes/about.php:191
 msgid "restart once"
@@ -466,16 +557,26 @@ msgid "copy & paste"
 msgstr "sao chép và dán"
 
 #: includes/about.php:195
-msgid "PHP 7.2 or later · WordPress 5.9 or later · single sites · tested with WPeMatico and its add-ons."
-msgstr "PHP 7.2 trở lên · WordPress 5.9 trở lên · trang web đơn lẻ · đã thử nghiệm với WPeMatico và các add-on của nó."
+msgid ""
+"PHP 7.2 or later · WordPress 5.9 or later · single sites · tested with "
+"WPeMatico and its add-ons."
+msgstr ""
+"PHP 7.2 trở lên · WordPress 5.9 trở lên · trang web đơn lẻ · đã thử nghiệm "
+"với WPeMatico và các add-on của nó."
 
 #: includes/about.php:200
 msgid "You don't need Pro. But it helps a lot."
 msgstr "Bạn không cần Pro. Nhưng nó giúp ích rất nhiều."
 
 #: includes/about.php:201
-msgid "Flash Cache is complete and free. Pro is not required to get the best of it: it adds a few extras, and every license — priced so low on purpose — pays for support and for new improvements to the free plugin."
-msgstr "Flash Cache đầy đủ và miễn phí. Không cần Pro để có được điều tốt nhất: nó thêm vài tính năng bổ sung, và mỗi giấy phép, được định giá thấp có chủ ý, tài trợ cho việc hỗ trợ và các cải tiến mới của plugin miễn phí."
+msgid ""
+"Flash Cache is complete and free. Pro is not required to get the best of it: "
+"it adds a few extras, and every license — priced so low on purpose — pays "
+"for support and for new improvements to the free plugin."
+msgstr ""
+"Flash Cache đầy đủ và miễn phí. Không cần Pro để có được điều tốt nhất: nó "
+"thêm vài tính năng bổ sung, và mỗi giấy phép, được định giá thấp có chủ ý, "
+"tài trợ cho việc hỗ trợ và các cải tiến mới của plugin miễn phí."
 
 #: includes/about.php:205
 msgid "Static pages served without PHP"
@@ -499,15 +600,23 @@ msgstr "Apache, LiteSpeed, OpenLiteSpeed và nginx"
 
 #: includes/about.php:210
 msgid "Pages with query strings cached, without tracking-parameter duplicates"
-msgstr "Trang có chuỗi truy vấn được lưu đệm, không trùng lặp do tham số theo dõi"
+msgstr ""
+"Trang có chuỗi truy vấn được lưu đệm, không trùng lặp do tham số theo dõi"
 
 #: includes/about.php:211
-msgid "Cache refreshed by itself when you publish, comment or change widgets, menus and themes"
-msgstr "Bộ nhớ đệm tự làm mới khi bạn đăng bài, bình luận hoặc thay đổi widget, menu và giao diện"
+msgid ""
+"Cache refreshed by itself when you publish, comment or change widgets, menus "
+"and themes"
+msgstr ""
+"Bộ nhớ đệm tự làm mới khi bạn đăng bài, bình luận hoặc thay đổi widget, menu "
+"và giao diện"
 
 #: includes/about.php:212
-msgid "Only one refresh per page at a time, so visitors never meet an empty cache"
-msgstr "Mỗi trang chỉ làm mới một lần tại một thời điểm, để khách truy cập không bao giờ gặp bộ nhớ đệm trống"
+msgid ""
+"Only one refresh per page at a time, so visitors never meet an empty cache"
+msgstr ""
+"Mỗi trang chỉ làm mới một lần tại một thời điểm, để khách truy cập không bao "
+"giờ gặp bộ nhớ đệm trống"
 
 #: includes/about.php:213
 msgid "Browser cache time of your choice"
@@ -542,12 +651,20 @@ msgid "Widgets and blocks without cache"
 msgstr "Widget và block không dùng bộ nhớ đệm"
 
 #: includes/about.php:221
-msgid "Render a block or legacy widget live on every visit while the page stays cached."
-msgstr "Hiển thị trực tiếp một block hoặc widget cũ mỗi lượt truy cập trong khi trang vẫn nằm trong bộ nhớ đệm."
+msgid ""
+"Render a block or legacy widget live on every visit while the page stays "
+"cached."
+msgstr ""
+"Hiển thị trực tiếp một block hoặc widget cũ mỗi lượt truy cập trong khi "
+"trang vẫn nằm trong bộ nhớ đệm."
 
 #: includes/about.php:222
-msgid "Widgets built once and shared by every page; updating them never empties the cache."
-msgstr "Widget được tạo một lần và dùng chung cho mọi trang; cập nhật chúng không bao giờ làm trống bộ nhớ đệm."
+msgid ""
+"Widgets built once and shared by every page; updating them never empties the "
+"cache."
+msgstr ""
+"Widget được tạo một lần và dùng chung cho mọi trang; cập nhật chúng không "
+"bao giờ làm trống bộ nhớ đệm."
 
 #: includes/about.php:223
 msgid "Leave chosen plugins' scripts where they are."
@@ -558,8 +675,12 @@ msgid "Per-post tools"
 msgstr "Công cụ cho từng bài viết"
 
 #: includes/about.php:224
-msgid "Clear a single post's cache from the posts list, and rebuild it when you save."
-msgstr "Làm trống bộ nhớ đệm của một bài viết từ danh sách bài viết và dựng lại khi lưu."
+msgid ""
+"Clear a single post's cache from the posts list, and rebuild it when you "
+"save."
+msgstr ""
+"Làm trống bộ nhớ đệm của một bài viết từ danh sách bài viết và dựng lại khi "
+"lưu."
 
 #: includes/about.php:225
 msgid "Updates and support"
@@ -575,7 +696,9 @@ msgstr "Cảm ơn bạn đã ủng hộ Flash Cache"
 
 #: includes/about.php:229
 msgid "Your license funds support and new improvements for the free plugin."
-msgstr "Giấy phép của bạn tài trợ cho việc hỗ trợ và các cải tiến mới của plugin miễn phí."
+msgstr ""
+"Giấy phép của bạn tài trợ cho việc hỗ trợ và các cải tiến mới của plugin "
+"miễn phí."
 
 #: includes/about.php:230
 msgid "Manage your license"
@@ -586,8 +709,12 @@ msgid "Support Flash Cache and unlock the extras"
 msgstr "Ủng hộ Flash Cache và mở khóa các tính năng bổ sung"
 
 #: includes/about.php:232
-msgid "Every Pro license funds the free plugin's development. Pick the plan that fits your sites."
-msgstr "Mỗi giấy phép Pro tài trợ cho việc phát triển plugin miễn phí. Chọn gói phù hợp với các trang web của bạn."
+msgid ""
+"Every Pro license funds the free plugin's development. Pick the plan that "
+"fits your sites."
+msgstr ""
+"Mỗi giấy phép Pro tài trợ cho việc phát triển plugin miễn phí. Chọn gói phù "
+"hợp với các trang web của bạn."
 
 #: includes/about.php:233
 msgid "Get Flash Cache Pro →"
@@ -618,8 +745,15 @@ msgstr "Flash Cache Pro cần được cập nhật."
 #. translators: 1: installed Pro version, 2: Flash Cache version, 3: Pro version to install.
 #: includes/compat.php:54
 #, php-format
-msgid "Flash Cache Pro %1$s does not work with Flash Cache %2$s: its blocks and widgets without cache may show old content. Update Flash Cache Pro to %3$s or later from the Plugins screen; updates need an active license."
-msgstr "Flash Cache Pro %1$s không hoạt động với Flash Cache %2$s: các block và widget không dùng bộ nhớ đệm của nó có thể hiển thị nội dung cũ. Hãy cập nhật Flash Cache Pro lên phiên bản %3$s trở lên từ trang plugin; cập nhật cần có giấy phép đang hoạt động."
+msgid ""
+"Flash Cache Pro %1$s does not work with Flash Cache %2$s: its blocks and "
+"widgets without cache may show old content. Update Flash Cache Pro to %3$s "
+"or later from the Plugins screen; updates need an active license."
+msgstr ""
+"Flash Cache Pro %1$s không hoạt động với Flash Cache %2$s: các block và "
+"widget không dùng bộ nhớ đệm của nó có thể hiển thị nội dung cũ. Hãy cập "
+"nhật Flash Cache Pro lên phiên bản %3$s trở lên từ trang plugin; cập nhật "
+"cần có giấy phép đang hoạt động."
 
 #: includes/compat.php:59
 msgid "Go to Plugins"
@@ -693,7 +827,8 @@ msgstr "Lên Pro"
 
 #: includes/functions.php:1199
 msgid "Cache files have been removed to fit the new permalinks structure."
-msgstr "Các file bộ nhớ đệm đã được xoá để phù hợp với cấu trúc đường dẫn tĩnh mới."
+msgstr ""
+"Các file bộ nhớ đệm đã được xoá để phù hợp với cấu trúc đường dẫn tĩnh mới."
 
 #: includes/patterns.php:205
 msgid "Pattern"
@@ -748,20 +883,31 @@ msgid "Pattern Data"
 msgstr "Dữ liệu mẫu"
 
 #: includes/patterns.php:356
-msgid "This is the fallback pattern: it is always last in the list, so it caches every page that no other pattern takes."
-msgstr "Đây là mẫu dự phòng: nó luôn nằm cuối danh sách, nên lưu đệm mọi trang mà không mẫu nào khác nhận."
+msgid ""
+"This is the fallback pattern: it is always last in the list, so it caches "
+"every page that no other pattern takes."
+msgstr ""
+"Đây là mẫu dự phòng: nó luôn nằm cuối danh sách, nên lưu đệm mọi trang mà "
+"không mẫu nào khác nhận."
 
 #: includes/patterns.php:361
 msgid "Page types"
 msgstr "Loại trang"
 
 #: includes/patterns.php:365
-msgid "The kinds of pages this pattern applies to; unchecked types are left to the other patterns. Each page follows the first pattern in the Patterns list that applies to it, and the Default pattern is always last."
-msgstr "Các loại trang mà mẫu này áp dụng; các loại chưa chọn được để lại cho các mẫu khác. Mỗi trang theo mẫu đầu tiên trong danh sách mẫu phù hợp với nó, và mẫu mặc định luôn ở cuối."
+msgid ""
+"The kinds of pages this pattern applies to; unchecked types are left to the "
+"other patterns. Each page follows the first pattern in the Patterns list "
+"that applies to it, and the Default pattern is always last."
+msgstr ""
+"Các loại trang mà mẫu này áp dụng; các loại chưa chọn được để lại cho các "
+"mẫu khác. Mỗi trang theo mẫu đầu tiên trong danh sách mẫu phù hợp với nó, và "
+"mẫu mặc định luôn ở cuối."
 
 #: includes/patterns.php:368
-msgid "A page must be one of the checked types and also meet the URL rules below."
-msgstr ""
+msgid ""
+"A page must be one of the checked types and also meet the URL rules below."
+msgstr "Một trang phải thuộc một trong các loại đã chọn và cũng phải đáp ứng các quy tắc URL bên dưới."
 
 #: includes/patterns.php:367
 msgid "Single posts and pages"
@@ -769,7 +915,8 @@ msgstr "Bài viết và trang đơn lẻ"
 
 #: includes/patterns.php:386
 msgid "With no post type selected, every post type is included."
-msgstr "Nếu không chọn loại bài viết nào, tất cả các loại bài viết đều được bao gồm."
+msgstr ""
+"Nếu không chọn loại bài viết nào, tất cả các loại bài viết đều được bao gồm."
 
 #: includes/patterns.php:388
 msgid "Cache the post when it is published or updated"
@@ -833,15 +980,17 @@ msgstr "URL phải chứa"
 
 #: includes/patterns.php:437
 msgid "Any of these texts"
-msgstr ""
+msgstr "Bất kỳ văn bản nào trong số này"
 
 #: includes/patterns.php:438
 msgid "All of these texts"
-msgstr ""
+msgstr "Tất cả các văn bản này"
 
 #: includes/patterns.php:440
-msgid "Only pages whose URL contains these texts use this pattern. The URL includes its query string, for example “add-to-cart=”."
-msgstr ""
+msgid ""
+"Only pages whose URL contains these texts use this pattern. The URL includes "
+"its query string, for example “add-to-cart=”."
+msgstr "Chỉ những trang có URL chứa các văn bản này mới dùng mẫu này. URL bao gồm cả chuỗi truy vấn, ví dụ “add-to-cart=”."
 
 #: includes/patterns.php:441 includes/patterns.php:449
 msgid "One text per line."
@@ -852,8 +1001,12 @@ msgid "URL should not contain"
 msgstr "URL không được chứa"
 
 #: includes/patterns.php:448
-msgid "Pages whose URL contains any of these texts skip this pattern, for example “login”."
-msgstr "Những trang có URL chứa bất kỳ văn bản nào trong số này sẽ bỏ qua mẫu này, ví dụ “login”."
+msgid ""
+"Pages whose URL contains any of these texts skip this pattern, for example "
+"“login”."
+msgstr ""
+"Những trang có URL chứa bất kỳ văn bản nào trong số này sẽ bỏ qua mẫu này, "
+"ví dụ “login”."
 
 #: includes/patterns.php:456
 msgid "Cache type"
@@ -864,40 +1017,62 @@ msgid "Static HTML (fastest)"
 msgstr "HTML tĩnh (nhanh nhất)"
 
 #: includes/patterns.php:463
-msgid "The web server delivers the stored page without running PHP. Pages with a query string are not served from this cache."
-msgstr "Máy chủ web phát trang đã lưu mà không chạy PHP. Các trang có chuỗi truy vấn không được phục vụ từ bộ nhớ đệm này."
+msgid ""
+"The web server delivers the stored page without running PHP. Pages with a "
+"query string are not served from this cache."
+msgstr ""
+"Máy chủ web phát trang đã lưu mà không chạy PHP. Các trang có chuỗi truy vấn "
+"không được phục vụ từ bộ nhớ đệm này."
 
 #: includes/patterns.php:470
 msgid "PHP (pages with query strings)"
 msgstr "PHP (trang có chuỗi truy vấn)"
 
 #: includes/patterns.php:471
-msgid "A small PHP file keeps one copy per query string, which suits searches and feeds. A bit slower than static HTML; form submissions always reach WordPress."
-msgstr "Một file PHP nhỏ giữ một bản sao cho mỗi chuỗi truy vấn, phù hợp với tìm kiếm và feed. Chậm hơn HTML tĩnh một chút; các biểu mẫu gửi đi luôn đến được WordPress."
+msgid ""
+"A small PHP file keeps one copy per query string, which suits searches and "
+"feeds. A bit slower than static HTML; form submissions always reach "
+"WordPress."
+msgstr ""
+"Một file PHP nhỏ giữ một bản sao cho mỗi chuỗi truy vấn, phù hợp với tìm "
+"kiếm và feed. Chậm hơn HTML tĩnh một chút; các biểu mẫu gửi đi luôn đến được "
+"WordPress."
 
 #: includes/patterns.php:478 includes/patterns.php:781
 msgid "Don't cache"
 msgstr "Không lưu đệm"
 
 #: includes/patterns.php:479
-msgid "The pages this pattern applies to are always served live by WordPress. Place it above the patterns it must override."
-msgstr "Các trang mà mẫu này áp dụng luôn được WordPress phục vụ trực tiếp. Hãy đặt nó phía trên các mẫu mà nó cần ghi đè."
+msgid ""
+"The pages this pattern applies to are always served live by WordPress. Place "
+"it above the patterns it must override."
+msgstr ""
+"Các trang mà mẫu này áp dụng luôn được WordPress phục vụ trực tiếp. Hãy đặt "
+"nó phía trên các mẫu mà nó cần ghi đè."
 
 #: includes/patterns.php:488
 msgid "Refresh after"
 msgstr "Làm mới sau"
 
 #: includes/patterns.php:491
-msgid "Seconds a cached page is served before a visit asks for a fresh copy. 86400 is one day."
-msgstr "Số giây một trang trong bộ nhớ đệm được phục vụ trước khi một lượt truy cập yêu cầu bản sao mới. 86400 là một ngày."
+msgid ""
+"Seconds a cached page is served before a visit asks for a fresh copy. 86400 "
+"is one day."
+msgstr ""
+"Số giây một trang trong bộ nhớ đệm được phục vụ trước khi một lượt truy cập "
+"yêu cầu bản sao mới. 86400 là một ngày."
 
 #: includes/patterns.php:495
 msgid "Preload refresh after"
 msgstr "Làm mới của tải trước sau"
 
 #: includes/patterns.php:498
-msgid "Seconds before the preload rebuilds a cached page. With “Refresh expired pages: from the preload only”, the preload uses “Refresh after” instead."
-msgstr "Số giây trước khi tải trước dựng lại một trang trong bộ nhớ đệm. Với “Làm mới trang hết hạn: chỉ từ tải trước”, tải trước sẽ dùng “Làm mới sau”."
+msgid ""
+"Seconds before the preload rebuilds a cached page. With “Refresh expired "
+"pages: from the preload only”, the preload uses “Refresh after” instead."
+msgstr ""
+"Số giây trước khi tải trước dựng lại một trang trong bộ nhớ đệm. Với “Làm "
+"mới trang hết hạn: chỉ từ tải trước”, tải trước sẽ dùng “Làm mới sau”."
 
 #: includes/patterns.php:762
 msgid "Order"
@@ -982,12 +1157,12 @@ msgstr "URL không chứa: %s"
 #: includes/patterns.php:820
 #, php-format
 msgid "URL contains any of: %s"
-msgstr ""
+msgstr "URL chứa bất kỳ văn bản nào trong: %s"
 
 #: includes/patterns.php:820
 #, php-format
 msgid "URL contains all of: %s"
-msgstr ""
+msgstr "URL chứa tất cả: %s"
 
 #: includes/patterns.php:909 includes/preload.php:446 includes/settings.php:854
 #: includes/settings.php:874
@@ -1032,8 +1207,14 @@ msgid "Execute Preload"
 msgstr "Chạy tải trước"
 
 #: includes/preload.php:298
-msgid "Preload builds the cache of the public pages, and optionally their categories and tags, following your patterns, so visitors find them already cached."
-msgstr "Tải trước xây dựng bộ nhớ đệm của các trang công khai, và tuỳ chọn cả chuyên mục và thẻ của chúng, theo các mẫu của bạn, để khách truy cập thấy chúng đã nằm sẵn trong bộ nhớ đệm."
+msgid ""
+"Preload builds the cache of the public pages, and optionally their "
+"categories and tags, following your patterns, so visitors find them already "
+"cached."
+msgstr ""
+"Tải trước xây dựng bộ nhớ đệm của các trang công khai, và tuỳ chọn cả chuyên "
+"mục và thẻ của chúng, theo các mẫu của bạn, để khách truy cập thấy chúng đã "
+"nằm sẵn trong bộ nhớ đệm."
 
 #: includes/preload.php:299
 msgid "It runs in small batches in the background to keep the server load low."
@@ -1080,32 +1261,47 @@ msgid "Include categories and tags"
 msgstr "Bao gồm chuyên mục và thẻ"
 
 #: includes/preload.php:363
-msgid "Also caches the archive pages of the categories and tags of each preloaded post."
-msgstr "Cũng lưu đệm các trang lưu trữ của chuyên mục và thẻ của mỗi bài viết được tải trước."
+msgid ""
+"Also caches the archive pages of the categories and tags of each preloaded "
+"post."
+msgstr ""
+"Cũng lưu đệm các trang lưu trữ của chuyên mục và thẻ của mỗi bài viết được "
+"tải trước."
 
 #: includes/preload.php:367
 msgid "Pages per batch"
 msgstr "Số trang mỗi lô"
 
 #: includes/preload.php:370
-msgid "How many pages each batch caches. Lower it if the server struggles while preloading."
-msgstr "Số trang mỗi lô lưu đệm. Hãy giảm nếu máy chủ gặp khó khăn khi tải trước."
+msgid ""
+"How many pages each batch caches. Lower it if the server struggles while "
+"preloading."
+msgstr ""
+"Số trang mỗi lô lưu đệm. Hãy giảm nếu máy chủ gặp khó khăn khi tải trước."
 
 #: includes/preload.php:374
 msgid "Pause between batches"
 msgstr "Tạm dừng giữa các lô"
 
 #: includes/preload.php:377
-msgid "Seconds to wait before the next batch. Raise it if preloading runs into PHP timeouts."
-msgstr "Số giây chờ trước lô tiếp theo. Hãy tăng nếu tải trước gặp giới hạn thời gian của PHP."
+msgid ""
+"Seconds to wait before the next batch. Raise it if preloading runs into PHP "
+"timeouts."
+msgstr ""
+"Số giây chờ trước lô tiếp theo. Hãy tăng nếu tải trước gặp giới hạn thời "
+"gian của PHP."
 
 #: includes/preload.php:381
 msgid "Stop after one full pass"
 msgstr "Dừng sau một lượt đầy đủ"
 
 #: includes/preload.php:392
-msgid "Preload turns itself off once every page has been processed. Leave it off to keep preloading continuously."
-msgstr "Tải trước tự tắt khi mọi trang đã được xử lý. Để tắt nếu muốn tải trước liên tục."
+msgid ""
+"Preload turns itself off once every page has been processed. Leave it off to "
+"keep preloading continuously."
+msgstr ""
+"Tải trước tự tắt khi mọi trang đã được xử lý. Để tắt nếu muốn tải trước liên "
+"tục."
 
 #: includes/preload.php:424 includes/settings.php:759 includes/settings.php:820
 msgid "Settings updated"
@@ -1132,16 +1328,24 @@ msgid "Enable cache"
 msgstr "Bật bộ nhớ đệm"
 
 #: includes/settings.php:166
-msgid "Turn it off to stop creating new cached pages. Pages already cached are deleted with the button below."
-msgstr "Tắt để ngừng tạo các trang mới trong bộ nhớ đệm. Các trang đã nằm trong bộ nhớ đệm sẽ bị xoá bằng nút bên dưới."
+msgid ""
+"Turn it off to stop creating new cached pages. Pages already cached are "
+"deleted with the button below."
+msgstr ""
+"Tắt để ngừng tạo các trang mới trong bộ nhớ đệm. Các trang đã nằm trong bộ "
+"nhớ đệm sẽ bị xoá bằng nút bên dưới."
 
 #: includes/settings.php:174
 msgid "Delete cache"
 msgstr "Xoá bộ nhớ đệm"
 
 #: includes/settings.php:177
-msgid "Removes every cached page and combined file. Pages are cached again as they are visited or preloaded."
-msgstr "Xoá mọi trang trong bộ nhớ đệm và file đã gộp. Các trang được lưu đệm lại khi được truy cập hoặc tải trước."
+msgid ""
+"Removes every cached page and combined file. Pages are cached again as they "
+"are visited or preloaded."
+msgstr ""
+"Xoá mọi trang trong bộ nhớ đệm và file đã gộp. Các trang được lưu đệm lại "
+"khi được truy cập hoặc tải trước."
 
 #: includes/settings.php:201
 msgid "News site"
@@ -1164,8 +1368,12 @@ msgid "Cache folder"
 msgstr "Thư mục bộ nhớ đệm"
 
 #: includes/settings.php:353
-msgid "Where cached pages and combined files are stored, relative to the path shown. It must be a folder of its own, outside the WordPress folders."
-msgstr "Nơi lưu các trang trong bộ nhớ đệm và file đã gộp, tương đối so với đường dẫn hiển thị. Phải là một thư mục riêng, nằm ngoài các thư mục của WordPress."
+msgid ""
+"Where cached pages and combined files are stored, relative to the path "
+"shown. It must be a folder of its own, outside the WordPress folders."
+msgstr ""
+"Nơi lưu các trang trong bộ nhớ đệm và file đã gộp, tương đối so với đường "
+"dẫn hiển thị. Phải là một thư mục riêng, nằm ngoài các thư mục của WordPress."
 
 #: includes/settings.php:357
 msgid "HTTPS"
@@ -1184,28 +1392,56 @@ msgid "Redirect HTTP to HTTPS"
 msgstr "Chuyển hướng HTTP sang HTTPS"
 
 #: includes/settings.php:367
-msgid "Visitors arriving over HTTP are redirected to HTTPS, and browsers are told to keep using HTTPS for a day (Strict-Transport-Security header)."
-msgstr "Khách truy cập đến qua HTTP được chuyển hướng sang HTTPS, và trình duyệt được yêu cầu tiếp tục dùng HTTPS trong một ngày (header Strict-Transport-Security)."
+msgid ""
+"Visitors arriving over HTTP are redirected to HTTPS, and browsers are told "
+"to keep using HTTPS for a day (Strict-Transport-Security header)."
+msgstr ""
+"Khách truy cập đến qua HTTP được chuyển hướng sang HTTPS, và trình duyệt "
+"được yêu cầu tiếp tục dùng HTTPS trong một ngày (header Strict-Transport-"
+"Security)."
 
 #: includes/settings.php:371
-msgid "This admin page is open over HTTP, so cached pages are served as the site is reached. The option to redirect visitors to HTTPS appears here when the admin is opened over HTTPS."
-msgstr "Trang quản trị này đang mở qua HTTP, nên các trang trong bộ nhớ đệm được phục vụ đúng như cách truy cập trang web. Tuỳ chọn chuyển hướng khách truy cập sang HTTPS sẽ xuất hiện ở đây khi trang quản trị được mở qua HTTPS."
+msgid ""
+"This admin page is open over HTTP, so cached pages are served as the site is "
+"reached. The option to redirect visitors to HTTPS appears here when the "
+"admin is opened over HTTPS."
+msgstr ""
+"Trang quản trị này đang mở qua HTTP, nên các trang trong bộ nhớ đệm được "
+"phục vụ đúng như cách truy cập trang web. Tuỳ chọn chuyển hướng khách truy "
+"cập sang HTTPS sẽ xuất hiện ở đây khi trang quản trị được mở qua HTTPS."
 
 #: includes/settings.php:381
 msgid "Browser cache time"
 msgstr "Thời gian bộ nhớ đệm của trình duyệt"
 
 #: includes/settings.php:385
-msgid "Seconds a browser may keep a cached page before asking for it again, sent in the Cache-Control header. Choosing a kind of site fills in its usual time, which you can change. News site also makes browsers check the front page, categories, tags, authors and feeds on every visit, so new posts show at once. 300 is five minutes and 86400 is one day."
-msgstr "Số giây một trình duyệt có thể giữ một trang trong bộ nhớ đệm trước khi yêu cầu lại, được gửi trong header Cache-Control. Chọn loại trang sẽ điền sẵn thời gian thông dụng của loại đó, bạn có thể thay đổi. “Trang tin tức” còn khiến trình duyệt kiểm tra trang chủ, chuyên mục, thẻ, tác giả và nguồn cấp ở mỗi lượt truy cập, để bài viết mới hiện ra ngay. 300 là năm phút và 86400 là một ngày."
+msgid ""
+"Seconds a browser may keep a cached page before asking for it again, sent in "
+"the Cache-Control header. Choosing a kind of site fills in its usual time, "
+"which you can change. News site also makes browsers check the front page, "
+"categories, tags, authors and feeds on every visit, so new posts show at "
+"once. 300 is five minutes and 86400 is one day."
+msgstr ""
+"Số giây một trình duyệt có thể giữ một trang trong bộ nhớ đệm trước khi yêu "
+"cầu lại, được gửi trong header Cache-Control. Chọn loại trang sẽ điền sẵn "
+"thời gian thông dụng của loại đó, bạn có thể thay đổi. “Trang tin tức” còn "
+"khiến trình duyệt kiểm tra trang chủ, chuyên mục, thẻ, tác giả và nguồn cấp "
+"ở mỗi lượt truy cập, để bài viết mới hiện ra ngay. 300 là năm phút và 86400 "
+"là một ngày."
 
 #: includes/settings.php:390
 msgid "Skip visitors with cookies"
 msgstr "Bỏ qua khách truy cập có cookie"
 
 #: includes/settings.php:395
-msgid "Visitors who send a cookie whose name contains one of these texts always get the live page. Logged-in users, commenters and visitors of password-protected posts are listed by default."
-msgstr "Khách truy cập gửi một cookie có tên chứa một trong các văn bản này luôn nhận trang trực tiếp. Người dùng đã đăng nhập, người bình luận và khách truy cập các bài viết được bảo vệ bằng mật khẩu được liệt kê mặc định."
+msgid ""
+"Visitors who send a cookie whose name contains one of these texts always get "
+"the live page. Logged-in users, commenters and visitors of password-"
+"protected posts are listed by default."
+msgstr ""
+"Khách truy cập gửi một cookie có tên chứa một trong các văn bản này luôn "
+"nhận trang trực tiếp. Người dùng đã đăng nhập, người bình luận và khách truy "
+"cập các bài viết được bảo vệ bằng mật khẩu được liệt kê mặc định."
 
 #: includes/settings.php:407 includes/settings.php:420
 msgid "Add"
@@ -1213,31 +1449,44 @@ msgstr "Thêm"
 
 #: includes/settings.php:412
 msgid "Do not store pages for visitors with cookies"
-msgstr ""
+msgstr "Không lưu trang cho khách có cookie"
 
 #: includes/settings.php:414
-msgid "Visitors who send a cookie whose name contains one of these texts still get the stored page, but the page built for them is not stored, because it may hold their own content, such as a list of recently viewed products. Recommended for online stores, course, membership and booking sites."
-msgstr ""
+msgid ""
+"Visitors who send a cookie whose name contains one of these texts still get "
+"the stored page, but the page built for them is not stored, because it may "
+"hold their own content, such as a list of recently viewed products. "
+"Recommended for online stores, course, membership and booking sites."
+msgstr "Khách gửi một cookie có tên chứa một trong các văn bản này vẫn nhận trang đã lưu, nhưng trang được tạo cho họ sẽ không được lưu, vì nó có thể chứa nội dung riêng của họ, chẳng hạn danh sách sản phẩm đã xem gần đây. Khuyến nghị cho cửa hàng trực tuyến và các trang khoá học, thành viên, đặt chỗ."
 
 #: includes/settings.php:424 includes/integrations.php:438
 msgid "Respect no-cache requests"
-msgstr ""
+msgstr "Tôn trọng yêu cầu không dùng bộ nhớ đệm"
 
 #: includes/settings.php:427
 msgid "Do not store pages that ask not to be cached"
-msgstr ""
+msgstr "Không lưu các trang yêu cầu không được lưu vào bộ nhớ đệm"
 
 #: includes/settings.php:428
-msgid "Plugins mark pages that are personal or change on every visit, such as carts, checkouts and accounts, with a no-cache request: the DONOTCACHEPAGE constant, a Cache-Control header of no-store, no-cache or private, or a cookie from the list above. With this on, those pages are never stored. Recommended for online stores, course, membership, booking and community sites; it is on by default while WooCommerce or Easy Digital Downloads is active."
-msgstr ""
+msgid ""
+"Plugins mark pages that are personal or change on every visit, such as "
+"carts, checkouts and accounts, with a no-cache request: the DONOTCACHEPAGE "
+"constant, a Cache-Control header of no-store, no-cache or private, or a "
+"cookie from the list above. With this on, those pages are never stored. "
+"Recommended for online stores, course, membership, booking and community "
+"sites; it is on by default while WooCommerce or Easy Digital Downloads is "
+"active."
+msgstr "Các plugin đánh dấu những trang cá nhân hoặc thay đổi theo từng lượt truy cập, như giỏ hàng, thanh toán và tài khoản, bằng một yêu cầu không dùng bộ nhớ đệm: hằng số DONOTCACHEPAGE, tiêu đề Cache-Control có no-store, no-cache hoặc private, hoặc một cookie trong danh sách ở trên. Khi bật, các trang đó không bao giờ được lưu. Khuyến nghị cho cửa hàng trực tuyến và các trang khoá học, thành viên, đặt chỗ và cộng đồng; được bật mặc định khi WooCommerce hoặc Easy Digital Downloads đang hoạt động."
 
 #: includes/settings.php:429
-msgid "A plugin that sends these headers on every page leaves the cache empty: turn this off if the list below fills with ordinary pages."
-msgstr ""
+msgid ""
+"A plugin that sends these headers on every page leaves the cache empty: turn "
+"this off if the list below fills with ordinary pages."
+msgstr "Một plugin gửi các tiêu đề này trên mọi trang sẽ khiến bộ nhớ đệm trống: hãy tắt tuỳ chọn này nếu danh sách bên dưới đầy các trang thông thường."
 
 #: includes/settings.php:432
 msgid "Latest pages that asked not to be cached"
-msgstr ""
+msgstr "Các trang gần đây yêu cầu không được lưu vào bộ nhớ đệm"
 
 #: includes/settings.php:441
 msgid "Lock"
@@ -1248,16 +1497,24 @@ msgid "Files (Recommended)"
 msgstr "File (khuyến nghị)"
 
 #: includes/settings.php:444
-msgid "A lock file per page keeps two visitors from building the same page at the same time."
-msgstr "Một file khoá cho mỗi trang ngăn hai khách truy cập dựng cùng một trang cùng lúc."
+msgid ""
+"A lock file per page keeps two visitors from building the same page at the "
+"same time."
+msgstr ""
+"Một file khoá cho mỗi trang ngăn hai khách truy cập dựng cùng một trang cùng "
+"lúc."
 
 #: includes/settings.php:446
 msgid "Database"
 msgstr "Cơ sở dữ liệu"
 
 #: includes/settings.php:447
-msgid "A MySQL lock does the same. Useful when several servers share the database but not the disk."
-msgstr "Một khoá MySQL cũng làm được như vậy. Hữu ích khi nhiều máy chủ dùng chung cơ sở dữ liệu nhưng không dùng chung đĩa."
+msgid ""
+"A MySQL lock does the same. Useful when several servers share the database "
+"but not the disk."
+msgstr ""
+"Một khoá MySQL cũng làm được như vậy. Hữu ích khi nhiều máy chủ dùng chung "
+"cơ sở dữ liệu nhưng không dùng chung đĩa."
 
 #: includes/settings.php:455
 msgid "Cache creation"
@@ -1268,16 +1525,24 @@ msgid "Capture the visited page (Recommended)"
 msgstr "Ghi lại trang được truy cập (khuyến nghị)"
 
 #: includes/settings.php:457
-msgid "The page a visitor receives is stored as it is sent; later refreshes request the page again in the background."
-msgstr "Trang khách truy cập nhận được sẽ được lưu đúng như khi gửi; các lần làm mới sau đó yêu cầu lại trang ở nền."
+msgid ""
+"The page a visitor receives is stored as it is sent; later refreshes request "
+"the page again in the background."
+msgstr ""
+"Trang khách truy cập nhận được sẽ được lưu đúng như khi gửi; các lần làm mới "
+"sau đó yêu cầu lại trang ở nền."
 
 #: includes/settings.php:459
 msgid "Request the page separately"
 msgstr "Yêu cầu trang riêng biệt"
 
 #: includes/settings.php:460
-msgid "Every new copy is built by a separate request, as a first-time visitor sees the site. The visitor who triggers it waits a little longer. Choose it if cached pages show what another visitor chose, such as accepted cookies, or if another plugin conflicts with output buffering."
-msgstr ""
+msgid ""
+"Every new copy is built by a separate request, as a first-time visitor sees "
+"the site. The visitor who triggers it waits a little longer. Choose it if "
+"cached pages show what another visitor chose, such as accepted cookies, or "
+"if another plugin conflicts with output buffering."
+msgstr "Mỗi bản sao mới được tạo bằng một yêu cầu riêng, như một khách truy cập lần đầu nhìn thấy trang. Khách kích hoạt nó phải chờ lâu hơn một chút. Hãy chọn tuỳ chọn này nếu các trang trong bộ nhớ đệm hiển thị lựa chọn của khách khác, chẳng hạn cookie đã chấp nhận, hoặc nếu plugin khác xung đột với bộ đệm đầu ra."
 
 #: includes/settings.php:465
 msgid "Refresh expired pages"
@@ -1288,28 +1553,40 @@ msgid "On visits (Recommended)"
 msgstr "Khi có lượt truy cập (khuyến nghị)"
 
 #: includes/settings.php:468
-msgid "A visit to a page whose “Refresh after” time has passed asks the server to rebuild it in the background. Fresh pages make no extra request."
-msgstr "Một lượt truy cập vào trang đã quá thời gian “Làm mới sau” sẽ yêu cầu máy chủ dựng lại nó ở nền. Các trang còn mới không gửi thêm yêu cầu nào."
+msgid ""
+"A visit to a page whose “Refresh after” time has passed asks the server to "
+"rebuild it in the background. Fresh pages make no extra request."
+msgstr ""
+"Một lượt truy cập vào trang đã quá thời gian “Làm mới sau” sẽ yêu cầu máy "
+"chủ dựng lại nó ở nền. Các trang còn mới không gửi thêm yêu cầu nào."
 
 #: includes/settings.php:470
 msgid "From the preload only"
 msgstr "Chỉ từ tải trước"
 
 #: includes/settings.php:471
-msgid "Cached pages carry no refresh script. Expired pages are rebuilt by the Preload process, so keep it enabled."
-msgstr "Các trang trong bộ nhớ đệm không mang script làm mới. Các trang hết hạn được tiến trình tải trước dựng lại, vì vậy hãy giữ nó được bật."
+msgid ""
+"Cached pages carry no refresh script. Expired pages are rebuilt by the "
+"Preload process, so keep it enabled."
+msgstr ""
+"Các trang trong bộ nhớ đệm không mang script làm mới. Các trang hết hạn được "
+"tiến trình tải trước dựng lại, vì vậy hãy giữ nó được bật."
 
 #: includes/settings.php:478
 #, php-format
 msgid "This site has %s published post, so its cache is refreshed gradually."
-msgid_plural "This site has %s published posts, so its cache is refreshed gradually."
-msgstr[0] "Trang web này có %s bài viết đã đăng, nên bộ nhớ đệm của nó được làm mới dần dần."
+msgid_plural ""
+"This site has %s published posts, so its cache is refreshed gradually."
+msgstr[0] ""
+"Trang web này có %s bài viết đã đăng, nên bộ nhớ đệm của nó được làm mới dần "
+"dần."
 
 #: includes/settings.php:479
 #, php-format
 msgid "This site has %s published post, so its whole cache is deleted."
 msgid_plural "This site has %s published posts, so its whole cache is deleted."
-msgstr[0] "Trang web này có %s bài viết đã đăng, nên toàn bộ bộ nhớ đệm của nó bị xoá."
+msgstr[0] ""
+"Trang web này có %s bài viết đã đăng, nên toàn bộ bộ nhớ đệm của nó bị xoá."
 
 #: includes/settings.php:481
 msgid "After design changes"
@@ -1321,24 +1598,38 @@ msgstr "Tự động (khuyến nghị)"
 
 #: includes/settings.php:484
 #, php-format
-msgid "Deletes the whole cache on sites with up to %s published posts and refreshes it gradually on larger ones."
-msgstr "Xoá toàn bộ bộ nhớ đệm trên các trang web có tối đa %s bài viết đã đăng và làm mới dần trên các trang lớn hơn."
+msgid ""
+"Deletes the whole cache on sites with up to %s published posts and refreshes "
+"it gradually on larger ones."
+msgstr ""
+"Xoá toàn bộ bộ nhớ đệm trên các trang web có tối đa %s bài viết đã đăng và "
+"làm mới dần trên các trang lớn hơn."
 
 #: includes/settings.php:487
 msgid "Delete the whole cache"
 msgstr "Xoá toàn bộ bộ nhớ đệm"
 
 #: includes/settings.php:488
-msgid "Pages are cached again as they are visited or preloaded. Best for small and medium sites."
-msgstr "Các trang được lưu đệm lại khi được truy cập hoặc tải trước. Tốt nhất cho trang web nhỏ và vừa."
+msgid ""
+"Pages are cached again as they are visited or preloaded. Best for small and "
+"medium sites."
+msgstr ""
+"Các trang được lưu đệm lại khi được truy cập hoặc tải trước. Tốt nhất cho "
+"trang web nhỏ và vừa."
 
 #: includes/settings.php:490
 msgid "Refresh gradually"
 msgstr "Làm mới dần dần"
 
 #: includes/settings.php:491
-msgid "Visitors keep getting the current pages while they are replaced a few at a time, by the preload or on their next visit. No empty cache, no load spike. Best for large sites."
-msgstr "Khách truy cập vẫn nhận các trang hiện tại trong khi chúng được thay từng ít một, bằng tải trước hoặc ở lượt truy cập kế tiếp. Không có bộ nhớ đệm trống, không có đỉnh tải. Tốt nhất cho trang web lớn."
+msgid ""
+"Visitors keep getting the current pages while they are replaced a few at a "
+"time, by the preload or on their next visit. No empty cache, no load spike. "
+"Best for large sites."
+msgstr ""
+"Khách truy cập vẫn nhận các trang hiện tại trong khi chúng được thay từng ít "
+"một, bằng tải trước hoặc ở lượt truy cập kế tiếp. Không có bộ nhớ đệm trống, "
+"không có đỉnh tải. Tốt nhất cho trang web lớn."
 
 #: includes/settings.php:493
 msgid "Do nothing"
@@ -1349,20 +1640,31 @@ msgid "Delete the cache yourself after each change."
 msgstr "Hãy tự xoá bộ nhớ đệm sau mỗi thay đổi."
 
 #: includes/settings.php:496
-msgid "Applies when widgets, menus, Customizer settings, block theme templates or synced patterns are saved. Switching themes always deletes the whole cache."
-msgstr "Áp dụng khi widget, menu, cài đặt Công cụ tùy chỉnh, mẫu giao diện block hoặc mẫu được đồng bộ được lưu. Chuyển giao diện luôn xoá toàn bộ bộ nhớ đệm."
+msgid ""
+"Applies when widgets, menus, Customizer settings, block theme templates or "
+"synced patterns are saved. Switching themes always deletes the whole cache."
+msgstr ""
+"Áp dụng khi widget, menu, cài đặt Công cụ tùy chỉnh, mẫu giao diện block "
+"hoặc mẫu được đồng bộ được lưu. Chuyển giao diện luôn xoá toàn bộ bộ nhớ đệm."
 
 #: includes/settings.php:500
 msgid "Pages that show a post"
-msgstr ""
+msgstr "Các trang hiển thị một bài viết"
 
 #: includes/settings.php:503
 msgid "Refresh the pages that show a post when it changes"
-msgstr ""
+msgstr "Làm mới các trang hiển thị một bài viết khi nó thay đổi"
 
 #: includes/settings.php:504
-msgid "Each stored page remembers the posts it shows. When one changes, such as a price, its stock, a title or a new version, only the pages that show it are refreshed, for example the shop, its categories and the home page. Recommended for online stores, course and membership sites and any site whose lists show data that changes without publishing a post. It is on by default while WooCommerce or Easy Digital Downloads is active, and uses two small database tables."
-msgstr ""
+msgid ""
+"Each stored page remembers the posts it shows. When one changes, such as a "
+"price, its stock, a title or a new version, only the pages that show it are "
+"refreshed, for example the shop, its categories and the home page. "
+"Recommended for online stores, course and membership sites and any site "
+"whose lists show data that changes without publishing a post. It is on by "
+"default while WooCommerce or Easy Digital Downloads is active, and uses two "
+"small database tables."
+msgstr "Mỗi trang đã lưu ghi nhớ các bài viết mà nó hiển thị. Khi một bài thay đổi, chẳng hạn giá, tồn kho, tiêu đề hoặc phiên bản mới, chỉ những trang hiển thị nó được làm mới, ví dụ cửa hàng, các danh mục của nó và trang chủ. Khuyến nghị cho cửa hàng trực tuyến, trang khoá học và thành viên, cùng mọi trang có danh sách hiển thị dữ liệu thay đổi mà không đăng bài viết. Được bật mặc định khi WooCommerce hoặc Easy Digital Downloads đang hoạt động và dùng hai bảng cơ sở dữ liệu nhỏ."
 
 #: includes/settings.php:509
 msgid "Widgets/blocks without cache"
@@ -1373,44 +1675,67 @@ msgid "Widget cache disabling is available in the Pro version."
 msgstr "Tắt bộ nhớ đệm widget có sẵn trong phiên bản Pro."
 
 #: includes/settings.php:522
-msgid "Building each widget once for the whole site, and updating it inside the cached pages when it is saved, is available in the Pro version."
-msgstr "Tạo mỗi widget một lần cho toàn bộ trang web và cập nhật nó bên trong các trang trong bộ nhớ đệm khi được lưu có sẵn trong phiên bản Pro."
+msgid ""
+"Building each widget once for the whole site, and updating it inside the "
+"cached pages when it is saved, is available in the Pro version."
+msgstr ""
+"Tạo mỗi widget một lần cho toàn bộ trang web và cập nhật nó bên trong các "
+"trang trong bộ nhớ đệm khi được lưu có sẵn trong phiên bản Pro."
 
 #: includes/settings.php:539
 msgid "Optimize styles"
 msgstr "Tối ưu style"
 
 #: includes/settings.php:550
-msgid "Joins the stylesheets of each page into shared files, in their order and with their media, so pages load fewer files."
-msgstr "Gộp các style sheet của mỗi trang thành các file dùng chung, theo đúng thứ tự và với media của chúng, để các trang tải ít file hơn."
+msgid ""
+"Joins the stylesheets of each page into shared files, in their order and "
+"with their media, so pages load fewer files."
+msgstr ""
+"Gộp các style sheet của mỗi trang thành các file dùng chung, theo đúng thứ "
+"tự và với media của chúng, để các trang tải ít file hơn."
 
 #: includes/settings.php:552
 msgid "Minify styles"
 msgstr "Thu nhỏ style"
 
 #: includes/settings.php:552
-msgid "Removes spaces and comments from the combined stylesheets, so they weigh less."
-msgstr "Xoá khoảng trắng và chú thích khỏi các style sheet đã gộp để chúng nhẹ hơn."
+msgid ""
+"Removes spaces and comments from the combined stylesheets, so they weigh "
+"less."
+msgstr ""
+"Xoá khoảng trắng và chú thích khỏi các style sheet đã gộp để chúng nhẹ hơn."
 
 #: includes/settings.php:554
 msgid "Cache Google fonts"
 msgstr "Lưu đệm Google Fonts"
 
 #: includes/settings.php:554
-msgid "Keeps a copy of Google Fonts on your server, so pages make fewer requests to other sites."
-msgstr "Giữ một bản sao của Google Fonts trên máy chủ của bạn để các trang gửi ít yêu cầu hơn đến các trang web khác."
+msgid ""
+"Keeps a copy of Google Fonts on your server, so pages make fewer requests to "
+"other sites."
+msgstr ""
+"Giữ một bản sao của Google Fonts trên máy chủ của bạn để các trang gửi ít "
+"yêu cầu hơn đến các trang web khác."
 
 #: includes/settings.php:560
 msgid "Optimize scripts"
 msgstr "Tối ưu script"
 
 #: includes/settings.php:571
-msgid "Joins consecutive scripts into shared files, keeping their order and their place in the page, so pages load fewer files."
-msgstr "Gộp các script liên tiếp thành các file dùng chung, giữ nguyên thứ tự và vị trí của chúng trong trang, để các trang tải ít file hơn."
+msgid ""
+"Joins consecutive scripts into shared files, keeping their order and their "
+"place in the page, so pages load fewer files."
+msgstr ""
+"Gộp các script liên tiếp thành các file dùng chung, giữ nguyên thứ tự và vị "
+"trí của chúng trong trang, để các trang tải ít file hơn."
 
 #: includes/settings.php:575
-msgid "If something stops working with optimized scripts, leave the scripts involved in place:"
-msgstr "Nếu có gì ngừng hoạt động với script đã tối ưu, hãy giữ nguyên vị trí các script liên quan:"
+msgid ""
+"If something stops working with optimized scripts, leave the scripts "
+"involved in place:"
+msgstr ""
+"Nếu có gì ngừng hoạt động với script đã tối ưu, hãy giữ nguyên vị trí các "
+"script liên quan:"
 
 #: includes/settings.php:579
 msgid "Leave inline scripts in place"
@@ -1425,8 +1750,10 @@ msgid "Leave theme scripts in place"
 msgstr "Giữ nguyên vị trí script của giao diện"
 
 #: includes/settings.php:605
-msgid "Scripts of the active theme, and of its parent theme, stay as separate files."
-msgstr "Script của giao diện đang dùng và giao diện cha của nó vẫn là các file riêng."
+msgid ""
+"Scripts of the active theme, and of its parent theme, stay as separate files."
+msgstr ""
+"Script của giao diện đang dùng và giao diện cha của nó vẫn là các file riêng."
 
 #: includes/settings.php:609
 msgid "Leave plugin scripts in place"
@@ -1453,15 +1780,22 @@ msgid "Scripts from other domains"
 msgstr "Script từ các tên miền khác"
 
 #: includes/settings.php:637
-msgid "Off (recommended): analytics, ads, social and other third-party scripts keep loading from their own servers, where they stay up to date. On: they are copied into the combined files."
-msgstr "Tắt (khuyến nghị): các script phân tích, quảng cáo, mạng xã hội và script bên thứ ba khác tiếp tục tải từ máy chủ riêng của chúng, nơi chúng luôn được cập nhật. Bật: chúng được sao chép vào các file đã gộp."
+msgid ""
+"Off (recommended): analytics, ads, social and other third-party scripts keep "
+"loading from their own servers, where they stay up to date. On: they are "
+"copied into the combined files."
+msgstr ""
+"Tắt (khuyến nghị): các script phân tích, quảng cáo, mạng xã hội và script "
+"bên thứ ba khác tiếp tục tải từ máy chủ riêng của chúng, nơi chúng luôn được "
+"cập nhật. Bật: chúng được sao chép vào các file đã gộp."
 
 #: includes/settings.php:644
 msgid "Minify scripts"
 msgstr "Thu nhỏ script"
 
 #: includes/settings.php:644
-msgid "Removes spaces and comments from the combined scripts, so they weigh less."
+msgid ""
+"Removes spaces and comments from the combined scripts, so they weigh less."
 msgstr "Xoá khoảng trắng và chú thích khỏi các script đã gộp để chúng nhẹ hơn."
 
 #: includes/settings.php:658 includes/settings.php:687
@@ -1474,27 +1808,46 @@ msgstr "Quy tắc máy chủ"
 
 #: includes/settings.php:661
 msgid "nginx is serving cached pages with the current rules."
-msgstr "nginx đang phục vụ các trang trong bộ nhớ đệm bằng các quy tắc hiện tại."
+msgstr ""
+"nginx đang phục vụ các trang trong bộ nhớ đệm bằng các quy tắc hiện tại."
 
 #: includes/settings.php:662
 msgid "After changing settings, reload nginx so it reads the updated rules."
-msgstr "Sau khi thay đổi cài đặt, hãy tải lại nginx để nó đọc các quy tắc đã cập nhật."
+msgstr ""
+"Sau khi thay đổi cài đặt, hãy tải lại nginx để nó đọc các quy tắc đã cập "
+"nhật."
 
 #: includes/settings.php:666
-msgid "nginx is running an older version of the Flash Cache rules. Reload nginx to apply the current settings."
-msgstr "nginx đang chạy một phiên bản cũ hơn của quy tắc Flash Cache. Hãy tải lại nginx để áp dụng cài đặt hiện tại."
+msgid ""
+"nginx is running an older version of the Flash Cache rules. Reload nginx to "
+"apply the current settings."
+msgstr ""
+"nginx đang chạy một phiên bản cũ hơn của quy tắc Flash Cache. Hãy tải lại "
+"nginx để áp dụng cài đặt hiện tại."
 
 #: includes/settings.php:669
-msgid "The site could not be reached to check whether nginx reads the Flash Cache rules."
-msgstr "Không thể truy cập trang web để kiểm tra xem nginx có đọc quy tắc Flash Cache không."
+msgid ""
+"The site could not be reached to check whether nginx reads the Flash Cache "
+"rules."
+msgstr ""
+"Không thể truy cập trang web để kiểm tra xem nginx có đọc quy tắc Flash "
+"Cache không."
 
 #: includes/settings.php:669
-msgid "nginx is not reading the Flash Cache rules yet: pages are cached but still built by PHP."
-msgstr "nginx chưa đọc quy tắc Flash Cache: các trang đã nằm trong bộ nhớ đệm nhưng vẫn do PHP dựng."
+msgid ""
+"nginx is not reading the Flash Cache rules yet: pages are cached but still "
+"built by PHP."
+msgstr ""
+"nginx chưa đọc quy tắc Flash Cache: các trang đã nằm trong bộ nhớ đệm nhưng "
+"vẫn do PHP dựng."
 
 #: includes/settings.php:670
-msgid "Add this line inside the server { } block of your site, before its location rules, and reload nginx:"
-msgstr "Thêm dòng này vào bên trong khối server { } của trang web bạn, trước các quy tắc location của nó, rồi tải lại nginx:"
+msgid ""
+"Add this line inside the server { } block of your site, before its location "
+"rules, and reload nginx:"
+msgstr ""
+"Thêm dòng này vào bên trong khối server { } của trang web bạn, trước các quy "
+"tắc location của nó, rồi tải lại nginx:"
 
 #: includes/settings.php:672 includes/settings.php:703
 msgid "Copied"
@@ -1505,28 +1858,51 @@ msgid "Copy"
 msgstr "Sao chép"
 
 #: includes/settings.php:673
-msgid "Flash Cache keeps that file up to date; reload nginx after changing settings."
-msgstr "Flash Cache giữ file đó luôn cập nhật; hãy tải lại nginx sau khi thay đổi cài đặt."
+msgid ""
+"Flash Cache keeps that file up to date; reload nginx after changing settings."
+msgstr ""
+"Flash Cache giữ file đó luôn cập nhật; hãy tải lại nginx sau khi thay đổi "
+"cài đặt."
 
 #: includes/settings.php:682
 msgid "OpenLiteSpeed is serving cached pages with the current rules."
-msgstr "OpenLiteSpeed đang phục vụ các trang trong bộ nhớ đệm bằng các quy tắc hiện tại."
+msgstr ""
+"OpenLiteSpeed đang phục vụ các trang trong bộ nhớ đệm bằng các quy tắc hiện "
+"tại."
 
 #: includes/settings.php:683
-msgid "OpenLiteSpeed reads .htaccess only when it restarts: restart it after changing settings."
-msgstr "OpenLiteSpeed chỉ đọc .htaccess khi khởi động lại: hãy khởi động lại nó sau khi thay đổi cài đặt."
+msgid ""
+"OpenLiteSpeed reads .htaccess only when it restarts: restart it after "
+"changing settings."
+msgstr ""
+"OpenLiteSpeed chỉ đọc .htaccess khi khởi động lại: hãy khởi động lại nó sau "
+"khi thay đổi cài đặt."
 
 #: includes/settings.php:685
-msgid "The site could not be reached to check whether OpenLiteSpeed runs the current Flash Cache rules."
-msgstr "Không thể truy cập trang web để kiểm tra xem OpenLiteSpeed có chạy quy tắc Flash Cache hiện tại không."
+msgid ""
+"The site could not be reached to check whether OpenLiteSpeed runs the "
+"current Flash Cache rules."
+msgstr ""
+"Không thể truy cập trang web để kiểm tra xem OpenLiteSpeed có chạy quy tắc "
+"Flash Cache hiện tại không."
 
 #: includes/settings.php:685
-msgid "OpenLiteSpeed is not running the current Flash Cache rules yet. Restart it to apply them: Graceful Restart in WebAdmin, or the LiteSpeed restart of your hosting panel."
-msgstr "OpenLiteSpeed chưa chạy quy tắc Flash Cache hiện tại. Hãy khởi động lại để áp dụng: Graceful Restart trong WebAdmin, hoặc nút khởi động lại LiteSpeed của bảng điều khiển hosting."
+msgid ""
+"OpenLiteSpeed is not running the current Flash Cache rules yet. Restart it "
+"to apply them: Graceful Restart in WebAdmin, or the LiteSpeed restart of "
+"your hosting panel."
+msgstr ""
+"OpenLiteSpeed chưa chạy quy tắc Flash Cache hiện tại. Hãy khởi động lại để "
+"áp dụng: Graceful Restart trong WebAdmin, hoặc nút khởi động lại LiteSpeed "
+"của bảng điều khiển hosting."
 
 #: includes/settings.php:686
-msgid "Required: until then, pages follow the rules OpenLiteSpeed loaded last, or are built by PHP."
-msgstr "Bắt buộc: cho đến lúc đó, các trang theo các quy tắc mà OpenLiteSpeed tải lần gần nhất, hoặc do PHP dựng."
+msgid ""
+"Required: until then, pages follow the rules OpenLiteSpeed loaded last, or "
+"are built by PHP."
+msgstr ""
+"Bắt buộc: cho đến lúc đó, các trang theo các quy tắc mà OpenLiteSpeed tải "
+"lần gần nhất, hoặc do PHP dựng."
 
 #: includes/settings.php:695
 msgid "Optional: browser cache headers"
@@ -1535,34 +1911,72 @@ msgstr "Không bắt buộc: header bộ nhớ đệm của trình duyệt"
 #. translators: %s: browser cache time, such as "1 day".
 #: includes/settings.php:697
 #, php-format
-msgid "Cached pages already work without this. OpenLiteSpeed ignores the headers in .htaccess, so browsers get no caching instructions for them. Add this context to the virtual host of your site to let browsers keep each page for %s, so return visits load faster, then restart OpenLiteSpeed:"
-msgstr "Các trang trong bộ nhớ đệm đã hoạt động mà không cần điều này. OpenLiteSpeed bỏ qua các header trong .htaccess, nên trình duyệt không nhận hướng dẫn bộ nhớ đệm cho chúng. Hãy thêm ngữ cảnh này vào virtual host của trang web bạn để trình duyệt giữ mỗi trang trong %s, giúp các lượt truy cập lại tải nhanh hơn, rồi khởi động lại OpenLiteSpeed:"
+msgid ""
+"Cached pages already work without this. OpenLiteSpeed ignores the headers "
+"in .htaccess, so browsers get no caching instructions for them. Add this "
+"context to the virtual host of your site to let browsers keep each page for "
+"%s, so return visits load faster, then restart OpenLiteSpeed:"
+msgstr ""
+"Các trang trong bộ nhớ đệm đã hoạt động mà không cần điều này. OpenLiteSpeed "
+"bỏ qua các header trong .htaccess, nên trình duyệt không nhận hướng dẫn bộ "
+"nhớ đệm cho chúng. Hãy thêm ngữ cảnh này vào virtual host của trang web bạn "
+"để trình duyệt giữ mỗi trang trong %s, giúp các lượt truy cập lại tải nhanh "
+"hơn, rồi khởi động lại OpenLiteSpeed:"
 
 #. translators: %s: a header line for the OpenLiteSpeed configuration.
 #: includes/settings.php:701
 #, php-format
-msgid "For \"Redirect HTTP to HTTPS\", also add %s to the Header Operations of the / context."
-msgstr "Với “Chuyển hướng HTTP sang HTTPS”, hãy thêm cả %s vào các thao tác header của ngữ cảnh /."
+msgid ""
+"For \"Redirect HTTP to HTTPS\", also add %s to the Header Operations of "
+"the / context."
+msgstr ""
+"Với “Chuyển hướng HTTP sang HTTPS”, hãy thêm cả %s vào các thao tác header "
+"của ngữ cảnh /."
 
 #: includes/settings.php:704
 msgid "Dismiss until the next update"
 msgstr "Bỏ qua đến lần cập nhật tiếp theo"
 
 #: includes/settings.php:727
-msgid "A difference between the rules in your <strong>nginx.conf</strong> file and the Flash Cache rules has been found. This could be simple whitespace differences, but you should compare the rules in the file with those below as soon as possible. Click the &#8217;Update Rules&#8217; button to update the rules."
-msgstr "Đã tìm thấy sự khác biệt giữa các quy tắc trong file <strong>nginx.conf</strong> của bạn và các quy tắc Flash Cache. Có thể chỉ là khác biệt khoảng trắng, nhưng bạn nên so sánh các quy tắc trong file với các quy tắc bên dưới càng sớm càng tốt. Hãy click nút &#8217;Cập nhật quy tắc&#8217; để cập nhật các quy tắc."
+msgid ""
+"A difference between the rules in your <strong>nginx.conf</strong> file and "
+"the Flash Cache rules has been found. This could be simple whitespace "
+"differences, but you should compare the rules in the file with those below "
+"as soon as possible. Click the &#8217;Update Rules&#8217; button to update "
+"the rules."
+msgstr ""
+"Đã tìm thấy sự khác biệt giữa các quy tắc trong file <strong>nginx.conf</"
+"strong> của bạn và các quy tắc Flash Cache. Có thể chỉ là khác biệt khoảng "
+"trắng, nhưng bạn nên so sánh các quy tắc trong file với các quy tắc bên dưới "
+"càng sớm càng tốt. Hãy click nút &#8217;Cập nhật quy tắc&#8217; để cập nhật "
+"các quy tắc."
 
 #: includes/settings.php:729
-msgid "A difference between the rules in your <strong>.htaccess</strong> file and the plugin rewrite rules has been found. This could be simple whitespace differences, but you should compare the rules in the file with those below as soon as possible. Click the &#8217;Update Rules&#8217; button to update the rules."
-msgstr "Đã tìm thấy sự khác biệt giữa các quy tắc trong file <strong>.htaccess</strong> của bạn và các quy tắc rewrite của plugin. Có thể chỉ là khác biệt khoảng trắng, nhưng bạn nên so sánh các quy tắc trong file với các quy tắc bên dưới càng sớm càng tốt. Hãy click nút &#8217;Cập nhật quy tắc&#8217; để cập nhật các quy tắc."
+msgid ""
+"A difference between the rules in your <strong>.htaccess</strong> file and "
+"the plugin rewrite rules has been found. This could be simple whitespace "
+"differences, but you should compare the rules in the file with those below "
+"as soon as possible. Click the &#8217;Update Rules&#8217; button to update "
+"the rules."
+msgstr ""
+"Đã tìm thấy sự khác biệt giữa các quy tắc trong file <strong>.htaccess</"
+"strong> của bạn và các quy tắc rewrite của plugin. Có thể chỉ là khác biệt "
+"khoảng trắng, nhưng bạn nên so sánh các quy tắc trong file với các quy tắc "
+"bên dưới càng sớm càng tốt. Hãy click nút &#8217;Cập nhật quy tắc&#8217; để "
+"cập nhật các quy tắc."
 
 #: includes/settings.php:739
 msgid "Update Rules"
 msgstr "Cập nhật quy tắc"
 
 #: includes/settings.php:785
-msgid "The cache folder must be a folder inside the site, such as flash_cache/, outside the WordPress folders. The current folder was kept."
-msgstr "Thư mục bộ nhớ đệm phải là một thư mục bên trong trang web, chẳng hạn flash_cache/, nằm ngoài các thư mục của WordPress. Thư mục hiện tại đã được giữ lại."
+msgid ""
+"The cache folder must be a folder inside the site, such as flash_cache/, "
+"outside the WordPress folders. The current folder was kept."
+msgstr ""
+"Thư mục bộ nhớ đệm phải là một thư mục bên trong trang web, chẳng hạn "
+"flash_cache/, nằm ngoài các thư mục của WordPress. Thư mục hiện tại đã được "
+"giữ lại."
 
 #: includes/settings.php:832
 msgid "Web server rules updated"
@@ -1630,119 +2044,124 @@ msgstr "Đếm lại"
 
 #: includes/integrations.php:264
 msgid "Integrations: never cached"
-msgstr ""
+msgstr "Tích hợp: không bao giờ lưu bộ nhớ đệm"
 
 #: includes/integrations.php:308
 #, php-format
 msgid "Flash Cache found %s."
-msgstr ""
-
-#: includes/integrations.php:309
-msgid "Keep personal pages, such as carts, checkouts and accounts, out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the site stays cached."
-msgstr ""
+msgstr "Flash Cache đã tìm thấy %s."
 
 #: includes/integrations.php:310 includes/integrations.php:382
 msgid "Apply recommended settings"
-msgstr ""
+msgstr "Áp dụng cài đặt khuyến nghị"
 
 #: includes/integrations.php:311
 msgid "Review first"
-msgstr ""
+msgstr "Xem trước"
 
 #: includes/integrations.php:312
 msgid "Not now"
-msgstr ""
+msgstr "Để sau"
 
 #: includes/integrations.php:318
 msgid "The plugin Flash Cache was set up for is no longer active."
-msgstr ""
+msgstr "Plugin mà Flash Cache đã được thiết lập cho không còn hoạt động."
 
 #: includes/integrations.php:319
 msgid "Remove its settings"
-msgstr ""
+msgstr "Xoá cài đặt của nó"
 
 #: includes/integrations.php:326
-msgid "Recommended settings applied. The cache was emptied and fills again as visitors arrive."
-msgstr ""
+msgid ""
+"Recommended settings applied. The cache was emptied and fills again as "
+"visitors arrive."
+msgstr "Đã áp dụng cài đặt khuyến nghị. Bộ nhớ đệm đã được làm trống và sẽ đầy lại khi khách truy cập đến."
 
 #: includes/integrations.php:344
 msgid "The integration settings were removed."
-msgstr ""
+msgstr "Cài đặt tích hợp đã được xoá."
 
 #: includes/integrations.php:353 includes/integrations.php:364
 #: includes/integrations.php:388
 msgid "Integrations"
-msgstr ""
+msgstr "Tích hợp"
 
 #: includes/integrations.php:394
 msgid "Detected"
-msgstr ""
+msgstr "Đã phát hiện"
 
 #: includes/integrations.php:396
 msgid "No supported plugin is active."
-msgstr ""
+msgstr "Không có plugin được hỗ trợ nào đang hoạt động."
 
 #: includes/integrations.php:403
 #, php-format
 msgid "recommended settings applied on %s"
-msgstr ""
+msgstr "đã áp dụng cài đặt khuyến nghị vào %s"
 
 #: includes/integrations.php:407
 msgid "recommended settings not applied"
-msgstr ""
+msgstr "chưa áp dụng cài đặt khuyến nghị"
 
 #: includes/integrations.php:411
-msgid "Personal pages, such as carts, checkouts and accounts, change from one visitor to the next, so they must never be stored. Everything else, such as your shop, products and categories, stays cached."
-msgstr ""
+msgid ""
+"Personal pages, such as carts, checkouts and accounts, change from one "
+"visitor to the next, so they must never be stored. Everything else, such as "
+"your shop, products and categories, stays cached."
+msgstr "Các trang cá nhân, như giỏ hàng, thanh toán và tài khoản, khác nhau giữa từng khách nên không bao giờ được lưu. Mọi thứ còn lại, như cửa hàng, sản phẩm và danh mục của bạn, vẫn nằm trong bộ nhớ đệm."
 
 #: includes/integrations.php:413
 msgid "A page changed since these settings were applied."
-msgstr ""
+msgstr "Một trang đã thay đổi kể từ khi các cài đặt này được áp dụng."
 
 #: includes/integrations.php:413
 msgid "Update the addresses"
-msgstr ""
+msgstr "Cập nhật các địa chỉ"
 
 #: includes/integrations.php:382
 msgid "Reset to recommended"
-msgstr ""
+msgstr "Đặt lại về khuyến nghị"
 
 #: includes/integrations.php:384
 msgid "Remove these settings"
-msgstr ""
+msgstr "Xoá các cài đặt này"
 
 #: includes/integrations.php:422
 msgid "Never cached"
-msgstr ""
+msgstr "Không bao giờ lưu bộ nhớ đệm"
 
 #: includes/integrations.php:427
 #, php-format
-msgid "They live in the pattern “%s”, first in the list. You can edit it like any other pattern."
-msgstr ""
+msgid ""
+"They live in the pattern “%s”, first in the list. You can edit it like any "
+"other pattern."
+msgstr "Chúng nằm trong mẫu “%s”, đứng đầu danh sách. Bạn có thể chỉnh sửa nó như mọi mẫu khác."
 
 #: includes/integrations.php:427
 msgid "Lines you add to it stay until you use “Reset to recommended”."
-msgstr ""
+msgstr "Các dòng bạn thêm sẽ được giữ cho đến khi bạn dùng “Đặt lại về khuyến nghị”."
 
 #: includes/integrations.php:432
 msgid "Visitors sent to the live site"
-msgstr ""
+msgstr "Khách được chuyển đến trang trực tiếp"
 
 #: includes/integrations.php:436
-msgid "A visitor with one of these cookies, such as a cart, always gets the live page. Edit the list in Advanced options."
-msgstr ""
+msgid ""
+"A visitor with one of these cookies, such as a cart, always gets the live "
+"page. Edit the list in Advanced options."
+msgstr "Khách có một trong các cookie này, chẳng hạn của giỏ hàng, luôn nhận trang trực tiếp. Chỉnh sửa danh sách trong Tuỳ chọn nâng cao."
 
 #: includes/integrations.php:439
 msgid "On: pages that ask not to be cached are not stored."
-msgstr ""
+msgstr "Bật: các trang yêu cầu không được lưu vào bộ nhớ đệm sẽ không được lưu."
 
 #: includes/integrations.php:439
 msgid "Off."
-msgstr ""
+msgstr "Tắt."
 
 #: includes/integrations.php:440
 msgid "Change in Advanced options"
-msgstr ""
+msgstr "Thay đổi trong Tuỳ chọn nâng cao"
 
 #. translators: %d: number of people who asked for it.
 #: includes/votes.php:86
@@ -1757,7 +2176,9 @@ msgstr "Bạn có dùng LiteSpeed Enterprise không?"
 
 #: includes/votes.php:138
 msgid "We are evaluating a faster mode for it. Tell us if you would use it."
-msgstr "Chúng tôi đang cân nhắc một chế độ nhanh hơn cho nó. Hãy cho chúng tôi biết nếu bạn sẽ dùng."
+msgstr ""
+"Chúng tôi đang cân nhắc một chế độ nhanh hơn cho nó. Hãy cho chúng tôi biết "
+"nếu bạn sẽ dùng."
 
 #: includes/votes.php:139
 msgid "Tell us"
@@ -1768,16 +2189,29 @@ msgid "Are you using or want to use LiteSpeed Enterprise?"
 msgstr "Bạn đang dùng hoặc muốn dùng LiteSpeed Enterprise?"
 
 #: includes/votes.php:152
-msgid "We are evaluating a faster mode for LiteSpeed Enterprise. If enough people ask for it, we will build it. Press the button to let us know you are interested and add one more to the list."
-msgstr "Chúng tôi đang cân nhắc một chế độ nhanh hơn cho LiteSpeed Enterprise. Nếu đủ nhiều người yêu cầu, chúng tôi sẽ xây dựng nó. Nhấn nút để cho chúng tôi biết bạn quan tâm và thêm một người nữa vào danh sách."
+msgid ""
+"We are evaluating a faster mode for LiteSpeed Enterprise. If enough people "
+"ask for it, we will build it. Press the button to let us know you are "
+"interested and add one more to the list."
+msgstr ""
+"Chúng tôi đang cân nhắc một chế độ nhanh hơn cho LiteSpeed Enterprise. Nếu "
+"đủ nhiều người yêu cầu, chúng tôi sẽ xây dựng nó. Nhấn nút để cho chúng tôi "
+"biết bạn quan tâm và thêm một người nữa vào danh sách."
 
 #: includes/votes.php:154
 msgid "I'm interested in LiteSpeed Enterprise"
 msgstr "Tôi quan tâm đến LiteSpeed Enterprise"
 
 #: includes/votes.php:155
-msgid "It sends your choice, whether this site runs LiteSpeed Enterprise, the Flash Cache and PHP versions, the site language and a random anonymous ID to flashcache.net: no email and no site address. One vote per site."
-msgstr "Nó gửi lựa chọn của bạn, việc trang web này có chạy LiteSpeed Enterprise không, phiên bản Flash Cache và PHP, ngôn ngữ của trang web và một ID ẩn danh ngẫu nhiên đến flashcache.net: không có email và không có địa chỉ trang web. Mỗi trang web một phiếu."
+msgid ""
+"It sends your choice, whether this site runs LiteSpeed Enterprise, the Flash "
+"Cache and PHP versions, the site language and a random anonymous ID to "
+"flashcache.net: no email and no site address. One vote per site."
+msgstr ""
+"Nó gửi lựa chọn của bạn, việc trang web này có chạy LiteSpeed Enterprise "
+"không, phiên bản Flash Cache và PHP, ngôn ngữ của trang web và một ID ẩn "
+"danh ngẫu nhiên đến flashcache.net: không có email và không có địa chỉ trang "
+"web. Mỗi trang web một phiếu."
 
 #: includes/votes.php:158
 msgid "Thanks, you're on the list."
@@ -1789,7 +2223,9 @@ msgstr "Bạn sẽ dùng nó như thế nào? (không bắt buộc)"
 
 #: includes/votes.php:164
 msgid "Email me when it is ready. I agree to share my email address for that."
-msgstr "Hãy gửi email cho tôi khi nó sẵn sàng. Tôi đồng ý chia sẻ địa chỉ email của mình cho việc đó."
+msgstr ""
+"Hãy gửi email cho tôi khi nó sẵn sàng. Tôi đồng ý chia sẻ địa chỉ email của "
+"mình cho việc đó."
 
 #: includes/votes.php:165
 msgid "Your email"
@@ -1801,32 +2237,139 @@ msgstr "Gửi"
 
 #: includes/codes.php
 msgid "Expiring codes"
-msgstr ""
+msgstr "Mã hết hạn"
 
 #. translators: 1: plugin or theme name, 2: link to a page
 #: includes/codes.php
 #, php-format
 msgid "%1$s, seen on %2$s"
-msgstr ""
+msgstr "%1$s, thấy trên %2$s"
 
 #: includes/codes.php
 msgid "No expiring codes in the pages cached lately."
-msgstr ""
+msgstr "Không có mã hết hạn trong các trang được lưu gần đây."
 
 #: includes/codes.php
 msgid "These codes last 12 to 24 hours. A page cached longer may stop working."
-msgstr ""
+msgstr "Các mã này có hiệu lực từ 12 đến 24 giờ. Một trang nằm trong bộ nhớ đệm lâu hơn có thể ngừng hoạt động."
 
 #: includes/codes.php
 msgid "How to avoid it"
-msgstr ""
+msgstr "Cách tránh"
 
 #: includes/codes.php
 msgid "Flash Cache PRO offers better ways to handle it."
-msgstr ""
+msgstr "Flash Cache PRO cung cấp những cách xử lý tốt hơn."
 
-#~ msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
-#~ msgstr "Mỗi trang được lấy bằng một yêu cầu riêng. Chậm hơn; dùng khi plugin khác xung đột với việc đệm đầu ra."
+#: includes/about.php:165
+msgid "Ready for the plugins you use"
+msgstr "Sẵn sàng cho các plugin bạn dùng"
 
-#~ msgid "Only pages whose URL contains every one of these texts use this pattern."
-#~ msgstr "Chỉ những trang có URL chứa tất cả các văn bản này mới dùng mẫu này."
+#: includes/about.php:166
+msgid ""
+"Some plugins print pages that change from one visitor to the next: a cart, "
+"an account, a referral link. Flash Cache recognises them, keeps those pages "
+"live and sets itself up in one click. Free and complete, like the rest of "
+"Flash Cache."
+msgstr "Một số plugin tạo ra các trang thay đổi theo từng khách: giỏ hàng, tài khoản, liên kết giới thiệu. Flash Cache nhận ra chúng, giữ các trang đó ở dạng trực tiếp và tự thiết lập chỉ với một cú nhấp. Miễn phí và đầy đủ, như phần còn lại của Flash Cache."
+
+#: includes/about.php:168
+msgid "Recognised today"
+msgstr "Được nhận biết hiện nay"
+
+#: includes/about.php:168
+msgid ""
+"WooCommerce, Easy Digital Downloads and AffiliateWP, each with its own "
+"recommended settings."
+msgstr "WooCommerce, Easy Digital Downloads và AffiliateWP, mỗi plugin có cài đặt khuyến nghị riêng."
+
+#: includes/about.php:171
+msgid "Open to more plugins"
+msgstr "Mở cho nhiều plugin hơn"
+
+#: includes/about.php:171
+msgid ""
+"Any plugin can describe its own settings with the flash_cache_integrations "
+"filter, and Flash Cache offers them like the ones it includes."
+msgstr "Bất kỳ plugin nào cũng có thể mô tả cài đặt của mình bằng bộ lọc flash_cache_integrations, và Flash Cache sẽ đề xuất chúng như những plugin đã có sẵn."
+
+#: includes/about.php:187 includes/integrations.php:481
+msgid "Is your plugin not here?"
+msgstr "Không thấy plugin của bạn?"
+
+#: includes/about.php:188
+msgid ""
+"Ask for it, in this order. Whoever makes a plugin knows best which of its "
+"pages must stay live, and one integration then helps every user of that "
+"plugin."
+msgstr "Hãy yêu cầu theo thứ tự này. Người làm ra plugin hiểu rõ nhất những trang nào phải luôn trực tiếp, và một tích hợp sẽ giúp mọi người dùng plugin đó."
+
+#: includes/about.php:190
+msgid "1. Ask the plugin's developer"
+msgstr "1. Nhờ nhà phát triển của plugin"
+
+#: includes/about.php:190
+msgid ""
+"Ask them to add Flash Cache support: a few lines with the "
+"flash_cache_integrations filter describe the pages and cookies of their "
+"plugin. The developer guide shows how."
+msgstr "Hãy nhờ họ thêm hỗ trợ Flash Cache: vài dòng với bộ lọc flash_cache_integrations mô tả các trang và cookie của plugin. Hướng dẫn dành cho nhà phát triển sẽ chỉ cách làm."
+
+#: includes/about.php:191
+msgid "2. As a last resort, ask us"
+msgstr "2. Cách cuối cùng, hãy nhờ chúng tôi"
+
+#: includes/about.php:191
+msgid ""
+"Tell us which plugin you use and which of its pages or cookies are personal. "
+"We will look at adding it to Flash Cache."
+msgstr "Hãy cho chúng tôi biết bạn dùng plugin nào và những trang hoặc cookie nào của nó mang tính cá nhân. Chúng tôi sẽ xem xét việc thêm nó vào Flash Cache."
+
+#: includes/about.php:193 includes/integrations.php:482
+msgid "Developer guide"
+msgstr "Hướng dẫn dành cho nhà phát triển"
+
+#: includes/about.php:193 includes/integrations.php:483
+msgid "Ask us"
+msgstr "Nhờ chúng tôi"
+
+#: includes/about.php:195
+msgid "Review my integrations"
+msgstr "Xem lại các tích hợp của tôi"
+
+#: includes/about.php:195
+msgid "Set up my integrations"
+msgstr "Thiết lập các tích hợp của tôi"
+
+#: includes/integrations.php:348
+msgid ""
+"Keep personal pages, such as carts, checkouts, accounts and referral links, "
+"out of the cache, send visitors with a cart to the live site and stop "
+"storing pages that ask not to be cached, while the rest of the site stays "
+"cached."
+msgstr "Hãy giữ các trang cá nhân, như giỏ hàng, thanh toán, tài khoản và liên kết giới thiệu, ngoài bộ nhớ đệm, chuyển khách có giỏ hàng đến trang trực tiếp và ngừng lưu các trang yêu cầu không được lưu vào bộ nhớ đệm, trong khi phần còn lại của trang web vẫn nằm trong bộ nhớ đệm."
+
+#: includes/integrations.php:482
+msgid ""
+"Ask its developer to add Flash Cache support: a few lines with the "
+"flash_cache_integrations filter describe the pages and cookies of their "
+"plugin."
+msgstr "Hãy nhờ nhà phát triển thêm hỗ trợ Flash Cache: vài dòng với bộ lọc flash_cache_integrations mô tả các trang và cookie của plugin."
+
+#: includes/integrations.php:483
+msgid ""
+"If that is not possible, tell us which plugin you use and which of its pages "
+"or cookies are personal, and we will look at adding it."
+msgstr "Nếu không thể, hãy cho chúng tôi biết bạn dùng plugin nào và những trang hoặc cookie nào của nó mang tính cá nhân, và chúng tôi sẽ xem xét việc thêm nó."
+
+#~ msgid ""
+#~ "Every page is fetched with its own request. Slower; use it when another "
+#~ "plugin conflicts with output buffering."
+#~ msgstr ""
+#~ "Mỗi trang được lấy bằng một yêu cầu riêng. Chậm hơn; dùng khi plugin khác "
+#~ "xung đột với việc đệm đầu ra."
+
+#~ msgid ""
+#~ "Only pages whose URL contains every one of these texts use this pattern."
+#~ msgstr ""
+#~ "Chỉ những trang có URL chứa tất cả các văn bản này mới dùng mẫu này."

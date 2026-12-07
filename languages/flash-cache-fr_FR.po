@@ -14,7 +14,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
 "X-Poedit-Basepath: ..\n"
 "X-Textdomain-Support: yes\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -23,8 +24,12 @@ msgstr ""
 "X-Domain: flash-cache\n"
 
 #: flash_cache.php:151
-msgid "Flash Cache works on single WordPress sites and cannot be activated on a Multisite network."
-msgstr "Flash Cache fonctionne sur les sites WordPress simples et ne peut pas être activé sur un réseau multisite."
+msgid ""
+"Flash Cache works on single WordPress sites and cannot be activated on a "
+"Multisite network."
+msgstr ""
+"Flash Cache fonctionne sur les sites WordPress simples et ne peut pas être "
+"activé sur un réseau multisite."
 
 #: flash_cache.php:151
 msgid "Plugin not activated"
@@ -57,8 +62,12 @@ msgid "The super accelerator for WordPress"
 msgstr "Le super accélérateur pour WordPress"
 
 #: includes/about.php:96
-msgid "Every page of your site becomes a static file that your web server sends straight to the visitor — no PHP, no WordPress, no waiting."
-msgstr "Chaque page de votre site devient un fichier statique que votre serveur web envoie directement au visiteur, sans PHP, sans WordPress, sans attente."
+msgid ""
+"Every page of your site becomes a static file that your web server sends "
+"straight to the visitor — no PHP, no WordPress, no waiting."
+msgstr ""
+"Chaque page de votre site devient un fichier statique que votre serveur web "
+"envoie directement au visiteur, sans PHP, sans WordPress, sans attente."
 
 #: includes/about.php:97
 msgid "★ Rate on WordPress.org"
@@ -82,10 +91,6 @@ msgid "Performance"
 msgstr "Performances"
 
 #: includes/about.php:99
-msgid "Online stores"
-msgstr ""
-
-#: includes/about.php:99
 msgid "Servers"
 msgstr "Serveurs"
 
@@ -98,8 +103,12 @@ msgid "Measured, not promised"
 msgstr "Mesuré, pas promis"
 
 #: includes/about.php:104
-msgid "Home page on our Apache test site (WordPress 7.1, PHP 7.4), warm cache, compared with the same site without any cache plugin."
-msgstr "Page d’accueil de notre site de test Apache (WordPress 7.1, PHP 7.4), cache chaud, comparée au même site sans aucune extension de cache."
+msgid ""
+"Home page on our Apache test site (WordPress 7.1, PHP 7.4), warm cache, "
+"compared with the same site without any cache plugin."
+msgstr ""
+"Page d’accueil de notre site de test Apache (WordPress 7.1, PHP 7.4), cache "
+"chaud, comparée au même site sans aucune extension de cache."
 
 #: includes/about.php:106 includes/about.php:133
 msgid "0.85 ms"
@@ -138,32 +147,48 @@ msgid "Everything your cache needs"
 msgstr "Tout ce dont votre cache a besoin"
 
 #: includes/about.php:111
-msgid "Free and complete: Flash Cache does not hold back its core to sell an upgrade."
-msgstr "Gratuit et complet : Flash Cache ne bride pas son cœur pour vous vendre une mise à niveau."
+msgid ""
+"Free and complete: Flash Cache does not hold back its core to sell an "
+"upgrade."
+msgstr ""
+"Gratuit et complet : Flash Cache ne bride pas son cœur pour vous vendre une "
+"mise à niveau."
 
 #: includes/about.php:113
 msgid "Truly static pages"
 msgstr "De vraies pages statiques"
 
 #: includes/about.php:113
-msgid "Served by the web server's own rules. A fresh page never starts WordPress, not even to check its age."
-msgstr "Servies par les règles du serveur web lui-même. Une page récente ne démarre jamais WordPress, pas même pour vérifier son âge."
+msgid ""
+"Served by the web server's own rules. A fresh page never starts WordPress, "
+"not even to check its age."
+msgstr ""
+"Servies par les règles du serveur web lui-même. Une page récente ne démarre "
+"jamais WordPress, pas même pour vérifier son âge."
 
 #: includes/about.php:114
 msgid "Cache patterns"
 msgstr "Compositions de cache"
 
 #: includes/about.php:114
-msgid "One set of rules for each kind of page, with its own lifetime. Drag them into the order you want."
-msgstr "Un ensemble de règles pour chaque type de page, avec sa propre durée de vie. Faites-les glisser dans l’ordre voulu."
+msgid ""
+"One set of rules for each kind of page, with its own lifetime. Drag them "
+"into the order you want."
+msgstr ""
+"Un ensemble de règles pour chaque type de page, avec sa propre durée de vie. "
+"Faites-les glisser dans l’ordre voulu."
 
 #: includes/about.php:115
 msgid "Background refreshes"
 msgstr "Actualisations en arrière-plan"
 
 #: includes/about.php:115
-msgid "Visitors never meet an empty cache. One refresh per page, however many arrive when it expires."
-msgstr "Les visiteurs ne tombent jamais sur un cache vide. Une seule actualisation par page, quel que soit le nombre de visiteurs à son expiration."
+msgid ""
+"Visitors never meet an empty cache. One refresh per page, however many "
+"arrive when it expires."
+msgstr ""
+"Les visiteurs ne tombent jamais sur un cache vide. Une seule actualisation "
+"par page, quel que soit le nombre de visiteurs à son expiration."
 
 #: includes/about.php:116
 msgid "Preload the site"
@@ -171,39 +196,57 @@ msgstr "Préchargement du site"
 
 #: includes/about.php:116
 msgid "A background crawler warms the cache in small batches you control."
-msgstr "Un robot en arrière-plan réchauffe le cache par petits lots que vous contrôlez."
+msgstr ""
+"Un robot en arrière-plan réchauffe le cache par petits lots que vous "
+"contrôlez."
 
 #: includes/about.php:117
 msgid "Lighter pages"
 msgstr "Des pages plus légères"
 
 #: includes/about.php:117
-msgid "Styles and scripts combined into fewer files, shared by every page, pre-compressed with gzip."
-msgstr "Styles et scripts combinés en moins de fichiers, partagés par toutes les pages et précompressés avec gzip."
+msgid ""
+"Styles and scripts combined into fewer files, shared by every page, pre-"
+"compressed with gzip."
+msgstr ""
+"Styles et scripts combinés en moins de fichiers, partagés par toutes les "
+"pages et précompressés avec gzip."
 
 #: includes/about.php:118
 msgid "Always in the know"
 msgstr "Toujours informé"
 
 #: includes/about.php:118
-msgid "Live statistics of pages, styles, scripts and fonts, loaded instantly at any cache size."
-msgstr "Statistiques en direct des pages, styles, scripts et polices, chargées instantanément quelle que soit la taille du cache."
+msgid ""
+"Live statistics of pages, styles, scripts and fonts, loaded instantly at any "
+"cache size."
+msgstr ""
+"Statistiques en direct des pages, styles, scripts et polices, chargées "
+"instantanément quelle que soit la taille du cache."
 
 #: includes/about.php:119
 msgid "Clean and portable"
 msgstr "Propre et portable"
 
 #: includes/about.php:119
-msgid "No drop-in files, no wp-config.php changes. Deactivate it and the rules and the cache are gone."
-msgstr "Pas de fichiers drop-in, pas de modification de wp-config.php. Si vous la désactivez, les règles et le cache disparaissent."
+msgid ""
+"No drop-in files, no wp-config.php changes. Deactivate it and the rules and "
+"the cache are gone."
+msgstr ""
+"Pas de fichiers drop-in, pas de modification de wp-config.php. Si vous la "
+"désactivez, les règles et le cache disparaissent."
 
 #: includes/about.php:120
 msgid "Made for autoblogs"
 msgstr "Conçu pour les autoblogs"
 
 #: includes/about.php:120
-msgid "Bulk publishing, like a WPeMatico fetch, refreshes the home page and each archive once per batch."
-msgstr "Une publication en masse, comme une récupération WPeMatico, actualise la page d’accueil et chaque archive une seule fois par lot."
+msgid ""
+"Bulk publishing, like a WPeMatico fetch, refreshes the home page and each "
+"archive once per batch."
+msgstr ""
+"Une publication en masse, comme une récupération WPeMatico, actualise la "
+"page d’accueil et chaque archive une seule fois par lot."
 
 #: includes/about.php:120
 msgid "Let's autoblog →"
@@ -214,8 +257,13 @@ msgid "Go further with Pro"
 msgstr "Allez plus loin avec Pro"
 
 #: includes/about.php:121
-msgid "Live blocks and widgets, shared widget cache, minify, local fonts and more. Not required, but it keeps the free plugin growing."
-msgstr "Blocs et widgets en direct, cache de widgets partagé, minification, polices locales et plus encore. Pas obligatoire, mais cela aide l’extension gratuite à grandir."
+msgid ""
+"Live blocks and widgets, shared widget cache, minify, local fonts and more. "
+"Not required, but it keeps the free plugin growing."
+msgstr ""
+"Blocs et widgets en direct, cache de widgets partagé, minification, polices "
+"locales et plus encore. Pas obligatoire, mais cela aide l’extension gratuite "
+"à grandir."
 
 #: includes/about.php:121
 msgid "Compare Free vs Pro →"
@@ -226,8 +274,12 @@ msgid "Same server, with and without Flash Cache"
 msgstr "Le même serveur, avec et sans Flash Cache"
 
 #: includes/about.php:129
-msgid "Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, home page, ApacheBench 3,000 requests at 10 concurrent. Bars start at the same baseline."
-msgstr "Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, page d’accueil, ApacheBench avec 3 000 requêtes dont 10 simultanées. Les barres partent de la même base."
+msgid ""
+"Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, home page, ApacheBench 3,000 "
+"requests at 10 concurrent. Bars start at the same baseline."
+msgstr ""
+"Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, page d’accueil, ApacheBench "
+"avec 3 000 requêtes dont 10 simultanées. Les barres partent de la même base."
 
 #: includes/about.php:131
 msgid "Time to first byte"
@@ -274,24 +326,39 @@ msgid "Honest reading:"
 msgstr "Lecture honnête :"
 
 #: includes/about.php:148
-msgid "against plugins that also serve static files, raw speed is equal. Flash Cache sends 7–9× fewer bytes per visit, lets the browser keep the page for a day, and keeps itself up to date when you publish — all by default."
-msgstr "face aux extensions qui servent aussi des fichiers statiques, la vitesse brute est la même. Flash Cache envoie 7 à 9 fois moins d’octets par visite, laisse le navigateur garder la page un jour et se tient à jour tout seul à chaque publication, le tout par défaut."
+msgid ""
+"against plugins that also serve static files, raw speed is equal. Flash "
+"Cache sends 7–9× fewer bytes per visit, lets the browser keep the page for a "
+"day, and keeps itself up to date when you publish — all by default."
+msgstr ""
+"face aux extensions qui servent aussi des fichiers statiques, la vitesse "
+"brute est la même. Flash Cache envoie 7 à 9 fois moins d’octets par visite, "
+"laisse le navigateur garder la page un jour et se tient à jour tout seul à "
+"chaque publication, le tout par défaut."
 
 #: includes/about.php:149
 msgid "Even faster with Pro"
 msgstr "Encore plus rapide avec Pro"
 
 #: includes/about.php:150
-msgid "Optimizations that add performance on top of the free plugin, and fund its development."
-msgstr "Des optimisations qui ajoutent des performances à l’extension gratuite et financent son développement."
+msgid ""
+"Optimizations that add performance on top of the free plugin, and fund its "
+"development."
+msgstr ""
+"Des optimisations qui ajoutent des performances à l’extension gratuite et "
+"financent son développement."
 
 #: includes/about.php:152
 msgid "Minify CSS and JavaScript"
 msgstr "Minifier le CSS et le JavaScript"
 
 #: includes/about.php:152
-msgid "The combined files lose spaces and comments, so every visit carries fewer bytes."
-msgstr "Les fichiers combinés perdent espaces et commentaires, donc chaque visite transporte moins d’octets."
+msgid ""
+"The combined files lose spaces and comments, so every visit carries fewer "
+"bytes."
+msgstr ""
+"Les fichiers combinés perdent espaces et commentaires, donc chaque visite "
+"transporte moins d’octets."
 
 #: includes/about.php:153 includes/about.php:220
 msgid "Google Fonts on your server"
@@ -299,31 +366,44 @@ msgstr "Google Fonts sur votre serveur"
 
 #: includes/about.php:153
 msgid "Fewer requests to other sites and no wait for third-party hosts."
-msgstr "Moins de requêtes vers d’autres sites et plus d’attente des hôtes tiers."
+msgstr ""
+"Moins de requêtes vers d’autres sites et plus d’attente des hôtes tiers."
 
 #: includes/about.php:154 includes/about.php:222 includes/settings.php:520
 msgid "Shared widget cache"
 msgstr "Cache de widgets partagé"
 
 #: includes/about.php:154
-msgid "Widgets that look the same on every page are built once and shared, so rebuilding pages is cheaper."
-msgstr "Les widgets identiques sur toutes les pages sont construits une fois et partagés, ce qui rend la reconstruction des pages moins coûteuse."
+msgid ""
+"Widgets that look the same on every page are built once and shared, so "
+"rebuilding pages is cheaper."
+msgstr ""
+"Les widgets identiques sur toutes les pages sont construits une fois et "
+"partagés, ce qui rend la reconstruction des pages moins coûteuse."
 
 #: includes/about.php:155
 msgid "Live blocks without losing the cache"
 msgstr "Blocs en direct sans perdre le cache"
 
 #: includes/about.php:155
-msgid "Only the marked block or widget renders on each visit, even refreshed every few minutes. The rest stays static."
-msgstr "Uniquement le bloc ou le widget marqué est rendu à chaque visite, même actualisé toutes les quelques minutes. Le reste reste statique."
+msgid ""
+"Only the marked block or widget renders on each visit, even refreshed every "
+"few minutes. The rest stays static."
+msgstr ""
+"Uniquement le bloc ou le widget marqué est rendu à chaque visite, même "
+"actualisé toutes les quelques minutes. Le reste reste statique."
 
 #: includes/about.php:156 includes/about.php:223
 msgid "Scripts in place, plugin by plugin"
 msgstr "Scripts en place, extension par extension"
 
 #: includes/about.php:156
-msgid "Keep a problematic plugin's scripts out of the combined file without giving up optimization for the rest."
-msgstr "Laissez hors du fichier combiné les scripts d’une extension problématique sans renoncer à l’optimisation du reste."
+msgid ""
+"Keep a problematic plugin's scripts out of the combined file without giving "
+"up optimization for the rest."
+msgstr ""
+"Laissez hors du fichier combiné les scripts d’une extension problématique "
+"sans renoncer à l’optimisation du reste."
 
 #: includes/about.php:157
 msgid "Clear or rebuild a single post"
@@ -331,115 +411,120 @@ msgstr "Vider ou reconstruire une seule publication"
 
 #: includes/about.php:157
 msgid "From the posts list, and automatically when you save."
-msgstr "Depuis la liste des publications, et automatiquement à l’enregistrement."
+msgstr ""
+"Depuis la liste des publications, et automatiquement à l’enregistrement."
 
 #: includes/about.php:163
 msgid "Made for online stores"
-msgstr ""
+msgstr "Conçu pour les boutiques en ligne"
 
 #: includes/about.php:164
-msgid "WooCommerce test store with 27 products, nginx 1.26, WordPress 7.1, PHP 8.5, the shop page, ApacheBench 3,000 requests at 10 concurrent, compared with the same store without Flash Cache."
-msgstr ""
+msgid ""
+"WooCommerce test store with 27 products, nginx 1.26, WordPress 7.1, PHP 8.5, "
+"the shop page, ApacheBench 3,000 requests at 10 concurrent, compared with "
+"the same store without Flash Cache."
+msgstr "Boutique de test WooCommerce avec 27 produits, nginx 1.26, WordPress 7.1, PHP 8.5, page boutique, ApacheBench avec 3 000 requêtes à 10 simultanées, comparée à la même boutique sans Flash Cache."
 
 #: includes/about.php:166
 msgid "shop page requests per second"
-msgstr ""
+msgstr "requêtes par seconde sur la page boutique"
 
 #: includes/about.php:166
 msgid "50 without cache"
-msgstr ""
+msgstr "50 sans cache"
 
 #: includes/about.php:167
 msgid "0.44 ms"
-msgstr ""
+msgstr "0,44 ms"
 
 #: includes/about.php:167
 msgid "per request"
-msgstr ""
+msgstr "par requête"
 
 #: includes/about.php:167
 msgid "99 ms without cache"
-msgstr ""
+msgstr "99 ms sans cache"
 
 #: includes/about.php:168
 msgid "1 click"
-msgstr ""
+msgstr "1 clic"
 
 #: includes/about.php:168
 msgid "to set the store up"
-msgstr ""
+msgstr "pour configurer la boutique"
 
 #: includes/about.php:168
 msgid "and one to reset it"
-msgstr ""
-
-#: includes/about.php:170
-msgid "Fast shop, correct checkout"
-msgstr ""
-
-#: includes/about.php:171
-msgid "WooCommerce and Easy Digital Downloads are recognised automatically. Free and complete, like the rest of Flash Cache."
-msgstr ""
+msgstr "et un pour la réinitialiser"
 
 #: includes/about.php:173
 msgid "Carts, checkouts and accounts stay live"
-msgstr ""
+msgstr "Paniers, paiements et comptes restent en direct"
 
 #: includes/about.php:173
-msgid "Found by the page options of the store plugin and by their shortcodes or blocks, never stored, together with the add-to-cart, listener and download links."
-msgstr ""
+msgid ""
+"Found by the page options of the store plugin and by their shortcodes or "
+"blocks, never stored, together with the add-to-cart, listener and download "
+"links."
+msgstr "Repérés grâce aux options de pages du plugin de boutique et à leurs shortcodes ou blocs, jamais stockés, ainsi que les liens d'ajout au panier, d'écoute et de téléchargement."
 
 #: includes/about.php:174
 msgid "Customers with a cart see the live site"
-msgstr ""
+msgstr "Les clients avec un panier voient le site en direct"
 
 #: includes/about.php:174
-msgid "Everyone else gets the static page. A visitor who adds a product is sent to WordPress until the cart is empty again."
-msgstr ""
+msgid ""
+"Everyone else gets the static page. A visitor who adds a product is sent to "
+"WordPress until the cart is empty again."
+msgstr "Tous les autres reçoivent la page statique. Un visiteur qui ajoute un produit est dirigé vers WordPress jusqu'à ce que son panier soit de nouveau vide."
 
 #: includes/about.php:175
 msgid "Prices and stock stay right"
-msgstr ""
+msgstr "Prix et stocks toujours justes"
 
 #: includes/about.php:175
-msgid "When a price, stock, sale, review or download version changes, even through an import or an order, only the pages that show that product are refreshed, a few at a time on large catalogs."
-msgstr ""
+msgid ""
+"When a price, stock, sale, review or download version changes, even through "
+"an import or an order, only the pages that show that product are refreshed, "
+"a few at a time on large catalogs."
+msgstr "Quand un prix, un stock, une promotion, un avis ou une version de téléchargement change, même par un import ou une commande, seules les pages qui affichent ce produit sont actualisées, quelques-unes à la fois sur les grands catalogues."
 
 #: includes/about.php:176
 msgid "One-click setup"
-msgstr ""
+msgstr "Configuration en un clic"
 
 #: includes/about.php:176
-msgid "A notice offers the recommended settings and the Integrations screen shows what they do. “Reset to recommended” brings them back after any change."
-msgstr ""
+msgid ""
+"A notice offers the recommended settings and the Integrations screen shows "
+"what they do. “Reset to recommended” brings them back after any change."
+msgstr "Une notification propose les réglages recommandés et l'écran Intégrations montre ce qu'ils font. « Rétablir les réglages recommandés » les remet en place après toute modification."
 
 #: includes/about.php:177
 msgid "Respects other plugins"
-msgstr ""
+msgstr "Respecte les autres plugins"
 
 #: includes/about.php:177
-msgid "Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not stored: ready for memberships, courses and bookings too."
-msgstr ""
-
-#: includes/about.php:180
-msgid "Review my store settings"
-msgstr ""
-
-#: includes/about.php:180
-msgid "Set up my store"
-msgstr ""
+msgid ""
+"Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not "
+"stored: ready for memberships, courses and bookings too."
+msgstr "Les pages qui demandent à ne pas être mises en cache (DONOTCACHEPAGE, no-store, private) ne sont pas stockées : idéal aussi pour les abonnements, les cours et les réservations."
 
 #: includes/about.php:186
 msgid "Works where your site runs"
 msgstr "Fonctionne là où tourne votre site"
 
 #: includes/about.php:187
-msgid "Flash Cache writes the rules for your server and tells you whether it is running them."
-msgstr "Flash Cache écrit les règles de votre serveur et vous dit s’il les applique."
+msgid ""
+"Flash Cache writes the rules for your server and tells you whether it is "
+"running them."
+msgstr ""
+"Flash Cache écrit les règles de votre serveur et vous dit s’il les applique."
 
 #: includes/about.php:189
 msgid "Rules written to .htaccess in their own marked blocks. Zero setup."
-msgstr "Règles écrites dans .htaccess dans leurs propres blocs repérés. Aucune configuration."
+msgstr ""
+"Règles écrites dans .htaccess dans leurs propres blocs repérés. Aucune "
+"configuration."
 
 #: includes/about.php:189 includes/about.php:190
 msgid "automatic"
@@ -450,8 +535,12 @@ msgid "Enterprise: same .htaccess rules, same static speed."
 msgstr "Enterprise : mêmes règles .htaccess, même vitesse statique."
 
 #: includes/about.php:191
-msgid "Cached pages straight from disk, compressed by the server. 48,000+ req/s measured."
-msgstr "Pages en cache servies directement depuis le disque et compressées par le serveur. Plus de 48 000 requêtes/s mesurées."
+msgid ""
+"Cached pages straight from disk, compressed by the server. 48,000+ req/s "
+"measured."
+msgstr ""
+"Pages en cache servies directement depuis le disque et compressées par le "
+"serveur. Plus de 48 000 requêtes/s mesurées."
 
 #: includes/about.php:191
 msgid "restart once"
@@ -459,23 +548,36 @@ msgstr "redémarrer une fois"
 
 #: includes/about.php:192
 msgid "Copy the ready-made block into your server config and reload."
-msgstr "Copiez le bloc prêt à l’emploi dans la configuration de votre serveur et rechargez."
+msgstr ""
+"Copiez le bloc prêt à l’emploi dans la configuration de votre serveur et "
+"rechargez."
 
 #: includes/about.php:192
 msgid "copy & paste"
 msgstr "copier-coller"
 
 #: includes/about.php:195
-msgid "PHP 7.2 or later · WordPress 5.9 or later · single sites · tested with WPeMatico and its add-ons."
-msgstr "PHP 7.2 ou ultérieur · WordPress 5.9 ou ultérieur · sites simples · testé avec WPeMatico et ses extensions."
+msgid ""
+"PHP 7.2 or later · WordPress 5.9 or later · single sites · tested with "
+"WPeMatico and its add-ons."
+msgstr ""
+"PHP 7.2 ou ultérieur · WordPress 5.9 ou ultérieur · sites simples · testé "
+"avec WPeMatico et ses extensions."
 
 #: includes/about.php:200
 msgid "You don't need Pro. But it helps a lot."
 msgstr "Vous n’avez pas besoin de Pro. Mais cela aide beaucoup."
 
 #: includes/about.php:201
-msgid "Flash Cache is complete and free. Pro is not required to get the best of it: it adds a few extras, and every license — priced so low on purpose — pays for support and for new improvements to the free plugin."
-msgstr "Flash Cache est complet et gratuit. Pro n’est pas obligatoire pour en tirer le meilleur : il ajoute quelques extras, et chaque licence, à un prix volontairement bas, finance le support et les nouvelles améliorations de l’extension gratuite."
+msgid ""
+"Flash Cache is complete and free. Pro is not required to get the best of it: "
+"it adds a few extras, and every license — priced so low on purpose — pays "
+"for support and for new improvements to the free plugin."
+msgstr ""
+"Flash Cache est complet et gratuit. Pro n’est pas obligatoire pour en tirer "
+"le meilleur : il ajoute quelques extras, et chaque licence, à un prix "
+"volontairement bas, finance le support et les nouvelles améliorations de "
+"l’extension gratuite."
 
 #: includes/about.php:205
 msgid "Static pages served without PHP"
@@ -483,7 +585,8 @@ msgstr "Pages statiques servies sans PHP"
 
 #: includes/about.php:206
 msgid "Cache patterns, lifetimes and PHP mode for query strings"
-msgstr "Compositions de cache, durées de vie et mode PHP pour les chaînes de requête"
+msgstr ""
+"Compositions de cache, durées de vie et mode PHP pour les chaînes de requête"
 
 #: includes/about.php:207
 msgid "Background refresh, preload and instant purge"
@@ -499,15 +602,24 @@ msgstr "Apache, LiteSpeed, OpenLiteSpeed et nginx"
 
 #: includes/about.php:210
 msgid "Pages with query strings cached, without tracking-parameter duplicates"
-msgstr "Pages avec chaînes de requête mises en cache, sans doublons dus aux paramètres de suivi"
+msgstr ""
+"Pages avec chaînes de requête mises en cache, sans doublons dus aux "
+"paramètres de suivi"
 
 #: includes/about.php:211
-msgid "Cache refreshed by itself when you publish, comment or change widgets, menus and themes"
-msgstr "Cache actualisé tout seul lorsque vous publiez, commentez ou modifiez des widgets, menus et thèmes"
+msgid ""
+"Cache refreshed by itself when you publish, comment or change widgets, menus "
+"and themes"
+msgstr ""
+"Cache actualisé tout seul lorsque vous publiez, commentez ou modifiez des "
+"widgets, menus et thèmes"
 
 #: includes/about.php:212
-msgid "Only one refresh per page at a time, so visitors never meet an empty cache"
-msgstr "Une seule actualisation par page à la fois, pour que les visiteurs ne tombent jamais sur un cache vide"
+msgid ""
+"Only one refresh per page at a time, so visitors never meet an empty cache"
+msgstr ""
+"Une seule actualisation par page à la fois, pour que les visiteurs ne "
+"tombent jamais sur un cache vide"
 
 #: includes/about.php:213
 msgid "Browser cache time of your choice"
@@ -531,7 +643,8 @@ msgstr "Minifier le CSS et le JS"
 
 #: includes/about.php:219
 msgid "The combined files lose spaces and comments, so they weigh less."
-msgstr "Les fichiers combinés perdent espaces et commentaires, donc ils pèsent moins."
+msgstr ""
+"Les fichiers combinés perdent espaces et commentaires, donc ils pèsent moins."
 
 #: includes/about.php:220
 msgid "Pages make fewer requests to other sites."
@@ -542,12 +655,20 @@ msgid "Widgets and blocks without cache"
 msgstr "Widgets et blocs sans cache"
 
 #: includes/about.php:221
-msgid "Render a block or legacy widget live on every visit while the page stays cached."
-msgstr "Rendez un bloc ou un ancien widget en direct à chaque visite pendant que la page reste en cache."
+msgid ""
+"Render a block or legacy widget live on every visit while the page stays "
+"cached."
+msgstr ""
+"Rendez un bloc ou un ancien widget en direct à chaque visite pendant que la "
+"page reste en cache."
 
 #: includes/about.php:222
-msgid "Widgets built once and shared by every page; updating them never empties the cache."
-msgstr "Les widgets sont construits une fois et partagés par toutes les pages ; les mettre à jour ne vide jamais le cache."
+msgid ""
+"Widgets built once and shared by every page; updating them never empties the "
+"cache."
+msgstr ""
+"Les widgets sont construits une fois et partagés par toutes les pages ; les "
+"mettre à jour ne vide jamais le cache."
 
 #: includes/about.php:223
 msgid "Leave chosen plugins' scripts where they are."
@@ -558,8 +679,12 @@ msgid "Per-post tools"
 msgstr "Outils par publication"
 
 #: includes/about.php:224
-msgid "Clear a single post's cache from the posts list, and rebuild it when you save."
-msgstr "Videz le cache d’une seule publication depuis la liste des publications et reconstruisez-le à l’enregistrement."
+msgid ""
+"Clear a single post's cache from the posts list, and rebuild it when you "
+"save."
+msgstr ""
+"Videz le cache d’une seule publication depuis la liste des publications et "
+"reconstruisez-le à l’enregistrement."
 
 #: includes/about.php:225
 msgid "Updates and support"
@@ -575,7 +700,9 @@ msgstr "Merci de soutenir Flash Cache"
 
 #: includes/about.php:229
 msgid "Your license funds support and new improvements for the free plugin."
-msgstr "Votre licence finance le support et les nouvelles améliorations de l’extension gratuite."
+msgstr ""
+"Votre licence finance le support et les nouvelles améliorations de "
+"l’extension gratuite."
 
 #: includes/about.php:230
 msgid "Manage your license"
@@ -586,8 +713,12 @@ msgid "Support Flash Cache and unlock the extras"
 msgstr "Soutenez Flash Cache et débloquez les extras"
 
 #: includes/about.php:232
-msgid "Every Pro license funds the free plugin's development. Pick the plan that fits your sites."
-msgstr "Chaque licence Pro finance le développement de l’extension gratuite. Choisissez l’offre adaptée à vos sites."
+msgid ""
+"Every Pro license funds the free plugin's development. Pick the plan that "
+"fits your sites."
+msgstr ""
+"Chaque licence Pro finance le développement de l’extension gratuite. "
+"Choisissez l’offre adaptée à vos sites."
 
 #: includes/about.php:233
 msgid "Get Flash Cache Pro →"
@@ -618,8 +749,15 @@ msgstr "Flash Cache Pro a besoin d’une mise à jour."
 #. translators: 1: installed Pro version, 2: Flash Cache version, 3: Pro version to install.
 #: includes/compat.php:54
 #, php-format
-msgid "Flash Cache Pro %1$s does not work with Flash Cache %2$s: its blocks and widgets without cache may show old content. Update Flash Cache Pro to %3$s or later from the Plugins screen; updates need an active license."
-msgstr "Flash Cache Pro %1$s ne fonctionne pas avec Flash Cache %2$s : ses blocs et widgets sans cache peuvent afficher d’anciens contenus. Mettez à jour Flash Cache Pro vers la version %3$s ou ultérieure depuis l’écran des extensions ; les mises à jour exigent une licence active."
+msgid ""
+"Flash Cache Pro %1$s does not work with Flash Cache %2$s: its blocks and "
+"widgets without cache may show old content. Update Flash Cache Pro to %3$s "
+"or later from the Plugins screen; updates need an active license."
+msgstr ""
+"Flash Cache Pro %1$s ne fonctionne pas avec Flash Cache %2$s : ses blocs et "
+"widgets sans cache peuvent afficher d’anciens contenus. Mettez à jour Flash "
+"Cache Pro vers la version %3$s ou ultérieure depuis l’écran des extensions ; "
+"les mises à jour exigent une licence active."
 
 #: includes/compat.php:59
 msgid "Go to Plugins"
@@ -693,7 +831,9 @@ msgstr "Passer à Pro"
 
 #: includes/functions.php:1199
 msgid "Cache files have been removed to fit the new permalinks structure."
-msgstr "Les fichiers de cache ont été supprimés pour s’adapter à la nouvelle structure des permaliens."
+msgstr ""
+"Les fichiers de cache ont été supprimés pour s’adapter à la nouvelle "
+"structure des permaliens."
 
 #: includes/patterns.php:205
 msgid "Pattern"
@@ -748,20 +888,33 @@ msgid "Pattern Data"
 msgstr "Données de la composition"
 
 #: includes/patterns.php:356
-msgid "This is the fallback pattern: it is always last in the list, so it caches every page that no other pattern takes."
-msgstr "Ceci est la composition de repli : elle est toujours en dernier dans la liste, donc elle met en cache toutes les pages qu’aucune autre composition ne prend."
+msgid ""
+"This is the fallback pattern: it is always last in the list, so it caches "
+"every page that no other pattern takes."
+msgstr ""
+"Ceci est la composition de repli : elle est toujours en dernier dans la "
+"liste, donc elle met en cache toutes les pages qu’aucune autre composition "
+"ne prend."
 
 #: includes/patterns.php:361
 msgid "Page types"
 msgstr "Types de page"
 
 #: includes/patterns.php:365
-msgid "The kinds of pages this pattern applies to; unchecked types are left to the other patterns. Each page follows the first pattern in the Patterns list that applies to it, and the Default pattern is always last."
-msgstr "Les types de page auxquels s’applique cette composition ; les types non cochés sont laissés aux autres compositions. Chaque page suit la première composition de la liste qui s’applique à elle, et la composition par défaut est toujours la dernière."
+msgid ""
+"The kinds of pages this pattern applies to; unchecked types are left to the "
+"other patterns. Each page follows the first pattern in the Patterns list "
+"that applies to it, and the Default pattern is always last."
+msgstr ""
+"Les types de page auxquels s’applique cette composition ; les types non "
+"cochés sont laissés aux autres compositions. Chaque page suit la première "
+"composition de la liste qui s’applique à elle, et la composition par défaut "
+"est toujours la dernière."
 
 #: includes/patterns.php:368
-msgid "A page must be one of the checked types and also meet the URL rules below."
-msgstr ""
+msgid ""
+"A page must be one of the checked types and also meet the URL rules below."
+msgstr "Une page doit être l'un des types cochés et respecter aussi les règles d'URL ci-dessous."
 
 #: includes/patterns.php:367
 msgid "Single posts and pages"
@@ -769,7 +922,8 @@ msgstr "Publications et pages uniques"
 
 #: includes/patterns.php:386
 msgid "With no post type selected, every post type is included."
-msgstr "Si aucun type de publication n’est sélectionné, tous les types sont inclus."
+msgstr ""
+"Si aucun type de publication n’est sélectionné, tous les types sont inclus."
 
 #: includes/patterns.php:388
 msgid "Cache the post when it is published or updated"
@@ -777,7 +931,9 @@ msgstr "Mettre la publication en cache lorsqu’elle est publiée ou mise à jou
 
 #: includes/patterns.php:390
 msgid "Refresh the home page when a post is published or updated"
-msgstr "Actualiser la page d’accueil lorsqu’une publication est publiée ou mise à jour"
+msgstr ""
+"Actualiser la page d’accueil lorsqu’une publication est publiée ou mise à "
+"jour"
 
 #: includes/patterns.php:392
 msgid "Refresh the first page of its categories and tags"
@@ -797,7 +953,9 @@ msgstr "Page des publications (is_home)"
 
 #: includes/patterns.php:404
 msgid "The list of latest posts when the front page is a static page."
-msgstr "La liste des dernières publications lorsque la page d’accueil est une page statique."
+msgstr ""
+"La liste des dernières publications lorsque la page d’accueil est une page "
+"statique."
 
 #: includes/patterns.php:407
 msgid "Categories (is_category)"
@@ -817,7 +975,9 @@ msgstr "Autres archives (is_archive)"
 
 #: includes/patterns.php:417
 msgid "Date archives, custom taxonomies and post type archives."
-msgstr "Archives par date, taxonomies personnalisées et archives de types de publication."
+msgstr ""
+"Archives par date, taxonomies personnalisées et archives de types de "
+"publication."
 
 #: includes/patterns.php:420
 msgid "Feeds (is_feed)"
@@ -833,15 +993,17 @@ msgstr "L’URL doit contenir"
 
 #: includes/patterns.php:437
 msgid "Any of these texts"
-msgstr ""
+msgstr "L'un de ces textes"
 
 #: includes/patterns.php:438
 msgid "All of these texts"
-msgstr ""
+msgstr "Tous ces textes"
 
 #: includes/patterns.php:440
-msgid "Only pages whose URL contains these texts use this pattern. The URL includes its query string, for example “add-to-cart=”."
-msgstr ""
+msgid ""
+"Only pages whose URL contains these texts use this pattern. The URL includes "
+"its query string, for example “add-to-cart=”."
+msgstr "Seules les pages dont l'URL contient ces textes utilisent cette composition. L'URL inclut sa chaîne de requête, par exemple « add-to-cart= »."
 
 #: includes/patterns.php:441 includes/patterns.php:449
 msgid "One text per line."
@@ -852,8 +1014,12 @@ msgid "URL should not contain"
 msgstr "L’URL ne doit pas contenir"
 
 #: includes/patterns.php:448
-msgid "Pages whose URL contains any of these texts skip this pattern, for example “login”."
-msgstr "Les pages dont l’URL contient l’un de ces textes ignorent cette composition, par exemple « login »."
+msgid ""
+"Pages whose URL contains any of these texts skip this pattern, for example "
+"“login”."
+msgstr ""
+"Les pages dont l’URL contient l’un de ces textes ignorent cette composition, "
+"par exemple « login »."
 
 #: includes/patterns.php:456
 msgid "Cache type"
@@ -864,40 +1030,64 @@ msgid "Static HTML (fastest)"
 msgstr "HTML statique (le plus rapide)"
 
 #: includes/patterns.php:463
-msgid "The web server delivers the stored page without running PHP. Pages with a query string are not served from this cache."
-msgstr "Le serveur web fournit la page enregistrée sans exécuter PHP. Les pages avec chaîne de requête ne sont pas servies depuis ce cache."
+msgid ""
+"The web server delivers the stored page without running PHP. Pages with a "
+"query string are not served from this cache."
+msgstr ""
+"Le serveur web fournit la page enregistrée sans exécuter PHP. Les pages avec "
+"chaîne de requête ne sont pas servies depuis ce cache."
 
 #: includes/patterns.php:470
 msgid "PHP (pages with query strings)"
 msgstr "PHP (pages avec chaînes de requête)"
 
 #: includes/patterns.php:471
-msgid "A small PHP file keeps one copy per query string, which suits searches and feeds. A bit slower than static HTML; form submissions always reach WordPress."
-msgstr "Un petit fichier PHP garde une copie par chaîne de requête, ce qui convient aux recherches et aux flux. Un peu plus lent que le HTML statique ; les envois de formulaires atteignent toujours WordPress."
+msgid ""
+"A small PHP file keeps one copy per query string, which suits searches and "
+"feeds. A bit slower than static HTML; form submissions always reach "
+"WordPress."
+msgstr ""
+"Un petit fichier PHP garde une copie par chaîne de requête, ce qui convient "
+"aux recherches et aux flux. Un peu plus lent que le HTML statique ; les "
+"envois de formulaires atteignent toujours WordPress."
 
 #: includes/patterns.php:478 includes/patterns.php:781
 msgid "Don't cache"
 msgstr "Ne pas mettre en cache"
 
 #: includes/patterns.php:479
-msgid "The pages this pattern applies to are always served live by WordPress. Place it above the patterns it must override."
-msgstr "Les pages auxquelles s’applique cette composition sont toujours servies en direct par WordPress. Placez-la au-dessus des compositions qu’elle doit remplacer."
+msgid ""
+"The pages this pattern applies to are always served live by WordPress. Place "
+"it above the patterns it must override."
+msgstr ""
+"Les pages auxquelles s’applique cette composition sont toujours servies en "
+"direct par WordPress. Placez-la au-dessus des compositions qu’elle doit "
+"remplacer."
 
 #: includes/patterns.php:488
 msgid "Refresh after"
 msgstr "Actualiser après"
 
 #: includes/patterns.php:491
-msgid "Seconds a cached page is served before a visit asks for a fresh copy. 86400 is one day."
-msgstr "Secondes pendant lesquelles une page en cache est servie avant qu’une visite demande une nouvelle copie. 86400 correspond à un jour."
+msgid ""
+"Seconds a cached page is served before a visit asks for a fresh copy. 86400 "
+"is one day."
+msgstr ""
+"Secondes pendant lesquelles une page en cache est servie avant qu’une visite "
+"demande une nouvelle copie. 86400 correspond à un jour."
 
 #: includes/patterns.php:495
 msgid "Preload refresh after"
 msgstr "Actualisation du préchargement après"
 
 #: includes/patterns.php:498
-msgid "Seconds before the preload rebuilds a cached page. With “Refresh expired pages: from the preload only”, the preload uses “Refresh after” instead."
-msgstr "Secondes avant que le préchargement reconstruise une page en cache. Avec « Actualiser les pages expirées : depuis le préchargement uniquement », le préchargement utilise « Actualiser après » à la place."
+msgid ""
+"Seconds before the preload rebuilds a cached page. With “Refresh expired "
+"pages: from the preload only”, the preload uses “Refresh after” instead."
+msgstr ""
+"Secondes avant que le préchargement reconstruise une page en cache. Avec "
+"« Actualiser les pages expirées : depuis le préchargement uniquement », le "
+"préchargement utilise « Actualiser après » à la place."
 
 #: includes/patterns.php:762
 msgid "Order"
@@ -921,7 +1111,9 @@ msgstr "Faites glisser pour changer l’ordre"
 
 #: includes/patterns.php:777
 msgid "Fallback: always last, it caches every page no other pattern takes."
-msgstr "Repli : toujours en dernier, il met en cache toutes les pages qu’aucune autre composition ne prend."
+msgstr ""
+"Repli : toujours en dernier, il met en cache toutes les pages qu’aucune "
+"autre composition ne prend."
 
 #. translators: 1: Cache type (HTML or PHP), 2: Time span such as "1 day".
 #: includes/patterns.php:784
@@ -982,12 +1174,12 @@ msgstr "L’URL ne contient pas : %s"
 #: includes/patterns.php:820
 #, php-format
 msgid "URL contains any of: %s"
-msgstr ""
+msgstr "L'URL contient l'un de : %s"
 
 #: includes/patterns.php:820
 #, php-format
 msgid "URL contains all of: %s"
-msgstr ""
+msgstr "L'URL contient tous les textes : %s"
 
 #: includes/patterns.php:909 includes/preload.php:446 includes/settings.php:854
 #: includes/settings.php:874
@@ -1032,12 +1224,20 @@ msgid "Execute Preload"
 msgstr "Exécuter le préchargement"
 
 #: includes/preload.php:298
-msgid "Preload builds the cache of the public pages, and optionally their categories and tags, following your patterns, so visitors find them already cached."
-msgstr "Le préchargement construit le cache des pages publiques, et éventuellement de leurs catégories et étiquettes, selon vos compositions, pour que les visiteurs les trouvent déjà en cache."
+msgid ""
+"Preload builds the cache of the public pages, and optionally their "
+"categories and tags, following your patterns, so visitors find them already "
+"cached."
+msgstr ""
+"Le préchargement construit le cache des pages publiques, et éventuellement "
+"de leurs catégories et étiquettes, selon vos compositions, pour que les "
+"visiteurs les trouvent déjà en cache."
 
 #: includes/preload.php:299
 msgid "It runs in small batches in the background to keep the server load low."
-msgstr "Il s’exécute par petits lots en arrière-plan pour limiter la charge du serveur."
+msgstr ""
+"Il s’exécute par petits lots en arrière-plan pour limiter la charge du "
+"serveur."
 
 #. translators: %1$s: $execution_offset, %2$s: $next_page, %3$s: $current_post_url
 #: includes/preload.php:324
@@ -1080,32 +1280,48 @@ msgid "Include categories and tags"
 msgstr "Inclure les catégories et étiquettes"
 
 #: includes/preload.php:363
-msgid "Also caches the archive pages of the categories and tags of each preloaded post."
-msgstr "Met aussi en cache les pages d’archive des catégories et étiquettes de chaque publication préchargée."
+msgid ""
+"Also caches the archive pages of the categories and tags of each preloaded "
+"post."
+msgstr ""
+"Met aussi en cache les pages d’archive des catégories et étiquettes de "
+"chaque publication préchargée."
 
 #: includes/preload.php:367
 msgid "Pages per batch"
 msgstr "Pages par lot"
 
 #: includes/preload.php:370
-msgid "How many pages each batch caches. Lower it if the server struggles while preloading."
-msgstr "Nombre de pages mises en cache par chaque lot. Réduisez-le si le serveur peine pendant le préchargement."
+msgid ""
+"How many pages each batch caches. Lower it if the server struggles while "
+"preloading."
+msgstr ""
+"Nombre de pages mises en cache par chaque lot. Réduisez-le si le serveur "
+"peine pendant le préchargement."
 
 #: includes/preload.php:374
 msgid "Pause between batches"
 msgstr "Pause entre les lots"
 
 #: includes/preload.php:377
-msgid "Seconds to wait before the next batch. Raise it if preloading runs into PHP timeouts."
-msgstr "Secondes à attendre avant le lot suivant. Augmentez-les si le préchargement dépasse le délai d’exécution de PHP."
+msgid ""
+"Seconds to wait before the next batch. Raise it if preloading runs into PHP "
+"timeouts."
+msgstr ""
+"Secondes à attendre avant le lot suivant. Augmentez-les si le préchargement "
+"dépasse le délai d’exécution de PHP."
 
 #: includes/preload.php:381
 msgid "Stop after one full pass"
 msgstr "S’arrêter après un passage complet"
 
 #: includes/preload.php:392
-msgid "Preload turns itself off once every page has been processed. Leave it off to keep preloading continuously."
-msgstr "Le préchargement se désactive une fois toutes les pages traitées. Laissez-le désactivé pour précharger en continu."
+msgid ""
+"Preload turns itself off once every page has been processed. Leave it off to "
+"keep preloading continuously."
+msgstr ""
+"Le préchargement se désactive une fois toutes les pages traitées. Laissez-le "
+"désactivé pour précharger en continu."
 
 #: includes/preload.php:424 includes/settings.php:759 includes/settings.php:820
 msgid "Settings updated"
@@ -1113,7 +1329,8 @@ msgstr "Réglages mis à jour"
 
 #: includes/preload.php:433
 msgid "Turn on the preload first: it runs only while enabled."
-msgstr "Activez d’abord le préchargement : il ne s’exécute que lorsqu’il est activé."
+msgstr ""
+"Activez d’abord le préchargement : il ne s’exécute que lorsqu’il est activé."
 
 #: includes/preload.php:438
 msgid "The preload has started and runs in the background."
@@ -1132,16 +1349,24 @@ msgid "Enable cache"
 msgstr "Activer le cache"
 
 #: includes/settings.php:166
-msgid "Turn it off to stop creating new cached pages. Pages already cached are deleted with the button below."
-msgstr "Désactivez-le pour cesser de créer de nouvelles pages en cache. Les pages déjà en cache sont supprimées avec le bouton ci-dessous."
+msgid ""
+"Turn it off to stop creating new cached pages. Pages already cached are "
+"deleted with the button below."
+msgstr ""
+"Désactivez-le pour cesser de créer de nouvelles pages en cache. Les pages "
+"déjà en cache sont supprimées avec le bouton ci-dessous."
 
 #: includes/settings.php:174
 msgid "Delete cache"
 msgstr "Supprimer le cache"
 
 #: includes/settings.php:177
-msgid "Removes every cached page and combined file. Pages are cached again as they are visited or preloaded."
-msgstr "Supprime toutes les pages en cache et les fichiers combinés. Les pages sont remises en cache lorsqu’elles sont visitées ou préchargées."
+msgid ""
+"Removes every cached page and combined file. Pages are cached again as they "
+"are visited or preloaded."
+msgstr ""
+"Supprime toutes les pages en cache et les fichiers combinés. Les pages sont "
+"remises en cache lorsqu’elles sont visitées ou préchargées."
 
 #: includes/settings.php:201
 msgid "News site"
@@ -1164,8 +1389,13 @@ msgid "Cache folder"
 msgstr "Dossier du cache"
 
 #: includes/settings.php:353
-msgid "Where cached pages and combined files are stored, relative to the path shown. It must be a folder of its own, outside the WordPress folders."
-msgstr "Où sont stockés les pages en cache et les fichiers combinés, relativement au chemin affiché. Ce doit être un dossier à part, en dehors des dossiers de WordPress."
+msgid ""
+"Where cached pages and combined files are stored, relative to the path "
+"shown. It must be a folder of its own, outside the WordPress folders."
+msgstr ""
+"Où sont stockés les pages en cache et les fichiers combinés, relativement au "
+"chemin affiché. Ce doit être un dossier à part, en dehors des dossiers de "
+"WordPress."
 
 #: includes/settings.php:357
 msgid "HTTPS"
@@ -1184,28 +1414,59 @@ msgid "Redirect HTTP to HTTPS"
 msgstr "Rediriger HTTP vers HTTPS"
 
 #: includes/settings.php:367
-msgid "Visitors arriving over HTTP are redirected to HTTPS, and browsers are told to keep using HTTPS for a day (Strict-Transport-Security header)."
-msgstr "Les visiteurs arrivant en HTTP sont redirigés vers HTTPS, et les navigateurs sont invités à continuer d’utiliser HTTPS pendant un jour (entête Strict-Transport-Security)."
+msgid ""
+"Visitors arriving over HTTP are redirected to HTTPS, and browsers are told "
+"to keep using HTTPS for a day (Strict-Transport-Security header)."
+msgstr ""
+"Les visiteurs arrivant en HTTP sont redirigés vers HTTPS, et les navigateurs "
+"sont invités à continuer d’utiliser HTTPS pendant un jour (entête Strict-"
+"Transport-Security)."
 
 #: includes/settings.php:371
-msgid "This admin page is open over HTTP, so cached pages are served as the site is reached. The option to redirect visitors to HTTPS appears here when the admin is opened over HTTPS."
-msgstr "Cette page d’administration est ouverte en HTTP, donc les pages en cache sont servies comme le site est atteint. L’option de redirection des visiteurs vers HTTPS apparaît ici lorsque l’administration est ouverte en HTTPS."
+msgid ""
+"This admin page is open over HTTP, so cached pages are served as the site is "
+"reached. The option to redirect visitors to HTTPS appears here when the "
+"admin is opened over HTTPS."
+msgstr ""
+"Cette page d’administration est ouverte en HTTP, donc les pages en cache "
+"sont servies comme le site est atteint. L’option de redirection des "
+"visiteurs vers HTTPS apparaît ici lorsque l’administration est ouverte en "
+"HTTPS."
 
 #: includes/settings.php:381
 msgid "Browser cache time"
 msgstr "Durée de cache du navigateur"
 
 #: includes/settings.php:385
-msgid "Seconds a browser may keep a cached page before asking for it again, sent in the Cache-Control header. Choosing a kind of site fills in its usual time, which you can change. News site also makes browsers check the front page, categories, tags, authors and feeds on every visit, so new posts show at once. 300 is five minutes and 86400 is one day."
-msgstr "Secondes pendant lesquelles un navigateur peut garder une page en cache avant de la redemander, envoyées dans l’entête Cache-Control. Choisir un type de site renseigne sa durée habituelle, que vous pouvez modifier. « Site d’actualités » demande aussi aux navigateurs de vérifier à chaque visite la page d’accueil, les catégories, les étiquettes, les auteurs et les flux, pour que les nouveaux articles apparaissent aussitôt. 300 correspond à cinq minutes et 86400 à un jour."
+msgid ""
+"Seconds a browser may keep a cached page before asking for it again, sent in "
+"the Cache-Control header. Choosing a kind of site fills in its usual time, "
+"which you can change. News site also makes browsers check the front page, "
+"categories, tags, authors and feeds on every visit, so new posts show at "
+"once. 300 is five minutes and 86400 is one day."
+msgstr ""
+"Secondes pendant lesquelles un navigateur peut garder une page en cache "
+"avant de la redemander, envoyées dans l’entête Cache-Control. Choisir un "
+"type de site renseigne sa durée habituelle, que vous pouvez modifier. « Site "
+"d’actualités » demande aussi aux navigateurs de vérifier à chaque visite la "
+"page d’accueil, les catégories, les étiquettes, les auteurs et les flux, "
+"pour que les nouveaux articles apparaissent aussitôt. 300 correspond à cinq "
+"minutes et 86400 à un jour."
 
 #: includes/settings.php:390
 msgid "Skip visitors with cookies"
 msgstr "Ignorer les visiteurs avec cookies"
 
 #: includes/settings.php:395
-msgid "Visitors who send a cookie whose name contains one of these texts always get the live page. Logged-in users, commenters and visitors of password-protected posts are listed by default."
-msgstr "Les visiteurs qui envoient un cookie dont le nom contient l’un de ces textes reçoivent toujours la page en direct. Les comptes connectés, les auteurs de commentaires et les visiteurs de publications protégées par mot de passe sont listés par défaut."
+msgid ""
+"Visitors who send a cookie whose name contains one of these texts always get "
+"the live page. Logged-in users, commenters and visitors of password-"
+"protected posts are listed by default."
+msgstr ""
+"Les visiteurs qui envoient un cookie dont le nom contient l’un de ces textes "
+"reçoivent toujours la page en direct. Les comptes connectés, les auteurs de "
+"commentaires et les visiteurs de publications protégées par mot de passe "
+"sont listés par défaut."
 
 #: includes/settings.php:407 includes/settings.php:420
 msgid "Add"
@@ -1213,31 +1474,44 @@ msgstr "Ajouter"
 
 #: includes/settings.php:412
 msgid "Do not store pages for visitors with cookies"
-msgstr ""
+msgstr "Ne pas stocker les pages des visiteurs avec des cookies"
 
 #: includes/settings.php:414
-msgid "Visitors who send a cookie whose name contains one of these texts still get the stored page, but the page built for them is not stored, because it may hold their own content, such as a list of recently viewed products. Recommended for online stores, course, membership and booking sites."
-msgstr ""
+msgid ""
+"Visitors who send a cookie whose name contains one of these texts still get "
+"the stored page, but the page built for them is not stored, because it may "
+"hold their own content, such as a list of recently viewed products. "
+"Recommended for online stores, course, membership and booking sites."
+msgstr "Les visiteurs qui envoient un cookie dont le nom contient l'un de ces textes reçoivent toujours la page stockée, mais la page construite pour eux n'est pas stockée, car elle peut contenir leur propre contenu, comme une liste de produits récemment consultés. Recommandé pour les boutiques en ligne, les sites de cours, d'abonnements et de réservations."
 
 #: includes/settings.php:424 includes/integrations.php:438
 msgid "Respect no-cache requests"
-msgstr ""
+msgstr "Respecter les demandes de non-mise en cache"
 
 #: includes/settings.php:427
 msgid "Do not store pages that ask not to be cached"
-msgstr ""
+msgstr "Ne pas stocker les pages qui demandent à ne pas être mises en cache"
 
 #: includes/settings.php:428
-msgid "Plugins mark pages that are personal or change on every visit, such as carts, checkouts and accounts, with a no-cache request: the DONOTCACHEPAGE constant, a Cache-Control header of no-store, no-cache or private, or a cookie from the list above. With this on, those pages are never stored. Recommended for online stores, course, membership, booking and community sites; it is on by default while WooCommerce or Easy Digital Downloads is active."
-msgstr ""
+msgid ""
+"Plugins mark pages that are personal or change on every visit, such as "
+"carts, checkouts and accounts, with a no-cache request: the DONOTCACHEPAGE "
+"constant, a Cache-Control header of no-store, no-cache or private, or a "
+"cookie from the list above. With this on, those pages are never stored. "
+"Recommended for online stores, course, membership, booking and community "
+"sites; it is on by default while WooCommerce or Easy Digital Downloads is "
+"active."
+msgstr "Les plugins marquent les pages personnelles ou qui changent à chaque visite, comme les paniers, les paiements et les comptes, avec une demande de non-mise en cache : la constante DONOTCACHEPAGE, un en-tête Cache-Control no-store, no-cache ou private, ou un cookie de la liste ci-dessus. Activée, cette option empêche tout stockage de ces pages. Recommandé pour les boutiques en ligne, les sites de cours, d'abonnements, de réservations et de communauté ; activée par défaut tant que WooCommerce ou Easy Digital Downloads est actif."
 
 #: includes/settings.php:429
-msgid "A plugin that sends these headers on every page leaves the cache empty: turn this off if the list below fills with ordinary pages."
-msgstr ""
+msgid ""
+"A plugin that sends these headers on every page leaves the cache empty: turn "
+"this off if the list below fills with ordinary pages."
+msgstr "Un plugin qui envoie ces en-têtes sur chaque page laisse le cache vide : désactivez cette option si la liste ci-dessous se remplit de pages ordinaires."
 
 #: includes/settings.php:432
 msgid "Latest pages that asked not to be cached"
-msgstr ""
+msgstr "Dernières pages qui ont demandé à ne pas être mises en cache"
 
 #: includes/settings.php:441
 msgid "Lock"
@@ -1248,16 +1522,24 @@ msgid "Files (Recommended)"
 msgstr "Fichiers (recommandé)"
 
 #: includes/settings.php:444
-msgid "A lock file per page keeps two visitors from building the same page at the same time."
-msgstr "Un fichier de verrou par page empêche deux visiteurs de construire la même page en même temps."
+msgid ""
+"A lock file per page keeps two visitors from building the same page at the "
+"same time."
+msgstr ""
+"Un fichier de verrou par page empêche deux visiteurs de construire la même "
+"page en même temps."
 
 #: includes/settings.php:446
 msgid "Database"
 msgstr "Base de données"
 
 #: includes/settings.php:447
-msgid "A MySQL lock does the same. Useful when several servers share the database but not the disk."
-msgstr "Un verrou MySQL fait la même chose. Utile lorsque plusieurs serveurs partagent la base de données mais pas le disque."
+msgid ""
+"A MySQL lock does the same. Useful when several servers share the database "
+"but not the disk."
+msgstr ""
+"Un verrou MySQL fait la même chose. Utile lorsque plusieurs serveurs "
+"partagent la base de données mais pas le disque."
 
 #: includes/settings.php:455
 msgid "Cache creation"
@@ -1268,16 +1550,24 @@ msgid "Capture the visited page (Recommended)"
 msgstr "Capturer la page visitée (recommandé)"
 
 #: includes/settings.php:457
-msgid "The page a visitor receives is stored as it is sent; later refreshes request the page again in the background."
-msgstr "La page reçue par un visiteur est enregistrée telle qu’elle est envoyée ; les actualisations suivantes redemandent la page en arrière-plan."
+msgid ""
+"The page a visitor receives is stored as it is sent; later refreshes request "
+"the page again in the background."
+msgstr ""
+"La page reçue par un visiteur est enregistrée telle qu’elle est envoyée ; "
+"les actualisations suivantes redemandent la page en arrière-plan."
 
 #: includes/settings.php:459
 msgid "Request the page separately"
 msgstr "Demander la page séparément"
 
 #: includes/settings.php:460
-msgid "Every new copy is built by a separate request, as a first-time visitor sees the site. The visitor who triggers it waits a little longer. Choose it if cached pages show what another visitor chose, such as accepted cookies, or if another plugin conflicts with output buffering."
-msgstr ""
+msgid ""
+"Every new copy is built by a separate request, as a first-time visitor sees "
+"the site. The visitor who triggers it waits a little longer. Choose it if "
+"cached pages show what another visitor chose, such as accepted cookies, or "
+"if another plugin conflicts with output buffering."
+msgstr "Chaque nouvelle copie est construite par une requête séparée, comme la voit un nouveau visiteur. Le visiteur qui la déclenche attend un peu plus longtemps. Choisissez-la si les pages en cache montrent ce qu'un autre visiteur a choisi, comme l'acceptation des cookies, ou si un autre plugin entre en conflit avec la mise en tampon de sortie."
 
 #: includes/settings.php:465
 msgid "Refresh expired pages"
@@ -1288,30 +1578,47 @@ msgid "On visits (Recommended)"
 msgstr "Lors des visites (recommandé)"
 
 #: includes/settings.php:468
-msgid "A visit to a page whose “Refresh after” time has passed asks the server to rebuild it in the background. Fresh pages make no extra request."
-msgstr "Une visite sur une page dont le délai « Actualiser après » est écoulé demande au serveur de la reconstruire en arrière-plan. Les pages récentes ne font aucune requête supplémentaire."
+msgid ""
+"A visit to a page whose “Refresh after” time has passed asks the server to "
+"rebuild it in the background. Fresh pages make no extra request."
+msgstr ""
+"Une visite sur une page dont le délai « Actualiser après » est écoulé "
+"demande au serveur de la reconstruire en arrière-plan. Les pages récentes ne "
+"font aucune requête supplémentaire."
 
 #: includes/settings.php:470
 msgid "From the preload only"
 msgstr "Depuis le préchargement uniquement"
 
 #: includes/settings.php:471
-msgid "Cached pages carry no refresh script. Expired pages are rebuilt by the Preload process, so keep it enabled."
-msgstr "Les pages en cache ne contiennent aucun script d’actualisation. Les pages expirées sont reconstruites par le processus de préchargement, gardez-le donc activé."
+msgid ""
+"Cached pages carry no refresh script. Expired pages are rebuilt by the "
+"Preload process, so keep it enabled."
+msgstr ""
+"Les pages en cache ne contiennent aucun script d’actualisation. Les pages "
+"expirées sont reconstruites par le processus de préchargement, gardez-le "
+"donc activé."
 
 #: includes/settings.php:478
 #, php-format
 msgid "This site has %s published post, so its cache is refreshed gradually."
-msgid_plural "This site has %s published posts, so its cache is refreshed gradually."
-msgstr[0] "Ce site compte %s publication publiée, son cache est donc actualisé progressivement."
-msgstr[1] "Ce site compte %s publications publiées, son cache est donc actualisé progressivement."
+msgid_plural ""
+"This site has %s published posts, so its cache is refreshed gradually."
+msgstr[0] ""
+"Ce site compte %s publication publiée, son cache est donc actualisé "
+"progressivement."
+msgstr[1] ""
+"Ce site compte %s publications publiées, son cache est donc actualisé "
+"progressivement."
 
 #: includes/settings.php:479
 #, php-format
 msgid "This site has %s published post, so its whole cache is deleted."
 msgid_plural "This site has %s published posts, so its whole cache is deleted."
-msgstr[0] "Ce site compte %s publication publiée, tout son cache est donc supprimé."
-msgstr[1] "Ce site compte %s publications publiées, tout son cache est donc supprimé."
+msgstr[0] ""
+"Ce site compte %s publication publiée, tout son cache est donc supprimé."
+msgstr[1] ""
+"Ce site compte %s publications publiées, tout son cache est donc supprimé."
 
 #: includes/settings.php:481
 msgid "After design changes"
@@ -1323,24 +1630,39 @@ msgstr "Automatique (recommandé)"
 
 #: includes/settings.php:484
 #, php-format
-msgid "Deletes the whole cache on sites with up to %s published posts and refreshes it gradually on larger ones."
-msgstr "Supprime tout le cache sur les sites jusqu’à %s publications publiées et l’actualise progressivement sur les plus grands."
+msgid ""
+"Deletes the whole cache on sites with up to %s published posts and refreshes "
+"it gradually on larger ones."
+msgstr ""
+"Supprime tout le cache sur les sites jusqu’à %s publications publiées et "
+"l’actualise progressivement sur les plus grands."
 
 #: includes/settings.php:487
 msgid "Delete the whole cache"
 msgstr "Supprimer tout le cache"
 
 #: includes/settings.php:488
-msgid "Pages are cached again as they are visited or preloaded. Best for small and medium sites."
-msgstr "Les pages sont remises en cache lorsqu’elles sont visitées ou préchargées. Idéal pour les petits et moyens sites."
+msgid ""
+"Pages are cached again as they are visited or preloaded. Best for small and "
+"medium sites."
+msgstr ""
+"Les pages sont remises en cache lorsqu’elles sont visitées ou préchargées. "
+"Idéal pour les petits et moyens sites."
 
 #: includes/settings.php:490
 msgid "Refresh gradually"
 msgstr "Actualiser progressivement"
 
 #: includes/settings.php:491
-msgid "Visitors keep getting the current pages while they are replaced a few at a time, by the preload or on their next visit. No empty cache, no load spike. Best for large sites."
-msgstr "Les visiteurs continuent de recevoir les pages actuelles pendant qu’elles sont remplacées quelques-unes à la fois, par le préchargement ou à leur prochaine visite. Pas de cache vide, pas de pic de charge. Idéal pour les grands sites."
+msgid ""
+"Visitors keep getting the current pages while they are replaced a few at a "
+"time, by the preload or on their next visit. No empty cache, no load spike. "
+"Best for large sites."
+msgstr ""
+"Les visiteurs continuent de recevoir les pages actuelles pendant qu’elles "
+"sont remplacées quelques-unes à la fois, par le préchargement ou à leur "
+"prochaine visite. Pas de cache vide, pas de pic de charge. Idéal pour les "
+"grands sites."
 
 #: includes/settings.php:493
 msgid "Do nothing"
@@ -1351,20 +1673,33 @@ msgid "Delete the cache yourself after each change."
 msgstr "Supprimez le cache vous-même après chaque modification."
 
 #: includes/settings.php:496
-msgid "Applies when widgets, menus, Customizer settings, block theme templates or synced patterns are saved. Switching themes always deletes the whole cache."
-msgstr "S’applique lorsque des widgets, menus, réglages de l’outil de personnalisation, modèles de thèmes basés sur des blocs ou compositions synchronisées sont enregistrés. Changer de thème supprime toujours tout le cache."
+msgid ""
+"Applies when widgets, menus, Customizer settings, block theme templates or "
+"synced patterns are saved. Switching themes always deletes the whole cache."
+msgstr ""
+"S’applique lorsque des widgets, menus, réglages de l’outil de "
+"personnalisation, modèles de thèmes basés sur des blocs ou compositions "
+"synchronisées sont enregistrés. Changer de thème supprime toujours tout le "
+"cache."
 
 #: includes/settings.php:500
 msgid "Pages that show a post"
-msgstr ""
+msgstr "Pages qui affichent un article"
 
 #: includes/settings.php:503
 msgid "Refresh the pages that show a post when it changes"
-msgstr ""
+msgstr "Actualiser les pages qui affichent un article quand il change"
 
 #: includes/settings.php:504
-msgid "Each stored page remembers the posts it shows. When one changes, such as a price, its stock, a title or a new version, only the pages that show it are refreshed, for example the shop, its categories and the home page. Recommended for online stores, course and membership sites and any site whose lists show data that changes without publishing a post. It is on by default while WooCommerce or Easy Digital Downloads is active, and uses two small database tables."
-msgstr ""
+msgid ""
+"Each stored page remembers the posts it shows. When one changes, such as a "
+"price, its stock, a title or a new version, only the pages that show it are "
+"refreshed, for example the shop, its categories and the home page. "
+"Recommended for online stores, course and membership sites and any site "
+"whose lists show data that changes without publishing a post. It is on by "
+"default while WooCommerce or Easy Digital Downloads is active, and uses two "
+"small database tables."
+msgstr "Chaque page stockée mémorise les articles qu'elle affiche. Quand l'un change, par exemple un prix, son stock, un titre ou une nouvelle version, seules les pages qui l'affichent sont actualisées, comme la boutique, ses catégories et la page d'accueil. Recommandé pour les boutiques en ligne, les sites de cours et d'abonnements et tout site dont les listes affichent des données qui changent sans publier d'article. Activée par défaut tant que WooCommerce ou Easy Digital Downloads est actif, elle utilise deux petites tables de base de données."
 
 #: includes/settings.php:509
 msgid "Widgets/blocks without cache"
@@ -1372,47 +1707,75 @@ msgstr "Widgets/blocs sans cache"
 
 #: includes/settings.php:512
 msgid "Widget cache disabling is available in the Pro version."
-msgstr "La désactivation du cache des widgets est disponible dans la version Pro."
+msgstr ""
+"La désactivation du cache des widgets est disponible dans la version Pro."
 
 #: includes/settings.php:522
-msgid "Building each widget once for the whole site, and updating it inside the cached pages when it is saved, is available in the Pro version."
-msgstr "Construire chaque widget une seule fois pour tout le site, et le mettre à jour dans les pages en cache lorsqu’il est enregistré, est disponible dans la version Pro."
+msgid ""
+"Building each widget once for the whole site, and updating it inside the "
+"cached pages when it is saved, is available in the Pro version."
+msgstr ""
+"Construire chaque widget une seule fois pour tout le site, et le mettre à "
+"jour dans les pages en cache lorsqu’il est enregistré, est disponible dans "
+"la version Pro."
 
 #: includes/settings.php:539
 msgid "Optimize styles"
 msgstr "Optimiser les styles"
 
 #: includes/settings.php:550
-msgid "Joins the stylesheets of each page into shared files, in their order and with their media, so pages load fewer files."
-msgstr "Regroupe les feuilles de style de chaque page en fichiers partagés, dans leur ordre et avec leurs médias, pour que les pages chargent moins de fichiers."
+msgid ""
+"Joins the stylesheets of each page into shared files, in their order and "
+"with their media, so pages load fewer files."
+msgstr ""
+"Regroupe les feuilles de style de chaque page en fichiers partagés, dans "
+"leur ordre et avec leurs médias, pour que les pages chargent moins de "
+"fichiers."
 
 #: includes/settings.php:552
 msgid "Minify styles"
 msgstr "Minifier les styles"
 
 #: includes/settings.php:552
-msgid "Removes spaces and comments from the combined stylesheets, so they weigh less."
-msgstr "Supprime espaces et commentaires des feuilles de style combinées pour qu’elles pèsent moins."
+msgid ""
+"Removes spaces and comments from the combined stylesheets, so they weigh "
+"less."
+msgstr ""
+"Supprime espaces et commentaires des feuilles de style combinées pour "
+"qu’elles pèsent moins."
 
 #: includes/settings.php:554
 msgid "Cache Google fonts"
 msgstr "Mettre en cache Google Fonts"
 
 #: includes/settings.php:554
-msgid "Keeps a copy of Google Fonts on your server, so pages make fewer requests to other sites."
-msgstr "Garde une copie de Google Fonts sur votre serveur, pour que les pages fassent moins de requêtes vers d’autres sites."
+msgid ""
+"Keeps a copy of Google Fonts on your server, so pages make fewer requests to "
+"other sites."
+msgstr ""
+"Garde une copie de Google Fonts sur votre serveur, pour que les pages "
+"fassent moins de requêtes vers d’autres sites."
 
 #: includes/settings.php:560
 msgid "Optimize scripts"
 msgstr "Optimiser les scripts"
 
 #: includes/settings.php:571
-msgid "Joins consecutive scripts into shared files, keeping their order and their place in the page, so pages load fewer files."
-msgstr "Regroupe les scripts consécutifs en fichiers partagés, en conservant leur ordre et leur place dans la page, pour que les pages chargent moins de fichiers."
+msgid ""
+"Joins consecutive scripts into shared files, keeping their order and their "
+"place in the page, so pages load fewer files."
+msgstr ""
+"Regroupe les scripts consécutifs en fichiers partagés, en conservant leur "
+"ordre et leur place dans la page, pour que les pages chargent moins de "
+"fichiers."
 
 #: includes/settings.php:575
-msgid "If something stops working with optimized scripts, leave the scripts involved in place:"
-msgstr "Si quelque chose cesse de fonctionner avec les scripts optimisés, laissez en place les scripts concernés :"
+msgid ""
+"If something stops working with optimized scripts, leave the scripts "
+"involved in place:"
+msgstr ""
+"Si quelque chose cesse de fonctionner avec les scripts optimisés, laissez en "
+"place les scripts concernés :"
 
 #: includes/settings.php:579
 msgid "Leave inline scripts in place"
@@ -1427,8 +1790,11 @@ msgid "Leave theme scripts in place"
 msgstr "Laisser en place les scripts du thème"
 
 #: includes/settings.php:605
-msgid "Scripts of the active theme, and of its parent theme, stay as separate files."
-msgstr "Les scripts du thème actif et de son thème parent restent des fichiers séparés."
+msgid ""
+"Scripts of the active theme, and of its parent theme, stay as separate files."
+msgstr ""
+"Les scripts du thème actif et de son thème parent restent des fichiers "
+"séparés."
 
 #: includes/settings.php:609
 msgid "Leave plugin scripts in place"
@@ -1440,7 +1806,8 @@ msgstr "Les scripts des extensions restent des fichiers séparés."
 
 #: includes/settings.php:621
 msgid "Choosing each plugin individually is available in the Pro version."
-msgstr "Choisir chaque extension individuellement est disponible dans la version Pro."
+msgstr ""
+"Choisir chaque extension individuellement est disponible dans la version Pro."
 
 #: includes/settings.php:621
 msgid "Avoid optimizing JavaScript by file"
@@ -1455,16 +1822,26 @@ msgid "Scripts from other domains"
 msgstr "Scripts d’autres domaines"
 
 #: includes/settings.php:637
-msgid "Off (recommended): analytics, ads, social and other third-party scripts keep loading from their own servers, where they stay up to date. On: they are copied into the combined files."
-msgstr "Inactif (recommandé) : les scripts d’analyse, de publicité, de réseaux sociaux et autres scripts tiers continuent de se charger depuis leurs propres serveurs, où ils restent à jour. Actif : ils sont copiés dans les fichiers combinés."
+msgid ""
+"Off (recommended): analytics, ads, social and other third-party scripts keep "
+"loading from their own servers, where they stay up to date. On: they are "
+"copied into the combined files."
+msgstr ""
+"Inactif (recommandé) : les scripts d’analyse, de publicité, de réseaux "
+"sociaux et autres scripts tiers continuent de se charger depuis leurs "
+"propres serveurs, où ils restent à jour. Actif : ils sont copiés dans les "
+"fichiers combinés."
 
 #: includes/settings.php:644
 msgid "Minify scripts"
 msgstr "Minifier les scripts"
 
 #: includes/settings.php:644
-msgid "Removes spaces and comments from the combined scripts, so they weigh less."
-msgstr "Supprime espaces et commentaires des scripts combinés pour qu’ils pèsent moins."
+msgid ""
+"Removes spaces and comments from the combined scripts, so they weigh less."
+msgstr ""
+"Supprime espaces et commentaires des scripts combinés pour qu’ils pèsent "
+"moins."
 
 #: includes/settings.php:658 includes/settings.php:687
 msgid "Check again"
@@ -1480,23 +1857,41 @@ msgstr "nginx sert les pages en cache avec les règles actuelles."
 
 #: includes/settings.php:662
 msgid "After changing settings, reload nginx so it reads the updated rules."
-msgstr "Après avoir modifié les réglages, rechargez nginx pour qu’il lise les règles mises à jour."
+msgstr ""
+"Après avoir modifié les réglages, rechargez nginx pour qu’il lise les règles "
+"mises à jour."
 
 #: includes/settings.php:666
-msgid "nginx is running an older version of the Flash Cache rules. Reload nginx to apply the current settings."
-msgstr "nginx exécute une version plus ancienne des règles de Flash Cache. Rechargez nginx pour appliquer les réglages actuels."
+msgid ""
+"nginx is running an older version of the Flash Cache rules. Reload nginx to "
+"apply the current settings."
+msgstr ""
+"nginx exécute une version plus ancienne des règles de Flash Cache. Rechargez "
+"nginx pour appliquer les réglages actuels."
 
 #: includes/settings.php:669
-msgid "The site could not be reached to check whether nginx reads the Flash Cache rules."
-msgstr "Impossible d’atteindre le site pour vérifier si nginx lit les règles de Flash Cache."
+msgid ""
+"The site could not be reached to check whether nginx reads the Flash Cache "
+"rules."
+msgstr ""
+"Impossible d’atteindre le site pour vérifier si nginx lit les règles de "
+"Flash Cache."
 
 #: includes/settings.php:669
-msgid "nginx is not reading the Flash Cache rules yet: pages are cached but still built by PHP."
-msgstr "nginx ne lit pas encore les règles de Flash Cache : les pages sont mises en cache mais encore construites par PHP."
+msgid ""
+"nginx is not reading the Flash Cache rules yet: pages are cached but still "
+"built by PHP."
+msgstr ""
+"nginx ne lit pas encore les règles de Flash Cache : les pages sont mises en "
+"cache mais encore construites par PHP."
 
 #: includes/settings.php:670
-msgid "Add this line inside the server { } block of your site, before its location rules, and reload nginx:"
-msgstr "Ajoutez cette ligne dans le bloc server { } de votre site, avant ses règles location, et rechargez nginx :"
+msgid ""
+"Add this line inside the server { } block of your site, before its location "
+"rules, and reload nginx:"
+msgstr ""
+"Ajoutez cette ligne dans le bloc server { } de votre site, avant ses règles "
+"location, et rechargez nginx :"
 
 #: includes/settings.php:672 includes/settings.php:703
 msgid "Copied"
@@ -1507,28 +1902,49 @@ msgid "Copy"
 msgstr "Copier"
 
 #: includes/settings.php:673
-msgid "Flash Cache keeps that file up to date; reload nginx after changing settings."
-msgstr "Flash Cache tient ce fichier à jour ; rechargez nginx après avoir modifié les réglages."
+msgid ""
+"Flash Cache keeps that file up to date; reload nginx after changing settings."
+msgstr ""
+"Flash Cache tient ce fichier à jour ; rechargez nginx après avoir modifié "
+"les réglages."
 
 #: includes/settings.php:682
 msgid "OpenLiteSpeed is serving cached pages with the current rules."
 msgstr "OpenLiteSpeed sert les pages en cache avec les règles actuelles."
 
 #: includes/settings.php:683
-msgid "OpenLiteSpeed reads .htaccess only when it restarts: restart it after changing settings."
-msgstr "OpenLiteSpeed ne lit .htaccess qu’à son redémarrage : redémarrez-le après avoir modifié les réglages."
+msgid ""
+"OpenLiteSpeed reads .htaccess only when it restarts: restart it after "
+"changing settings."
+msgstr ""
+"OpenLiteSpeed ne lit .htaccess qu’à son redémarrage : redémarrez-le après "
+"avoir modifié les réglages."
 
 #: includes/settings.php:685
-msgid "The site could not be reached to check whether OpenLiteSpeed runs the current Flash Cache rules."
-msgstr "Impossible d’atteindre le site pour vérifier si OpenLiteSpeed exécute les règles actuelles de Flash Cache."
+msgid ""
+"The site could not be reached to check whether OpenLiteSpeed runs the "
+"current Flash Cache rules."
+msgstr ""
+"Impossible d’atteindre le site pour vérifier si OpenLiteSpeed exécute les "
+"règles actuelles de Flash Cache."
 
 #: includes/settings.php:685
-msgid "OpenLiteSpeed is not running the current Flash Cache rules yet. Restart it to apply them: Graceful Restart in WebAdmin, or the LiteSpeed restart of your hosting panel."
-msgstr "OpenLiteSpeed n’exécute pas encore les règles actuelles de Flash Cache. Redémarrez-le pour les appliquer : Graceful Restart dans WebAdmin, ou le redémarrage de LiteSpeed de votre panneau d’hébergement."
+msgid ""
+"OpenLiteSpeed is not running the current Flash Cache rules yet. Restart it "
+"to apply them: Graceful Restart in WebAdmin, or the LiteSpeed restart of "
+"your hosting panel."
+msgstr ""
+"OpenLiteSpeed n’exécute pas encore les règles actuelles de Flash Cache. "
+"Redémarrez-le pour les appliquer : Graceful Restart dans WebAdmin, ou le "
+"redémarrage de LiteSpeed de votre panneau d’hébergement."
 
 #: includes/settings.php:686
-msgid "Required: until then, pages follow the rules OpenLiteSpeed loaded last, or are built by PHP."
-msgstr "Obligatoire : d’ici là, les pages suivent les règles que OpenLiteSpeed a chargées en dernier, ou sont construites par PHP."
+msgid ""
+"Required: until then, pages follow the rules OpenLiteSpeed loaded last, or "
+"are built by PHP."
+msgstr ""
+"Obligatoire : d’ici là, les pages suivent les règles que OpenLiteSpeed a "
+"chargées en dernier, ou sont construites par PHP."
 
 #: includes/settings.php:695
 msgid "Optional: browser cache headers"
@@ -1537,34 +1953,72 @@ msgstr "Facultatif : entêtes de cache du navigateur"
 #. translators: %s: browser cache time, such as "1 day".
 #: includes/settings.php:697
 #, php-format
-msgid "Cached pages already work without this. OpenLiteSpeed ignores the headers in .htaccess, so browsers get no caching instructions for them. Add this context to the virtual host of your site to let browsers keep each page for %s, so return visits load faster, then restart OpenLiteSpeed:"
-msgstr "Les pages en cache fonctionnent déjà sans cela. OpenLiteSpeed ignore les entêtes de .htaccess, les navigateurs ne reçoivent donc aucune instruction de cache pour elles. Ajoutez ce contexte à l’hôte virtuel de votre site pour que les navigateurs gardent chaque page pendant %s, afin que les visites suivantes se chargent plus vite, puis redémarrez OpenLiteSpeed :"
+msgid ""
+"Cached pages already work without this. OpenLiteSpeed ignores the headers "
+"in .htaccess, so browsers get no caching instructions for them. Add this "
+"context to the virtual host of your site to let browsers keep each page for "
+"%s, so return visits load faster, then restart OpenLiteSpeed:"
+msgstr ""
+"Les pages en cache fonctionnent déjà sans cela. OpenLiteSpeed ignore les "
+"entêtes de .htaccess, les navigateurs ne reçoivent donc aucune instruction "
+"de cache pour elles. Ajoutez ce contexte à l’hôte virtuel de votre site pour "
+"que les navigateurs gardent chaque page pendant %s, afin que les visites "
+"suivantes se chargent plus vite, puis redémarrez OpenLiteSpeed :"
 
 #. translators: %s: a header line for the OpenLiteSpeed configuration.
 #: includes/settings.php:701
 #, php-format
-msgid "For \"Redirect HTTP to HTTPS\", also add %s to the Header Operations of the / context."
-msgstr "Pour « Rediriger HTTP vers HTTPS », ajoutez aussi %s aux opérations d’entête du contexte /."
+msgid ""
+"For \"Redirect HTTP to HTTPS\", also add %s to the Header Operations of "
+"the / context."
+msgstr ""
+"Pour « Rediriger HTTP vers HTTPS », ajoutez aussi %s aux opérations d’entête "
+"du contexte /."
 
 #: includes/settings.php:704
 msgid "Dismiss until the next update"
 msgstr "Ignorer jusqu’à la prochaine mise à jour"
 
 #: includes/settings.php:727
-msgid "A difference between the rules in your <strong>nginx.conf</strong> file and the Flash Cache rules has been found. This could be simple whitespace differences, but you should compare the rules in the file with those below as soon as possible. Click the &#8217;Update Rules&#8217; button to update the rules."
-msgstr "Une différence a été trouvée entre les règles de votre fichier <strong>nginx.conf</strong> et les règles de Flash Cache. Il peut s’agir de simples différences d’espaces, mais vous devriez comparer au plus vite les règles du fichier avec celles ci-dessous. Cliquez sur le bouton &#8217;Mettre à jour les règles&#8217; pour les mettre à jour."
+msgid ""
+"A difference between the rules in your <strong>nginx.conf</strong> file and "
+"the Flash Cache rules has been found. This could be simple whitespace "
+"differences, but you should compare the rules in the file with those below "
+"as soon as possible. Click the &#8217;Update Rules&#8217; button to update "
+"the rules."
+msgstr ""
+"Une différence a été trouvée entre les règles de votre fichier "
+"<strong>nginx.conf</strong> et les règles de Flash Cache. Il peut s’agir de "
+"simples différences d’espaces, mais vous devriez comparer au plus vite les "
+"règles du fichier avec celles ci-dessous. Cliquez sur le bouton "
+"&#8217;Mettre à jour les règles&#8217; pour les mettre à jour."
 
 #: includes/settings.php:729
-msgid "A difference between the rules in your <strong>.htaccess</strong> file and the plugin rewrite rules has been found. This could be simple whitespace differences, but you should compare the rules in the file with those below as soon as possible. Click the &#8217;Update Rules&#8217; button to update the rules."
-msgstr "Une différence a été trouvée entre les règles de votre fichier <strong>.htaccess</strong> et les règles de réécriture de l’extension. Il peut s’agir de simples différences d’espaces, mais vous devriez comparer au plus vite les règles du fichier avec celles ci-dessous. Cliquez sur le bouton &#8217;Mettre à jour les règles&#8217; pour les mettre à jour."
+msgid ""
+"A difference between the rules in your <strong>.htaccess</strong> file and "
+"the plugin rewrite rules has been found. This could be simple whitespace "
+"differences, but you should compare the rules in the file with those below "
+"as soon as possible. Click the &#8217;Update Rules&#8217; button to update "
+"the rules."
+msgstr ""
+"Une différence a été trouvée entre les règles de votre fichier "
+"<strong>.htaccess</strong> et les règles de réécriture de l’extension. Il "
+"peut s’agir de simples différences d’espaces, mais vous devriez comparer au "
+"plus vite les règles du fichier avec celles ci-dessous. Cliquez sur le "
+"bouton &#8217;Mettre à jour les règles&#8217; pour les mettre à jour."
 
 #: includes/settings.php:739
 msgid "Update Rules"
 msgstr "Mettre à jour les règles"
 
 #: includes/settings.php:785
-msgid "The cache folder must be a folder inside the site, such as flash_cache/, outside the WordPress folders. The current folder was kept."
-msgstr "Le dossier du cache doit être un dossier situé dans le site, comme flash_cache/, en dehors des dossiers de WordPress. Le dossier actuel a été conservé."
+msgid ""
+"The cache folder must be a folder inside the site, such as flash_cache/, "
+"outside the WordPress folders. The current folder was kept."
+msgstr ""
+"Le dossier du cache doit être un dossier situé dans le site, comme "
+"flash_cache/, en dehors des dossiers de WordPress. Le dossier actuel a été "
+"conservé."
 
 #: includes/settings.php:832
 msgid "Web server rules updated"
@@ -1634,119 +2088,124 @@ msgstr "Recompter"
 
 #: includes/integrations.php:264
 msgid "Integrations: never cached"
-msgstr ""
+msgstr "Intégrations : jamais en cache"
 
 #: includes/integrations.php:308
 #, php-format
 msgid "Flash Cache found %s."
-msgstr ""
-
-#: includes/integrations.php:309
-msgid "Keep personal pages, such as carts, checkouts and accounts, out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the site stays cached."
-msgstr ""
+msgstr "Flash Cache a trouvé %s."
 
 #: includes/integrations.php:310 includes/integrations.php:382
 msgid "Apply recommended settings"
-msgstr ""
+msgstr "Appliquer les réglages recommandés"
 
 #: includes/integrations.php:311
 msgid "Review first"
-msgstr ""
+msgstr "Examiner d'abord"
 
 #: includes/integrations.php:312
 msgid "Not now"
-msgstr ""
+msgstr "Pas maintenant"
 
 #: includes/integrations.php:318
 msgid "The plugin Flash Cache was set up for is no longer active."
-msgstr ""
+msgstr "Le plugin pour lequel Flash Cache a été configuré n'est plus actif."
 
 #: includes/integrations.php:319
 msgid "Remove its settings"
-msgstr ""
+msgstr "Supprimer ses réglages"
 
 #: includes/integrations.php:326
-msgid "Recommended settings applied. The cache was emptied and fills again as visitors arrive."
-msgstr ""
+msgid ""
+"Recommended settings applied. The cache was emptied and fills again as "
+"visitors arrive."
+msgstr "Réglages recommandés appliqués. Le cache a été vidé et se remplit de nouveau à mesure que les visiteurs arrivent."
 
 #: includes/integrations.php:344
 msgid "The integration settings were removed."
-msgstr ""
+msgstr "Les réglages d'intégration ont été supprimés."
 
 #: includes/integrations.php:353 includes/integrations.php:364
 #: includes/integrations.php:388
 msgid "Integrations"
-msgstr ""
+msgstr "Intégrations"
 
 #: includes/integrations.php:394
 msgid "Detected"
-msgstr ""
+msgstr "Détecté"
 
 #: includes/integrations.php:396
 msgid "No supported plugin is active."
-msgstr ""
+msgstr "Aucun plugin pris en charge n'est actif."
 
 #: includes/integrations.php:403
 #, php-format
 msgid "recommended settings applied on %s"
-msgstr ""
+msgstr "réglages recommandés appliqués le %s"
 
 #: includes/integrations.php:407
 msgid "recommended settings not applied"
-msgstr ""
+msgstr "réglages recommandés non appliqués"
 
 #: includes/integrations.php:411
-msgid "Personal pages, such as carts, checkouts and accounts, change from one visitor to the next, so they must never be stored. Everything else, such as your shop, products and categories, stays cached."
-msgstr ""
+msgid ""
+"Personal pages, such as carts, checkouts and accounts, change from one "
+"visitor to the next, so they must never be stored. Everything else, such as "
+"your shop, products and categories, stays cached."
+msgstr "Les pages personnelles, comme les paniers, les paiements et les comptes, changent d'un visiteur à l'autre : elles ne doivent donc jamais être stockées. Tout le reste, comme votre boutique, ses produits et ses catégories, reste en cache."
 
 #: includes/integrations.php:413
 msgid "A page changed since these settings were applied."
-msgstr ""
+msgstr "Une page a changé depuis l'application de ces réglages."
 
 #: includes/integrations.php:413
 msgid "Update the addresses"
-msgstr ""
+msgstr "Mettre à jour les adresses"
 
 #: includes/integrations.php:382
 msgid "Reset to recommended"
-msgstr ""
+msgstr "Rétablir les réglages recommandés"
 
 #: includes/integrations.php:384
 msgid "Remove these settings"
-msgstr ""
+msgstr "Supprimer ces réglages"
 
 #: includes/integrations.php:422
 msgid "Never cached"
-msgstr ""
+msgstr "Jamais en cache"
 
 #: includes/integrations.php:427
 #, php-format
-msgid "They live in the pattern “%s”, first in the list. You can edit it like any other pattern."
-msgstr ""
+msgid ""
+"They live in the pattern “%s”, first in the list. You can edit it like any "
+"other pattern."
+msgstr "Elles se trouvent dans la composition « %s », en tête de la liste. Vous pouvez la modifier comme n'importe quelle autre composition."
 
 #: includes/integrations.php:427
 msgid "Lines you add to it stay until you use “Reset to recommended”."
-msgstr ""
+msgstr "Les lignes que vous ajoutez restent en place jusqu'à ce que vous utilisiez « Rétablir les réglages recommandés »."
 
 #: includes/integrations.php:432
 msgid "Visitors sent to the live site"
-msgstr ""
+msgstr "Visiteurs dirigés vers le site en direct"
 
 #: includes/integrations.php:436
-msgid "A visitor with one of these cookies, such as a cart, always gets the live page. Edit the list in Advanced options."
-msgstr ""
+msgid ""
+"A visitor with one of these cookies, such as a cart, always gets the live "
+"page. Edit the list in Advanced options."
+msgstr "Un visiteur qui a l'un de ces cookies, comme celui d'un panier, reçoit toujours la page en direct. Modifiez la liste dans Options avancées."
 
 #: includes/integrations.php:439
 msgid "On: pages that ask not to be cached are not stored."
-msgstr ""
+msgstr "Activé : les pages qui demandent à ne pas être mises en cache ne sont pas stockées."
 
 #: includes/integrations.php:439
 msgid "Off."
-msgstr ""
+msgstr "Désactivé."
 
 #: includes/integrations.php:440
 msgid "Change in Advanced options"
-msgstr ""
+msgstr "Modifier dans Options avancées"
 
 #. translators: %d: number of people who asked for it.
 #: includes/votes.php:86
@@ -1762,7 +2221,9 @@ msgstr "Vous utilisez LiteSpeed Enterprise ?"
 
 #: includes/votes.php:138
 msgid "We are evaluating a faster mode for it. Tell us if you would use it."
-msgstr "Nous évaluons un mode plus rapide pour celui-ci. Dites-nous si vous l’utiliseriez."
+msgstr ""
+"Nous évaluons un mode plus rapide pour celui-ci. Dites-nous si vous "
+"l’utiliseriez."
 
 #: includes/votes.php:139
 msgid "Tell us"
@@ -1773,16 +2234,29 @@ msgid "Are you using or want to use LiteSpeed Enterprise?"
 msgstr "Vous utilisez ou voulez utiliser LiteSpeed Enterprise ?"
 
 #: includes/votes.php:152
-msgid "We are evaluating a faster mode for LiteSpeed Enterprise. If enough people ask for it, we will build it. Press the button to let us know you are interested and add one more to the list."
-msgstr "Nous évaluons un mode plus rapide pour LiteSpeed Enterprise. Si assez de personnes le demandent, nous le construirons. Cliquez sur le bouton pour nous dire que cela vous intéresse et ajouter un nom de plus à la liste."
+msgid ""
+"We are evaluating a faster mode for LiteSpeed Enterprise. If enough people "
+"ask for it, we will build it. Press the button to let us know you are "
+"interested and add one more to the list."
+msgstr ""
+"Nous évaluons un mode plus rapide pour LiteSpeed Enterprise. Si assez de "
+"personnes le demandent, nous le construirons. Cliquez sur le bouton pour "
+"nous dire que cela vous intéresse et ajouter un nom de plus à la liste."
 
 #: includes/votes.php:154
 msgid "I'm interested in LiteSpeed Enterprise"
 msgstr "LiteSpeed Enterprise m’intéresse"
 
 #: includes/votes.php:155
-msgid "It sends your choice, whether this site runs LiteSpeed Enterprise, the Flash Cache and PHP versions, the site language and a random anonymous ID to flashcache.net: no email and no site address. One vote per site."
-msgstr "Il envoie votre choix, si ce site utilise LiteSpeed Enterprise, les versions de Flash Cache et de PHP, la langue du site et un identifiant anonyme aléatoire à flashcache.net : pas d’adresse e-mail ni d’adresse du site. Un vote par site."
+msgid ""
+"It sends your choice, whether this site runs LiteSpeed Enterprise, the Flash "
+"Cache and PHP versions, the site language and a random anonymous ID to "
+"flashcache.net: no email and no site address. One vote per site."
+msgstr ""
+"Il envoie votre choix, si ce site utilise LiteSpeed Enterprise, les versions "
+"de Flash Cache et de PHP, la langue du site et un identifiant anonyme "
+"aléatoire à flashcache.net : pas d’adresse e-mail ni d’adresse du site. Un "
+"vote par site."
 
 #: includes/votes.php:158
 msgid "Thanks, you're on the list."
@@ -1794,7 +2268,9 @@ msgstr "Comment l’utiliseriez-vous ? (facultatif)"
 
 #: includes/votes.php:164
 msgid "Email me when it is ready. I agree to share my email address for that."
-msgstr "M’écrire quand ce sera prêt. J’accepte de partager mon adresse e-mail pour cela."
+msgstr ""
+"M’écrire quand ce sera prêt. J’accepte de partager mon adresse e-mail pour "
+"cela."
 
 #: includes/votes.php:165
 msgid "Your email"
@@ -1806,32 +2282,141 @@ msgstr "Envoyer"
 
 #: includes/codes.php
 msgid "Expiring codes"
-msgstr ""
+msgstr "Codes à durée limitée"
 
 #. translators: 1: plugin or theme name, 2: link to a page
 #: includes/codes.php
 #, php-format
 msgid "%1$s, seen on %2$s"
-msgstr ""
+msgstr "%1$s, vu sur %2$s"
 
 #: includes/codes.php
 msgid "No expiring codes in the pages cached lately."
-msgstr ""
+msgstr "Aucun code à durée limitée dans les pages mises en cache récemment."
 
 #: includes/codes.php
 msgid "These codes last 12 to 24 hours. A page cached longer may stop working."
-msgstr ""
+msgstr "Ces codes durent de 12 à 24 heures. Une page restée en cache plus longtemps peut cesser de fonctionner."
 
 #: includes/codes.php
 msgid "How to avoid it"
-msgstr ""
+msgstr "Comment l'éviter"
 
 #: includes/codes.php
 msgid "Flash Cache PRO offers better ways to handle it."
-msgstr ""
+msgstr "Flash Cache PRO propose de meilleures façons de le gérer."
 
-#~ msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
-#~ msgstr "Chaque page est récupérée avec sa propre requête. Plus lent ; à utiliser lorsqu’une autre extension entre en conflit avec la mise en mémoire tampon de sortie."
+#: includes/about.php:165
+msgid "Ready for the plugins you use"
+msgstr "Prêt pour les plugins que vous utilisez"
 
-#~ msgid "Only pages whose URL contains every one of these texts use this pattern."
-#~ msgstr "Uniquement les pages dont l’URL contient tous ces textes utilisent cette composition."
+#: includes/about.php:166
+msgid ""
+"Some plugins print pages that change from one visitor to the next: a cart, "
+"an account, a referral link. Flash Cache recognises them, keeps those pages "
+"live and sets itself up in one click. Free and complete, like the rest of "
+"Flash Cache."
+msgstr "Certains plugins génèrent des pages qui changent d'un visiteur à l'autre : un panier, un compte, un lien de parrainage. Flash Cache les reconnaît, garde ces pages en direct et se configure en un clic. Gratuit et complet, comme le reste de Flash Cache."
+
+#: includes/about.php:168
+msgid "Recognised today"
+msgstr "Reconnus aujourd'hui"
+
+#: includes/about.php:168
+msgid ""
+"WooCommerce, Easy Digital Downloads and AffiliateWP, each with its own "
+"recommended settings."
+msgstr "WooCommerce, Easy Digital Downloads et AffiliateWP, chacun avec ses propres réglages recommandés."
+
+#: includes/about.php:171
+msgid "Open to more plugins"
+msgstr "Ouvert à d'autres plugins"
+
+#: includes/about.php:171
+msgid ""
+"Any plugin can describe its own settings with the flash_cache_integrations "
+"filter, and Flash Cache offers them like the ones it includes."
+msgstr "Tout plugin peut décrire ses propres réglages avec le filtre flash_cache_integrations, et Flash Cache les propose comme ceux qu'il inclut."
+
+#: includes/about.php:187 includes/integrations.php:481
+msgid "Is your plugin not here?"
+msgstr "Votre plugin n'y est pas ?"
+
+#: includes/about.php:188
+msgid ""
+"Ask for it, in this order. Whoever makes a plugin knows best which of its "
+"pages must stay live, and one integration then helps every user of that "
+"plugin."
+msgstr "Demandez-le dans cet ordre. Celui qui crée un plugin sait mieux que quiconque quelles pages doivent rester en direct, et une intégration profite alors à tous les utilisateurs de ce plugin."
+
+#: includes/about.php:190
+msgid "1. Ask the plugin's developer"
+msgstr "1. Demandez au développeur du plugin"
+
+#: includes/about.php:190
+msgid ""
+"Ask them to add Flash Cache support: a few lines with the "
+"flash_cache_integrations filter describe the pages and cookies of their "
+"plugin. The developer guide shows how."
+msgstr "Demandez-lui d'ajouter la prise en charge de Flash Cache : quelques lignes avec le filtre flash_cache_integrations décrivent les pages et les cookies de son plugin. Le guide du développeur explique comment."
+
+#: includes/about.php:191
+msgid "2. As a last resort, ask us"
+msgstr "2. En dernier recours, demandez-nous"
+
+#: includes/about.php:191
+msgid ""
+"Tell us which plugin you use and which of its pages or cookies are personal. "
+"We will look at adding it to Flash Cache."
+msgstr "Dites-nous quel plugin vous utilisez et lesquelles de ses pages ou de ses cookies sont personnelles. Nous étudierons son ajout à Flash Cache."
+
+#: includes/about.php:193 includes/integrations.php:482
+msgid "Developer guide"
+msgstr "Guide du développeur"
+
+#: includes/about.php:193 includes/integrations.php:483
+msgid "Ask us"
+msgstr "Demandez-nous"
+
+#: includes/about.php:195
+msgid "Review my integrations"
+msgstr "Examiner mes intégrations"
+
+#: includes/about.php:195
+msgid "Set up my integrations"
+msgstr "Configurer mes intégrations"
+
+#: includes/integrations.php:348
+msgid ""
+"Keep personal pages, such as carts, checkouts, accounts and referral links, "
+"out of the cache, send visitors with a cart to the live site and stop "
+"storing pages that ask not to be cached, while the rest of the site stays "
+"cached."
+msgstr "Gardez les pages personnelles, comme les paniers, les paiements, les comptes et les liens de parrainage, hors du cache, envoyez les visiteurs avec un panier vers le site en direct et cessez de stocker les pages qui demandent à ne pas être mises en cache, tandis que le reste du site reste en cache."
+
+#: includes/integrations.php:482
+msgid ""
+"Ask its developer to add Flash Cache support: a few lines with the "
+"flash_cache_integrations filter describe the pages and cookies of their "
+"plugin."
+msgstr "Demandez à son développeur d'ajouter la prise en charge de Flash Cache : quelques lignes avec le filtre flash_cache_integrations décrivent les pages et les cookies de son plugin."
+
+#: includes/integrations.php:483
+msgid ""
+"If that is not possible, tell us which plugin you use and which of its pages "
+"or cookies are personal, and we will look at adding it."
+msgstr "Si ce n'est pas possible, dites-nous quel plugin vous utilisez et lesquelles de ses pages ou de ses cookies sont personnelles, et nous étudierons son ajout."
+
+#~ msgid ""
+#~ "Every page is fetched with its own request. Slower; use it when another "
+#~ "plugin conflicts with output buffering."
+#~ msgstr ""
+#~ "Chaque page est récupérée avec sa propre requête. Plus lent ; à utiliser "
+#~ "lorsqu’une autre extension entre en conflit avec la mise en mémoire "
+#~ "tampon de sortie."
+
+#~ msgid ""
+#~ "Only pages whose URL contains every one of these texts use this pattern."
+#~ msgstr ""
+#~ "Uniquement les pages dont l’URL contient tous ces textes utilisent cette "
+#~ "composition."

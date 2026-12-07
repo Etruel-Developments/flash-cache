@@ -14,7 +14,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_x:1,2c;_ex:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c\n"
 "X-Poedit-Basepath: ..\n"
 "X-Textdomain-Support: yes\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -23,8 +24,12 @@ msgstr ""
 "X-Domain: flash-cache\n"
 
 #: flash_cache.php:151
-msgid "Flash Cache works on single WordPress sites and cannot be activated on a Multisite network."
-msgstr "Flash Cache tek WordPress sitelerinde çalışır ve bir çoklu site ağında etkinleştirilemez."
+msgid ""
+"Flash Cache works on single WordPress sites and cannot be activated on a "
+"Multisite network."
+msgstr ""
+"Flash Cache tek WordPress sitelerinde çalışır ve bir çoklu site ağında "
+"etkinleştirilemez."
 
 #: flash_cache.php:151
 msgid "Plugin not activated"
@@ -57,8 +62,12 @@ msgid "The super accelerator for WordPress"
 msgstr "WordPress için süper hızlandırıcı"
 
 #: includes/about.php:96
-msgid "Every page of your site becomes a static file that your web server sends straight to the visitor — no PHP, no WordPress, no waiting."
-msgstr "Sitenizin her sayfası, web sunucunuzun doğrudan ziyaretçiye gönderdiği statik bir dosyaya dönüşür; PHP yok, WordPress yok, bekleme yok."
+msgid ""
+"Every page of your site becomes a static file that your web server sends "
+"straight to the visitor — no PHP, no WordPress, no waiting."
+msgstr ""
+"Sitenizin her sayfası, web sunucunuzun doğrudan ziyaretçiye gönderdiği "
+"statik bir dosyaya dönüşür; PHP yok, WordPress yok, bekleme yok."
 
 #: includes/about.php:97
 msgid "★ Rate on WordPress.org"
@@ -82,10 +91,6 @@ msgid "Performance"
 msgstr "Başarım"
 
 #: includes/about.php:99
-msgid "Online stores"
-msgstr ""
-
-#: includes/about.php:99
 msgid "Servers"
 msgstr "Sunucular"
 
@@ -98,8 +103,13 @@ msgid "Measured, not promised"
 msgstr "Ölçülmüş, vaat edilmemiş"
 
 #: includes/about.php:104
-msgid "Home page on our Apache test site (WordPress 7.1, PHP 7.4), warm cache, compared with the same site without any cache plugin."
-msgstr "Apache test sitemizin ana sayfası (WordPress 7.1, PHP 7.4), ön belleği ısıtılmış hâlde, hiçbir ön bellek eklentisi olmayan aynı site ile karşılaştırıldı."
+msgid ""
+"Home page on our Apache test site (WordPress 7.1, PHP 7.4), warm cache, "
+"compared with the same site without any cache plugin."
+msgstr ""
+"Apache test sitemizin ana sayfası (WordPress 7.1, PHP 7.4), ön belleği "
+"ısıtılmış hâlde, hiçbir ön bellek eklentisi olmayan aynı site ile "
+"karşılaştırıldı."
 
 #: includes/about.php:106 includes/about.php:133
 msgid "0.85 ms"
@@ -138,32 +148,48 @@ msgid "Everything your cache needs"
 msgstr "Ön belleğinizin ihtiyaç duyduğu her şey"
 
 #: includes/about.php:111
-msgid "Free and complete: Flash Cache does not hold back its core to sell an upgrade."
-msgstr "Ücretsiz ve eksiksiz: Flash Cache, size bir yükseltme satmak için çekirdeğini geri tutmaz."
+msgid ""
+"Free and complete: Flash Cache does not hold back its core to sell an "
+"upgrade."
+msgstr ""
+"Ücretsiz ve eksiksiz: Flash Cache, size bir yükseltme satmak için "
+"çekirdeğini geri tutmaz."
 
 #: includes/about.php:113
 msgid "Truly static pages"
 msgstr "Gerçekten statik sayfalar"
 
 #: includes/about.php:113
-msgid "Served by the web server's own rules. A fresh page never starts WordPress, not even to check its age."
-msgstr "Web sunucusunun kendi kuralları tarafından sunulur. Taze bir sayfa, yaşını denetlemek için bile WordPress'i asla başlatmaz."
+msgid ""
+"Served by the web server's own rules. A fresh page never starts WordPress, "
+"not even to check its age."
+msgstr ""
+"Web sunucusunun kendi kuralları tarafından sunulur. Taze bir sayfa, yaşını "
+"denetlemek için bile WordPress'i asla başlatmaz."
 
 #: includes/about.php:114
 msgid "Cache patterns"
 msgstr "Ön bellek modelleri"
 
 #: includes/about.php:114
-msgid "One set of rules for each kind of page, with its own lifetime. Drag them into the order you want."
-msgstr "Her sayfa türü için kendi ömrüne sahip bir kural kümesi. İstediğiniz sıraya sürükleyin."
+msgid ""
+"One set of rules for each kind of page, with its own lifetime. Drag them "
+"into the order you want."
+msgstr ""
+"Her sayfa türü için kendi ömrüne sahip bir kural kümesi. İstediğiniz sıraya "
+"sürükleyin."
 
 #: includes/about.php:115
 msgid "Background refreshes"
 msgstr "Arka planda yenilemeler"
 
 #: includes/about.php:115
-msgid "Visitors never meet an empty cache. One refresh per page, however many arrive when it expires."
-msgstr "Ziyaretçiler asla boş bir ön belleğe rastlamaz. Süresi dolduğunda kaç kişi gelirse gelsin sayfa başına tek bir yenileme."
+msgid ""
+"Visitors never meet an empty cache. One refresh per page, however many "
+"arrive when it expires."
+msgstr ""
+"Ziyaretçiler asla boş bir ön belleğe rastlamaz. Süresi dolduğunda kaç kişi "
+"gelirse gelsin sayfa başına tek bir yenileme."
 
 #: includes/about.php:116
 msgid "Preload the site"
@@ -171,39 +197,57 @@ msgstr "Sitenin ön yüklenmesi"
 
 #: includes/about.php:116
 msgid "A background crawler warms the cache in small batches you control."
-msgstr "Arka plandaki bir tarayıcı, sizin denetlediğiniz küçük gruplarla ön belleği ısıtır."
+msgstr ""
+"Arka plandaki bir tarayıcı, sizin denetlediğiniz küçük gruplarla ön belleği "
+"ısıtır."
 
 #: includes/about.php:117
 msgid "Lighter pages"
 msgstr "Daha hafif sayfalar"
 
 #: includes/about.php:117
-msgid "Styles and scripts combined into fewer files, shared by every page, pre-compressed with gzip."
-msgstr "Daha az dosyada birleştirilmiş, her sayfa tarafından paylaşılan ve gzip ile önceden sıkıştırılmış stiller ve betikler."
+msgid ""
+"Styles and scripts combined into fewer files, shared by every page, pre-"
+"compressed with gzip."
+msgstr ""
+"Daha az dosyada birleştirilmiş, her sayfa tarafından paylaşılan ve gzip ile "
+"önceden sıkıştırılmış stiller ve betikler."
 
 #: includes/about.php:118
 msgid "Always in the know"
 msgstr "Her zaman haberdar"
 
 #: includes/about.php:118
-msgid "Live statistics of pages, styles, scripts and fonts, loaded instantly at any cache size."
-msgstr "Sayfaların, stillerin, betiklerin ve yazı tiplerinin canlı istatistikleri; ön bellek ne kadar büyük olursa olsun anında yüklenir."
+msgid ""
+"Live statistics of pages, styles, scripts and fonts, loaded instantly at any "
+"cache size."
+msgstr ""
+"Sayfaların, stillerin, betiklerin ve yazı tiplerinin canlı istatistikleri; "
+"ön bellek ne kadar büyük olursa olsun anında yüklenir."
 
 #: includes/about.php:119
 msgid "Clean and portable"
 msgstr "Temiz ve taşınabilir"
 
 #: includes/about.php:119
-msgid "No drop-in files, no wp-config.php changes. Deactivate it and the rules and the cache are gone."
-msgstr "drop-in dosyası yok, wp-config.php değişikliği yok. Etkisizleştirirseniz kurallar ve ön bellek yok olur."
+msgid ""
+"No drop-in files, no wp-config.php changes. Deactivate it and the rules and "
+"the cache are gone."
+msgstr ""
+"drop-in dosyası yok, wp-config.php değişikliği yok. Etkisizleştirirseniz "
+"kurallar ve ön bellek yok olur."
 
 #: includes/about.php:120
 msgid "Made for autoblogs"
 msgstr "Otomatik bloglar için yapıldı"
 
 #: includes/about.php:120
-msgid "Bulk publishing, like a WPeMatico fetch, refreshes the home page and each archive once per batch."
-msgstr "WPeMatico çekimi gibi toplu yayımlama, ana sayfayı ve her arşivi grup başına yalnızca bir kez yeniler."
+msgid ""
+"Bulk publishing, like a WPeMatico fetch, refreshes the home page and each "
+"archive once per batch."
+msgstr ""
+"WPeMatico çekimi gibi toplu yayımlama, ana sayfayı ve her arşivi grup başına "
+"yalnızca bir kez yeniler."
 
 #: includes/about.php:120
 msgid "Let's autoblog →"
@@ -214,8 +258,13 @@ msgid "Go further with Pro"
 msgstr "Pro ile daha ileri gidin"
 
 #: includes/about.php:121
-msgid "Live blocks and widgets, shared widget cache, minify, local fonts and more. Not required, but it keeps the free plugin growing."
-msgstr "Canlı bloklar ve bileşenler, paylaşılan bileşen ön belleği, küçültme, yerel yazı tipleri ve daha fazlası. Gerekli değil, ancak ücretsiz eklentinin büyümesine yardımcı olur."
+msgid ""
+"Live blocks and widgets, shared widget cache, minify, local fonts and more. "
+"Not required, but it keeps the free plugin growing."
+msgstr ""
+"Canlı bloklar ve bileşenler, paylaşılan bileşen ön belleği, küçültme, yerel "
+"yazı tipleri ve daha fazlası. Gerekli değil, ancak ücretsiz eklentinin "
+"büyümesine yardımcı olur."
 
 #: includes/about.php:121
 msgid "Compare Free vs Pro →"
@@ -226,8 +275,12 @@ msgid "Same server, with and without Flash Cache"
 msgstr "Aynı sunucu, Flash Cache ile ve onsuz"
 
 #: includes/about.php:129
-msgid "Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, home page, ApacheBench 3,000 requests at 10 concurrent. Bars start at the same baseline."
-msgstr "Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, ana sayfa, 3.000 istek ve 10 eşzamanlı ile ApacheBench. Çubuklar aynı taban çizgisinden başlar."
+msgid ""
+"Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, home page, ApacheBench 3,000 "
+"requests at 10 concurrent. Bars start at the same baseline."
+msgstr ""
+"Apache 2.4, WordPress 7.1, PHP 7.4 + OPcache, ana sayfa, 3.000 istek ve 10 "
+"eşzamanlı ile ApacheBench. Çubuklar aynı taban çizgisinden başlar."
 
 #: includes/about.php:131
 msgid "Time to first byte"
@@ -274,24 +327,39 @@ msgid "Honest reading:"
 msgstr "Dürüst okuma:"
 
 #: includes/about.php:148
-msgid "against plugins that also serve static files, raw speed is equal. Flash Cache sends 7–9× fewer bytes per visit, lets the browser keep the page for a day, and keeps itself up to date when you publish — all by default."
-msgstr "statik dosyaları da sunan eklentilere kıyasla ham hız aynıdır. Flash Cache her ziyarette 7–9× daha az bayt gönderir, tarayıcının sayfayı bir gün saklamasını sağlar ve siz yayımladığınızda kendini güncel tutar; hepsi varsayılan olarak."
+msgid ""
+"against plugins that also serve static files, raw speed is equal. Flash "
+"Cache sends 7–9× fewer bytes per visit, lets the browser keep the page for a "
+"day, and keeps itself up to date when you publish — all by default."
+msgstr ""
+"statik dosyaları da sunan eklentilere kıyasla ham hız aynıdır. Flash Cache "
+"her ziyarette 7–9× daha az bayt gönderir, tarayıcının sayfayı bir gün "
+"saklamasını sağlar ve siz yayımladığınızda kendini güncel tutar; hepsi "
+"varsayılan olarak."
 
 #: includes/about.php:149
 msgid "Even faster with Pro"
 msgstr "Pro ile daha da hızlı"
 
 #: includes/about.php:150
-msgid "Optimizations that add performance on top of the free plugin, and fund its development."
-msgstr "Ücretsiz eklentiye başarım katan ve geliştirilmesini finanse eden iyileştirmeler."
+msgid ""
+"Optimizations that add performance on top of the free plugin, and fund its "
+"development."
+msgstr ""
+"Ücretsiz eklentiye başarım katan ve geliştirilmesini finanse eden "
+"iyileştirmeler."
 
 #: includes/about.php:152
 msgid "Minify CSS and JavaScript"
 msgstr "CSS ve JavaScript'i küçült"
 
 #: includes/about.php:152
-msgid "The combined files lose spaces and comments, so every visit carries fewer bytes."
-msgstr "Birleştirilmiş dosyalar boşluklarını ve yorumlarını kaybeder, böylece her ziyaret daha az bayt taşır."
+msgid ""
+"The combined files lose spaces and comments, so every visit carries fewer "
+"bytes."
+msgstr ""
+"Birleştirilmiş dosyalar boşluklarını ve yorumlarını kaybeder, böylece her "
+"ziyaret daha az bayt taşır."
 
 #: includes/about.php:153 includes/about.php:220
 msgid "Google Fonts on your server"
@@ -306,24 +374,36 @@ msgid "Shared widget cache"
 msgstr "Paylaşılan bileşen ön belleği"
 
 #: includes/about.php:154
-msgid "Widgets that look the same on every page are built once and shared, so rebuilding pages is cheaper."
-msgstr "Her sayfada aynı görünen bileşenler bir kez oluşturulur ve paylaşılır, böylece sayfaları yeniden oluşturmak daha ucuz olur."
+msgid ""
+"Widgets that look the same on every page are built once and shared, so "
+"rebuilding pages is cheaper."
+msgstr ""
+"Her sayfada aynı görünen bileşenler bir kez oluşturulur ve paylaşılır, "
+"böylece sayfaları yeniden oluşturmak daha ucuz olur."
 
 #: includes/about.php:155
 msgid "Live blocks without losing the cache"
 msgstr "Ön belleği kaybetmeden canlı bloklar"
 
 #: includes/about.php:155
-msgid "Only the marked block or widget renders on each visit, even refreshed every few minutes. The rest stays static."
-msgstr "Her ziyarette yalnızca işaretlenen blok veya bileşen işlenir, birkaç dakikada bir yenilense bile. Geri kalanı statik kalır."
+msgid ""
+"Only the marked block or widget renders on each visit, even refreshed every "
+"few minutes. The rest stays static."
+msgstr ""
+"Her ziyarette yalnızca işaretlenen blok veya bileşen işlenir, birkaç "
+"dakikada bir yenilense bile. Geri kalanı statik kalır."
 
 #: includes/about.php:156 includes/about.php:223
 msgid "Scripts in place, plugin by plugin"
 msgstr "Betikler yerinde, eklenti eklenti"
 
 #: includes/about.php:156
-msgid "Keep a problematic plugin's scripts out of the combined file without giving up optimization for the rest."
-msgstr "Sorunlu bir eklentinin betiklerini birleştirilmiş dosyanın dışında tutun; geri kalanın iyileştirilmesinden vazgeçmeyin."
+msgid ""
+"Keep a problematic plugin's scripts out of the combined file without giving "
+"up optimization for the rest."
+msgstr ""
+"Sorunlu bir eklentinin betiklerini birleştirilmiş dosyanın dışında tutun; "
+"geri kalanın iyileştirilmesinden vazgeçmeyin."
 
 #: includes/about.php:157
 msgid "Clear or rebuild a single post"
@@ -335,111 +415,116 @@ msgstr "Yazı listesinden ve kaydederken otomatik olarak."
 
 #: includes/about.php:163
 msgid "Made for online stores"
-msgstr ""
+msgstr "Çevrimiçi mağazalar için tasarlandı"
 
 #: includes/about.php:164
-msgid "WooCommerce test store with 27 products, nginx 1.26, WordPress 7.1, PHP 8.5, the shop page, ApacheBench 3,000 requests at 10 concurrent, compared with the same store without Flash Cache."
-msgstr ""
+msgid ""
+"WooCommerce test store with 27 products, nginx 1.26, WordPress 7.1, PHP 8.5, "
+"the shop page, ApacheBench 3,000 requests at 10 concurrent, compared with "
+"the same store without Flash Cache."
+msgstr "27 ürünlü WooCommerce test mağazası, nginx 1.26, WordPress 7.1, PHP 8.5, mağaza sayfası, 10 eşzamanlı ile 3.000 istekli ApacheBench, aynı mağazanın Flash Cache olmadan hâliyle karşılaştırıldı."
 
 #: includes/about.php:166
 msgid "shop page requests per second"
-msgstr ""
+msgstr "mağaza sayfası isteği/saniye"
 
 #: includes/about.php:166
 msgid "50 without cache"
-msgstr ""
+msgstr "50 ön bellek olmadan"
 
 #: includes/about.php:167
 msgid "0.44 ms"
-msgstr ""
+msgstr "0,44 ms"
 
 #: includes/about.php:167
 msgid "per request"
-msgstr ""
+msgstr "istek başına"
 
 #: includes/about.php:167
 msgid "99 ms without cache"
-msgstr ""
+msgstr "99 ms ön bellek olmadan"
 
 #: includes/about.php:168
 msgid "1 click"
-msgstr ""
+msgstr "1 tıklama"
 
 #: includes/about.php:168
 msgid "to set the store up"
-msgstr ""
+msgstr "mağazayı kurmak için"
 
 #: includes/about.php:168
 msgid "and one to reset it"
-msgstr ""
-
-#: includes/about.php:170
-msgid "Fast shop, correct checkout"
-msgstr ""
-
-#: includes/about.php:171
-msgid "WooCommerce and Easy Digital Downloads are recognised automatically. Free and complete, like the rest of Flash Cache."
-msgstr ""
+msgstr "ve sıfırlamak için bir tıklama"
 
 #: includes/about.php:173
 msgid "Carts, checkouts and accounts stay live"
-msgstr ""
+msgstr "Sepetler, ödeme sayfaları ve hesaplar canlı kalır"
 
 #: includes/about.php:173
-msgid "Found by the page options of the store plugin and by their shortcodes or blocks, never stored, together with the add-to-cart, listener and download links."
-msgstr ""
+msgid ""
+"Found by the page options of the store plugin and by their shortcodes or "
+"blocks, never stored, together with the add-to-cart, listener and download "
+"links."
+msgstr "Mağaza eklentisinin sayfa seçenekleriyle ve kısa kodları veya blokları ile bulunur, asla saklanmaz; sepete ekleme, dinleyici ve indirme bağlantıları da öyle."
 
 #: includes/about.php:174
 msgid "Customers with a cart see the live site"
-msgstr ""
+msgstr "Sepeti olan müşteriler canlı siteyi görür"
 
 #: includes/about.php:174
-msgid "Everyone else gets the static page. A visitor who adds a product is sent to WordPress until the cart is empty again."
-msgstr ""
+msgid ""
+"Everyone else gets the static page. A visitor who adds a product is sent to "
+"WordPress until the cart is empty again."
+msgstr "Diğer herkes statik sayfayı alır. Ürün ekleyen bir ziyaretçi, sepet yeniden boşalana kadar WordPress'e yönlendirilir."
 
 #: includes/about.php:175
 msgid "Prices and stock stay right"
-msgstr ""
+msgstr "Fiyatlar ve stok doğru kalır"
 
 #: includes/about.php:175
-msgid "When a price, stock, sale, review or download version changes, even through an import or an order, only the pages that show that product are refreshed, a few at a time on large catalogs."
-msgstr ""
+msgid ""
+"When a price, stock, sale, review or download version changes, even through "
+"an import or an order, only the pages that show that product are refreshed, "
+"a few at a time on large catalogs."
+msgstr "Bir fiyat, stok, indirim, yorum veya indirme sürümü değiştiğinde, içe aktarma ya da sipariş yoluyla bile olsa, yalnızca o ürünü gösteren sayfalar yenilenir; büyük kataloglarda birkaçı bir seferde."
 
 #: includes/about.php:176
 msgid "One-click setup"
-msgstr ""
+msgstr "Tek tıkla kurulum"
 
 #: includes/about.php:176
-msgid "A notice offers the recommended settings and the Integrations screen shows what they do. “Reset to recommended” brings them back after any change."
-msgstr ""
+msgid ""
+"A notice offers the recommended settings and the Integrations screen shows "
+"what they do. “Reset to recommended” brings them back after any change."
+msgstr "Bir bildirim önerilen ayarları sunar, Entegrasyonlar ekranı ise ne yaptıklarını gösterir. “Önerilene sıfırla” herhangi bir değişiklikten sonra onları geri getirir."
 
 #: includes/about.php:177
 msgid "Respects other plugins"
-msgstr ""
+msgstr "Diğer eklentilere saygı gösterir"
 
 #: includes/about.php:177
-msgid "Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not stored: ready for memberships, courses and bookings too."
-msgstr ""
-
-#: includes/about.php:180
-msgid "Review my store settings"
-msgstr ""
-
-#: includes/about.php:180
-msgid "Set up my store"
-msgstr ""
+msgid ""
+"Pages that ask not to be cached (DONOTCACHEPAGE, no-store, private) are not "
+"stored: ready for memberships, courses and bookings too."
+msgstr "Ön belleğe alınmamasını isteyen sayfalar (DONOTCACHEPAGE, no-store, private) saklanmaz: üyelikler, kurslar ve rezervasyonlar için de hazır."
 
 #: includes/about.php:186
 msgid "Works where your site runs"
 msgstr "Siteniz nerede çalışıyorsa orada çalışır"
 
 #: includes/about.php:187
-msgid "Flash Cache writes the rules for your server and tells you whether it is running them."
-msgstr "Flash Cache sunucunuz için kuralları yazar ve onları çalıştırıp çalıştırmadığını söyler."
+msgid ""
+"Flash Cache writes the rules for your server and tells you whether it is "
+"running them."
+msgstr ""
+"Flash Cache sunucunuz için kuralları yazar ve onları çalıştırıp "
+"çalıştırmadığını söyler."
 
 #: includes/about.php:189
 msgid "Rules written to .htaccess in their own marked blocks. Zero setup."
-msgstr "Kurallar .htaccess içine kendi işaretli bloklarında yazılır. Kurulum gerekmez."
+msgstr ""
+"Kurallar .htaccess içine kendi işaretli bloklarında yazılır. Kurulum "
+"gerekmez."
 
 #: includes/about.php:189 includes/about.php:190
 msgid "automatic"
@@ -450,8 +535,12 @@ msgid "Enterprise: same .htaccess rules, same static speed."
 msgstr "Enterprise: aynı .htaccess kuralları, aynı statik hız."
 
 #: includes/about.php:191
-msgid "Cached pages straight from disk, compressed by the server. 48,000+ req/s measured."
-msgstr "Ön bellekteki sayfalar doğrudan diskten sunulur ve sunucu tarafından sıkıştırılır. 48.000'den fazla istek/sn ölçüldü."
+msgid ""
+"Cached pages straight from disk, compressed by the server. 48,000+ req/s "
+"measured."
+msgstr ""
+"Ön bellekteki sayfalar doğrudan diskten sunulur ve sunucu tarafından "
+"sıkıştırılır. 48.000'den fazla istek/sn ölçüldü."
 
 #: includes/about.php:191
 msgid "restart once"
@@ -466,16 +555,26 @@ msgid "copy & paste"
 msgstr "kopyala ve yapıştır"
 
 #: includes/about.php:195
-msgid "PHP 7.2 or later · WordPress 5.9 or later · single sites · tested with WPeMatico and its add-ons."
-msgstr "PHP 7.2 veya sonrası · WordPress 5.9 veya sonrası · tek siteler · WPeMatico ve eklentileriyle denendi."
+msgid ""
+"PHP 7.2 or later · WordPress 5.9 or later · single sites · tested with "
+"WPeMatico and its add-ons."
+msgstr ""
+"PHP 7.2 veya sonrası · WordPress 5.9 veya sonrası · tek siteler · WPeMatico "
+"ve eklentileriyle denendi."
 
 #: includes/about.php:200
 msgid "You don't need Pro. But it helps a lot."
 msgstr "Pro'ya ihtiyacınız yok. Ama çok yardımcı olur."
 
 #: includes/about.php:201
-msgid "Flash Cache is complete and free. Pro is not required to get the best of it: it adds a few extras, and every license — priced so low on purpose — pays for support and for new improvements to the free plugin."
-msgstr "Flash Cache eksiksiz ve ücretsizdir. En iyisini almak için Pro gerekli değildir: birkaç ek özellik sunar ve bilerek düşük fiyatlı her lisans, ücretsiz eklentinin desteğini ve yeni iyileştirmelerini finanse eder."
+msgid ""
+"Flash Cache is complete and free. Pro is not required to get the best of it: "
+"it adds a few extras, and every license — priced so low on purpose — pays "
+"for support and for new improvements to the free plugin."
+msgstr ""
+"Flash Cache eksiksiz ve ücretsizdir. En iyisini almak için Pro gerekli "
+"değildir: birkaç ek özellik sunar ve bilerek düşük fiyatlı her lisans, "
+"ücretsiz eklentinin desteğini ve yeni iyileştirmelerini finanse eder."
 
 #: includes/about.php:205
 msgid "Static pages served without PHP"
@@ -499,15 +598,24 @@ msgstr "Apache, LiteSpeed, OpenLiteSpeed ve nginx"
 
 #: includes/about.php:210
 msgid "Pages with query strings cached, without tracking-parameter duplicates"
-msgstr "Sorgu dizgeli sayfalar ön bellekte, izleme parametrelerinden doğan kopyalar olmadan"
+msgstr ""
+"Sorgu dizgeli sayfalar ön bellekte, izleme parametrelerinden doğan kopyalar "
+"olmadan"
 
 #: includes/about.php:211
-msgid "Cache refreshed by itself when you publish, comment or change widgets, menus and themes"
-msgstr "Siz yayımladığınızda, yorum yaptığınızda ya da bileşenleri, menüleri ve temaları değiştirdiğinizde ön bellek kendini yeniler"
+msgid ""
+"Cache refreshed by itself when you publish, comment or change widgets, menus "
+"and themes"
+msgstr ""
+"Siz yayımladığınızda, yorum yaptığınızda ya da bileşenleri, menüleri ve "
+"temaları değiştirdiğinizde ön bellek kendini yeniler"
 
 #: includes/about.php:212
-msgid "Only one refresh per page at a time, so visitors never meet an empty cache"
-msgstr "Sayfa başına aynı anda yalnızca bir yenileme, böylece ziyaretçiler asla boş bir ön belleğe rastlamaz"
+msgid ""
+"Only one refresh per page at a time, so visitors never meet an empty cache"
+msgstr ""
+"Sayfa başına aynı anda yalnızca bir yenileme, böylece ziyaretçiler asla boş "
+"bir ön belleğe rastlamaz"
 
 #: includes/about.php:213
 msgid "Browser cache time of your choice"
@@ -531,7 +639,9 @@ msgstr "CSS ve JS'yi küçült"
 
 #: includes/about.php:219
 msgid "The combined files lose spaces and comments, so they weigh less."
-msgstr "Birleştirilmiş dosyalar boşluklarını ve yorumlarını kaybeder, böylece daha az yer kaplar."
+msgstr ""
+"Birleştirilmiş dosyalar boşluklarını ve yorumlarını kaybeder, böylece daha "
+"az yer kaplar."
 
 #: includes/about.php:220
 msgid "Pages make fewer requests to other sites."
@@ -542,12 +652,20 @@ msgid "Widgets and blocks without cache"
 msgstr "Ön belleksiz bileşenler ve bloklar"
 
 #: includes/about.php:221
-msgid "Render a block or legacy widget live on every visit while the page stays cached."
-msgstr "Sayfa ön bellekte kalırken, bir bloğu veya eski bir bileşeni her ziyarette canlı olarak işleyin."
+msgid ""
+"Render a block or legacy widget live on every visit while the page stays "
+"cached."
+msgstr ""
+"Sayfa ön bellekte kalırken, bir bloğu veya eski bir bileşeni her ziyarette "
+"canlı olarak işleyin."
 
 #: includes/about.php:222
-msgid "Widgets built once and shared by every page; updating them never empties the cache."
-msgstr "Bileşenler bir kez oluşturulur ve tüm sayfalar tarafından paylaşılır; onları güncellemek ön belleği asla boşaltmaz."
+msgid ""
+"Widgets built once and shared by every page; updating them never empties the "
+"cache."
+msgstr ""
+"Bileşenler bir kez oluşturulur ve tüm sayfalar tarafından paylaşılır; onları "
+"güncellemek ön belleği asla boşaltmaz."
 
 #: includes/about.php:223
 msgid "Leave chosen plugins' scripts where they are."
@@ -558,8 +676,12 @@ msgid "Per-post tools"
 msgstr "Yazı başına araçlar"
 
 #: includes/about.php:224
-msgid "Clear a single post's cache from the posts list, and rebuild it when you save."
-msgstr "Bir yazının ön belleğini yazı listesinden boşaltın ve kaydederken yeniden oluşturun."
+msgid ""
+"Clear a single post's cache from the posts list, and rebuild it when you "
+"save."
+msgstr ""
+"Bir yazının ön belleğini yazı listesinden boşaltın ve kaydederken yeniden "
+"oluşturun."
 
 #: includes/about.php:225
 msgid "Updates and support"
@@ -575,7 +697,9 @@ msgstr "Flash Cache'i desteklediğiniz için teşekkürler"
 
 #: includes/about.php:229
 msgid "Your license funds support and new improvements for the free plugin."
-msgstr "Lisansınız, ücretsiz eklentinin desteğini ve yeni iyileştirmelerini finanse eder."
+msgstr ""
+"Lisansınız, ücretsiz eklentinin desteğini ve yeni iyileştirmelerini finanse "
+"eder."
 
 #: includes/about.php:230
 msgid "Manage your license"
@@ -586,8 +710,12 @@ msgid "Support Flash Cache and unlock the extras"
 msgstr "Flash Cache'i destekleyin ve ek özelliklerin kilidini açın"
 
 #: includes/about.php:232
-msgid "Every Pro license funds the free plugin's development. Pick the plan that fits your sites."
-msgstr "Her Pro lisansı ücretsiz eklentinin geliştirilmesini finanse eder. Sitelerinize uygun planı seçin."
+msgid ""
+"Every Pro license funds the free plugin's development. Pick the plan that "
+"fits your sites."
+msgstr ""
+"Her Pro lisansı ücretsiz eklentinin geliştirilmesini finanse eder. "
+"Sitelerinize uygun planı seçin."
 
 #: includes/about.php:233
 msgid "Get Flash Cache Pro →"
@@ -618,8 +746,15 @@ msgstr "Flash Cache Pro'nun güncellenmesi gerekiyor."
 #. translators: 1: installed Pro version, 2: Flash Cache version, 3: Pro version to install.
 #: includes/compat.php:54
 #, php-format
-msgid "Flash Cache Pro %1$s does not work with Flash Cache %2$s: its blocks and widgets without cache may show old content. Update Flash Cache Pro to %3$s or later from the Plugins screen; updates need an active license."
-msgstr "Flash Cache Pro %1$s, Flash Cache %2$s ile çalışmıyor: ön belleksiz blokları ve bileşenleri eski içerik gösterebilir. Flash Cache Pro'yu eklentiler ekranından %3$s veya sonrasına güncelleyin; güncellemeler etkin bir lisans gerektirir."
+msgid ""
+"Flash Cache Pro %1$s does not work with Flash Cache %2$s: its blocks and "
+"widgets without cache may show old content. Update Flash Cache Pro to %3$s "
+"or later from the Plugins screen; updates need an active license."
+msgstr ""
+"Flash Cache Pro %1$s, Flash Cache %2$s ile çalışmıyor: ön belleksiz blokları "
+"ve bileşenleri eski içerik gösterebilir. Flash Cache Pro'yu eklentiler "
+"ekranından %3$s veya sonrasına güncelleyin; güncellemeler etkin bir lisans "
+"gerektirir."
 
 #: includes/compat.php:59
 msgid "Go to Plugins"
@@ -693,7 +828,8 @@ msgstr "Pro'ya geç"
 
 #: includes/functions.php:1199
 msgid "Cache files have been removed to fit the new permalinks structure."
-msgstr "Ön bellek dosyaları, yeni kalıcı bağlantı yapısına uyması için kaldırıldı."
+msgstr ""
+"Ön bellek dosyaları, yeni kalıcı bağlantı yapısına uyması için kaldırıldı."
 
 #: includes/patterns.php:205
 msgid "Pattern"
@@ -748,20 +884,31 @@ msgid "Pattern Data"
 msgstr "Model verileri"
 
 #: includes/patterns.php:356
-msgid "This is the fallback pattern: it is always last in the list, so it caches every page that no other pattern takes."
-msgstr "Bu, yedek modeldir: listede her zaman sonuncudur, bu yüzden başka hiçbir modelin almadığı her sayfayı ön belleğe alır."
+msgid ""
+"This is the fallback pattern: it is always last in the list, so it caches "
+"every page that no other pattern takes."
+msgstr ""
+"Bu, yedek modeldir: listede her zaman sonuncudur, bu yüzden başka hiçbir "
+"modelin almadığı her sayfayı ön belleğe alır."
 
 #: includes/patterns.php:361
 msgid "Page types"
 msgstr "Sayfa türleri"
 
 #: includes/patterns.php:365
-msgid "The kinds of pages this pattern applies to; unchecked types are left to the other patterns. Each page follows the first pattern in the Patterns list that applies to it, and the Default pattern is always last."
-msgstr "Bu modelin uygulandığı sayfa türleri; işaretlenmeyen türler diğer modellere bırakılır. Her sayfa, model listesinde kendisine uyan ilk modeli izler ve varsayılan model her zaman sonuncudur."
+msgid ""
+"The kinds of pages this pattern applies to; unchecked types are left to the "
+"other patterns. Each page follows the first pattern in the Patterns list "
+"that applies to it, and the Default pattern is always last."
+msgstr ""
+"Bu modelin uygulandığı sayfa türleri; işaretlenmeyen türler diğer modellere "
+"bırakılır. Her sayfa, model listesinde kendisine uyan ilk modeli izler ve "
+"varsayılan model her zaman sonuncudur."
 
 #: includes/patterns.php:368
-msgid "A page must be one of the checked types and also meet the URL rules below."
-msgstr ""
+msgid ""
+"A page must be one of the checked types and also meet the URL rules below."
+msgstr "Bir sayfa, işaretli türlerden biri olmalı ve ayrıca aşağıdaki URL kurallarını da karşılamalıdır."
 
 #: includes/patterns.php:367
 msgid "Single posts and pages"
@@ -833,15 +980,17 @@ msgstr "Adres şunu içermeli"
 
 #: includes/patterns.php:437
 msgid "Any of these texts"
-msgstr ""
+msgstr "Bu metinlerden herhangi biri"
 
 #: includes/patterns.php:438
 msgid "All of these texts"
-msgstr ""
+msgstr "Bu metinlerin hepsi"
 
 #: includes/patterns.php:440
-msgid "Only pages whose URL contains these texts use this pattern. The URL includes its query string, for example “add-to-cart=”."
-msgstr ""
+msgid ""
+"Only pages whose URL contains these texts use this pattern. The URL includes "
+"its query string, for example “add-to-cart=”."
+msgstr "Yalnızca URL'si bu metinleri içeren sayfalar bu modeli kullanır. URL, sorgu dizesini de içerir, örneğin “add-to-cart=”."
 
 #: includes/patterns.php:441 includes/patterns.php:449
 msgid "One text per line."
@@ -852,8 +1001,12 @@ msgid "URL should not contain"
 msgstr "Adres şunu içermemeli"
 
 #: includes/patterns.php:448
-msgid "Pages whose URL contains any of these texts skip this pattern, for example “login”."
-msgstr "Adresi bu metinlerden herhangi birini içeren sayfalar bu modeli atlar, örneğin “login”."
+msgid ""
+"Pages whose URL contains any of these texts skip this pattern, for example "
+"“login”."
+msgstr ""
+"Adresi bu metinlerden herhangi birini içeren sayfalar bu modeli atlar, "
+"örneğin “login”."
 
 #: includes/patterns.php:456
 msgid "Cache type"
@@ -864,40 +1017,63 @@ msgid "Static HTML (fastest)"
 msgstr "Statik HTML (en hızlı)"
 
 #: includes/patterns.php:463
-msgid "The web server delivers the stored page without running PHP. Pages with a query string are not served from this cache."
-msgstr "Web sunucusu, kaydedilmiş sayfayı PHP çalıştırmadan iletir. Sorgu dizgeli sayfalar bu ön bellekten sunulmaz."
+msgid ""
+"The web server delivers the stored page without running PHP. Pages with a "
+"query string are not served from this cache."
+msgstr ""
+"Web sunucusu, kaydedilmiş sayfayı PHP çalıştırmadan iletir. Sorgu dizgeli "
+"sayfalar bu ön bellekten sunulmaz."
 
 #: includes/patterns.php:470
 msgid "PHP (pages with query strings)"
 msgstr "PHP (sorgu dizgeli sayfalar)"
 
 #: includes/patterns.php:471
-msgid "A small PHP file keeps one copy per query string, which suits searches and feeds. A bit slower than static HTML; form submissions always reach WordPress."
-msgstr "Küçük bir PHP dosyası her sorgu dizgesi için bir kopya tutar; bu aramalara ve akışlara uygundur. Statik HTML'den biraz daha yavaş; form gönderimleri her zaman WordPress'e ulaşır."
+msgid ""
+"A small PHP file keeps one copy per query string, which suits searches and "
+"feeds. A bit slower than static HTML; form submissions always reach "
+"WordPress."
+msgstr ""
+"Küçük bir PHP dosyası her sorgu dizgesi için bir kopya tutar; bu aramalara "
+"ve akışlara uygundur. Statik HTML'den biraz daha yavaş; form gönderimleri "
+"her zaman WordPress'e ulaşır."
 
 #: includes/patterns.php:478 includes/patterns.php:781
 msgid "Don't cache"
 msgstr "Ön belleğe alma"
 
 #: includes/patterns.php:479
-msgid "The pages this pattern applies to are always served live by WordPress. Place it above the patterns it must override."
-msgstr "Bu modelin uygulandığı sayfalar her zaman WordPress tarafından canlı olarak sunulur. Geçersiz kılması gereken modellerin üstüne yerleştirin."
+msgid ""
+"The pages this pattern applies to are always served live by WordPress. Place "
+"it above the patterns it must override."
+msgstr ""
+"Bu modelin uygulandığı sayfalar her zaman WordPress tarafından canlı olarak "
+"sunulur. Geçersiz kılması gereken modellerin üstüne yerleştirin."
 
 #: includes/patterns.php:488
 msgid "Refresh after"
 msgstr "Şundan sonra yenile"
 
 #: includes/patterns.php:491
-msgid "Seconds a cached page is served before a visit asks for a fresh copy. 86400 is one day."
-msgstr "Bir ziyaret yeni bir kopya isteyene kadar ön bellekteki bir sayfanın sunulduğu saniye sayısı. 86400 bir gündür."
+msgid ""
+"Seconds a cached page is served before a visit asks for a fresh copy. 86400 "
+"is one day."
+msgstr ""
+"Bir ziyaret yeni bir kopya isteyene kadar ön bellekteki bir sayfanın "
+"sunulduğu saniye sayısı. 86400 bir gündür."
 
 #: includes/patterns.php:495
 msgid "Preload refresh after"
 msgstr "Ön yükleme şundan sonra yenilesin"
 
 #: includes/patterns.php:498
-msgid "Seconds before the preload rebuilds a cached page. With “Refresh expired pages: from the preload only”, the preload uses “Refresh after” instead."
-msgstr "Ön yüklemenin ön bellekteki bir sayfayı yeniden oluşturmasına kadar geçen saniye. “Süresi dolan sayfaları yenile: yalnızca ön yüklemeden” ile ön yükleme bunun yerine “Şundan sonra yenile” değerini kullanır."
+msgid ""
+"Seconds before the preload rebuilds a cached page. With “Refresh expired "
+"pages: from the preload only”, the preload uses “Refresh after” instead."
+msgstr ""
+"Ön yüklemenin ön bellekteki bir sayfayı yeniden oluşturmasına kadar geçen "
+"saniye. “Süresi dolan sayfaları yenile: yalnızca ön yüklemeden” ile ön "
+"yükleme bunun yerine “Şundan sonra yenile” değerini kullanır."
 
 #: includes/patterns.php:762
 msgid "Order"
@@ -921,7 +1097,9 @@ msgstr "Sırayı değiştirmek için sürükleyin"
 
 #: includes/patterns.php:777
 msgid "Fallback: always last, it caches every page no other pattern takes."
-msgstr "Yedek: her zaman sonuncudur, başka hiçbir modelin almadığı her sayfayı ön belleğe alır."
+msgstr ""
+"Yedek: her zaman sonuncudur, başka hiçbir modelin almadığı her sayfayı ön "
+"belleğe alır."
 
 #. translators: 1: Cache type (HTML or PHP), 2: Time span such as "1 day".
 #: includes/patterns.php:784
@@ -982,12 +1160,12 @@ msgstr "Adres şunu içermiyor: %s"
 #: includes/patterns.php:820
 #, php-format
 msgid "URL contains any of: %s"
-msgstr ""
+msgstr "URL şunlardan birini içerir: %s"
 
 #: includes/patterns.php:820
 #, php-format
 msgid "URL contains all of: %s"
-msgstr ""
+msgstr "URL şunların hepsini içerir: %s"
 
 #: includes/patterns.php:909 includes/preload.php:446 includes/settings.php:854
 #: includes/settings.php:874
@@ -1032,12 +1210,19 @@ msgid "Execute Preload"
 msgstr "Ön yüklemeyi çalıştır"
 
 #: includes/preload.php:298
-msgid "Preload builds the cache of the public pages, and optionally their categories and tags, following your patterns, so visitors find them already cached."
-msgstr "Ön yükleme, modellerinizi izleyerek herkese açık sayfaların ve isteğe bağlı olarak kategorilerinin ve etiketlerinin ön belleğini oluşturur; böylece ziyaretçiler onları zaten ön bellekte bulur."
+msgid ""
+"Preload builds the cache of the public pages, and optionally their "
+"categories and tags, following your patterns, so visitors find them already "
+"cached."
+msgstr ""
+"Ön yükleme, modellerinizi izleyerek herkese açık sayfaların ve isteğe bağlı "
+"olarak kategorilerinin ve etiketlerinin ön belleğini oluşturur; böylece "
+"ziyaretçiler onları zaten ön bellekte bulur."
 
 #: includes/preload.php:299
 msgid "It runs in small batches in the background to keep the server load low."
-msgstr "Sunucu yükünü düşük tutmak için arka planda küçük gruplar hâlinde çalışır."
+msgstr ""
+"Sunucu yükünü düşük tutmak için arka planda küçük gruplar hâlinde çalışır."
 
 #. translators: %1$s: $execution_offset, %2$s: $next_page, %3$s: $current_post_url
 #: includes/preload.php:324
@@ -1080,32 +1265,48 @@ msgid "Include categories and tags"
 msgstr "Kategorileri ve etiketleri dahil et"
 
 #: includes/preload.php:363
-msgid "Also caches the archive pages of the categories and tags of each preloaded post."
-msgstr "Ön yüklenen her yazının kategorilerinin ve etiketlerinin arşiv sayfalarını da ön belleğe alır."
+msgid ""
+"Also caches the archive pages of the categories and tags of each preloaded "
+"post."
+msgstr ""
+"Ön yüklenen her yazının kategorilerinin ve etiketlerinin arşiv sayfalarını "
+"da ön belleğe alır."
 
 #: includes/preload.php:367
 msgid "Pages per batch"
 msgstr "Grup başına sayfa"
 
 #: includes/preload.php:370
-msgid "How many pages each batch caches. Lower it if the server struggles while preloading."
-msgstr "Her grubun ön belleğe aldığı sayfa sayısı. Sunucu ön yükleme sırasında zorlanıyorsa azaltın."
+msgid ""
+"How many pages each batch caches. Lower it if the server struggles while "
+"preloading."
+msgstr ""
+"Her grubun ön belleğe aldığı sayfa sayısı. Sunucu ön yükleme sırasında "
+"zorlanıyorsa azaltın."
 
 #: includes/preload.php:374
 msgid "Pause between batches"
 msgstr "Gruplar arası duraklatma"
 
 #: includes/preload.php:377
-msgid "Seconds to wait before the next batch. Raise it if preloading runs into PHP timeouts."
-msgstr "Sonraki gruptan önce beklenecek saniye. Ön yükleme PHP zaman aşımlarına takılıyorsa artırın."
+msgid ""
+"Seconds to wait before the next batch. Raise it if preloading runs into PHP "
+"timeouts."
+msgstr ""
+"Sonraki gruptan önce beklenecek saniye. Ön yükleme PHP zaman aşımlarına "
+"takılıyorsa artırın."
 
 #: includes/preload.php:381
 msgid "Stop after one full pass"
 msgstr "Tam bir turdan sonra dur"
 
 #: includes/preload.php:392
-msgid "Preload turns itself off once every page has been processed. Leave it off to keep preloading continuously."
-msgstr "Her sayfa işlendiğinde ön yükleme kendini kapatır. Sürekli ön yükleme için kapalı bırakın."
+msgid ""
+"Preload turns itself off once every page has been processed. Leave it off to "
+"keep preloading continuously."
+msgstr ""
+"Her sayfa işlendiğinde ön yükleme kendini kapatır. Sürekli ön yükleme için "
+"kapalı bırakın."
 
 #: includes/preload.php:424 includes/settings.php:759 includes/settings.php:820
 msgid "Settings updated"
@@ -1132,16 +1333,24 @@ msgid "Enable cache"
 msgstr "Ön belleği etkinleştir"
 
 #: includes/settings.php:166
-msgid "Turn it off to stop creating new cached pages. Pages already cached are deleted with the button below."
-msgstr "Yeni ön bellek sayfaları oluşturmayı durdurmak için kapatın. Zaten ön bellekte olan sayfalar aşağıdaki düğmeyle silinir."
+msgid ""
+"Turn it off to stop creating new cached pages. Pages already cached are "
+"deleted with the button below."
+msgstr ""
+"Yeni ön bellek sayfaları oluşturmayı durdurmak için kapatın. Zaten ön "
+"bellekte olan sayfalar aşağıdaki düğmeyle silinir."
 
 #: includes/settings.php:174
 msgid "Delete cache"
 msgstr "Ön belleği sil"
 
 #: includes/settings.php:177
-msgid "Removes every cached page and combined file. Pages are cached again as they are visited or preloaded."
-msgstr "Ön bellekteki her sayfayı ve birleştirilmiş dosyayı kaldırır. Sayfalar ziyaret edildiğinde veya ön yüklendiğinde yeniden ön belleğe alınır."
+msgid ""
+"Removes every cached page and combined file. Pages are cached again as they "
+"are visited or preloaded."
+msgstr ""
+"Ön bellekteki her sayfayı ve birleştirilmiş dosyayı kaldırır. Sayfalar "
+"ziyaret edildiğinde veya ön yüklendiğinde yeniden ön belleğe alınır."
 
 #: includes/settings.php:201
 msgid "News site"
@@ -1164,8 +1373,13 @@ msgid "Cache folder"
 msgstr "Ön bellek klasörü"
 
 #: includes/settings.php:353
-msgid "Where cached pages and combined files are stored, relative to the path shown. It must be a folder of its own, outside the WordPress folders."
-msgstr "Ön bellekteki sayfaların ve birleştirilmiş dosyaların depolandığı yer, gösterilen yola göredir. Kendine ait bir klasör olmalı ve WordPress klasörlerinin dışında olmalıdır."
+msgid ""
+"Where cached pages and combined files are stored, relative to the path "
+"shown. It must be a folder of its own, outside the WordPress folders."
+msgstr ""
+"Ön bellekteki sayfaların ve birleştirilmiş dosyaların depolandığı yer, "
+"gösterilen yola göredir. Kendine ait bir klasör olmalı ve WordPress "
+"klasörlerinin dışında olmalıdır."
 
 #: includes/settings.php:357
 msgid "HTTPS"
@@ -1184,28 +1398,57 @@ msgid "Redirect HTTP to HTTPS"
 msgstr "HTTP'yi HTTPS'ye yönlendir"
 
 #: includes/settings.php:367
-msgid "Visitors arriving over HTTP are redirected to HTTPS, and browsers are told to keep using HTTPS for a day (Strict-Transport-Security header)."
-msgstr "HTTP üzerinden gelen ziyaretçiler HTTPS'ye yönlendirilir ve tarayıcılara bir gün boyunca HTTPS kullanmaya devam etmeleri söylenir (Strict-Transport-Security üst bilgisi)."
+msgid ""
+"Visitors arriving over HTTP are redirected to HTTPS, and browsers are told "
+"to keep using HTTPS for a day (Strict-Transport-Security header)."
+msgstr ""
+"HTTP üzerinden gelen ziyaretçiler HTTPS'ye yönlendirilir ve tarayıcılara bir "
+"gün boyunca HTTPS kullanmaya devam etmeleri söylenir (Strict-Transport-"
+"Security üst bilgisi)."
 
 #: includes/settings.php:371
-msgid "This admin page is open over HTTP, so cached pages are served as the site is reached. The option to redirect visitors to HTTPS appears here when the admin is opened over HTTPS."
-msgstr "Bu yönetim sayfası HTTP üzerinden açık, bu yüzden ön bellekteki sayfalar siteye ulaşıldığı gibi sunulur. Ziyaretçileri HTTPS'ye yönlendirme seçeneği, yönetim HTTPS üzerinden açıldığında burada görünür."
+msgid ""
+"This admin page is open over HTTP, so cached pages are served as the site is "
+"reached. The option to redirect visitors to HTTPS appears here when the "
+"admin is opened over HTTPS."
+msgstr ""
+"Bu yönetim sayfası HTTP üzerinden açık, bu yüzden ön bellekteki sayfalar "
+"siteye ulaşıldığı gibi sunulur. Ziyaretçileri HTTPS'ye yönlendirme seçeneği, "
+"yönetim HTTPS üzerinden açıldığında burada görünür."
 
 #: includes/settings.php:381
 msgid "Browser cache time"
 msgstr "Tarayıcı ön bellek süresi"
 
 #: includes/settings.php:385
-msgid "Seconds a browser may keep a cached page before asking for it again, sent in the Cache-Control header. Choosing a kind of site fills in its usual time, which you can change. News site also makes browsers check the front page, categories, tags, authors and feeds on every visit, so new posts show at once. 300 is five minutes and 86400 is one day."
-msgstr "Bir tarayıcının, yeniden istemeden önce ön bellekteki bir sayfayı saklayabileceği saniye sayısı; Cache-Control üst bilgisinde gönderilir. Site türünü seçmek olağan süresini doldurur, bunu değiştirebilirsiniz. “Haber sitesi” ayrıca tarayıcıların ana sayfayı, kategorileri, etiketleri, yazarları ve beslemeleri her ziyarette denetlemesini sağlar, böylece yeni yazılar hemen görünür. 300 beş dakika, 86400 ise bir gündür."
+msgid ""
+"Seconds a browser may keep a cached page before asking for it again, sent in "
+"the Cache-Control header. Choosing a kind of site fills in its usual time, "
+"which you can change. News site also makes browsers check the front page, "
+"categories, tags, authors and feeds on every visit, so new posts show at "
+"once. 300 is five minutes and 86400 is one day."
+msgstr ""
+"Bir tarayıcının, yeniden istemeden önce ön bellekteki bir sayfayı "
+"saklayabileceği saniye sayısı; Cache-Control üst bilgisinde gönderilir. Site "
+"türünü seçmek olağan süresini doldurur, bunu değiştirebilirsiniz. “Haber "
+"sitesi” ayrıca tarayıcıların ana sayfayı, kategorileri, etiketleri, "
+"yazarları ve beslemeleri her ziyarette denetlemesini sağlar, böylece yeni "
+"yazılar hemen görünür. 300 beş dakika, 86400 ise bir gündür."
 
 #: includes/settings.php:390
 msgid "Skip visitors with cookies"
 msgstr "Tanımlama bilgisi olan ziyaretçileri atla"
 
 #: includes/settings.php:395
-msgid "Visitors who send a cookie whose name contains one of these texts always get the live page. Logged-in users, commenters and visitors of password-protected posts are listed by default."
-msgstr "Adında bu metinlerden birini içeren bir tanımlama bilgisi gönderen ziyaretçiler her zaman canlı sayfayı alır. Oturum açmış kullanıcılar, yorum yapanlar ve parola korumalı yazıların ziyaretçileri varsayılan olarak listelenir."
+msgid ""
+"Visitors who send a cookie whose name contains one of these texts always get "
+"the live page. Logged-in users, commenters and visitors of password-"
+"protected posts are listed by default."
+msgstr ""
+"Adında bu metinlerden birini içeren bir tanımlama bilgisi gönderen "
+"ziyaretçiler her zaman canlı sayfayı alır. Oturum açmış kullanıcılar, yorum "
+"yapanlar ve parola korumalı yazıların ziyaretçileri varsayılan olarak "
+"listelenir."
 
 #: includes/settings.php:407 includes/settings.php:420
 msgid "Add"
@@ -1213,31 +1456,44 @@ msgstr "Ekle"
 
 #: includes/settings.php:412
 msgid "Do not store pages for visitors with cookies"
-msgstr ""
+msgstr "Çerezli ziyaretçilerin sayfalarını saklama"
 
 #: includes/settings.php:414
-msgid "Visitors who send a cookie whose name contains one of these texts still get the stored page, but the page built for them is not stored, because it may hold their own content, such as a list of recently viewed products. Recommended for online stores, course, membership and booking sites."
-msgstr ""
+msgid ""
+"Visitors who send a cookie whose name contains one of these texts still get "
+"the stored page, but the page built for them is not stored, because it may "
+"hold their own content, such as a list of recently viewed products. "
+"Recommended for online stores, course, membership and booking sites."
+msgstr "Adında bu metinlerden birini içeren bir çerez gönderen ziyaretçiler yine saklanan sayfayı alır, ancak onlar için oluşturulan sayfa saklanmaz; çünkü son görüntülenen ürünlerin listesi gibi kendi içeriklerini barındırabilir. Çevrimiçi mağazalar, kurs, üyelik ve rezervasyon siteleri için önerilir."
 
 #: includes/settings.php:424 includes/integrations.php:438
 msgid "Respect no-cache requests"
-msgstr ""
+msgstr "Önbelleğe almama isteklerine uy"
 
 #: includes/settings.php:427
 msgid "Do not store pages that ask not to be cached"
-msgstr ""
+msgstr "Ön belleğe alınmamasını isteyen sayfaları saklama"
 
 #: includes/settings.php:428
-msgid "Plugins mark pages that are personal or change on every visit, such as carts, checkouts and accounts, with a no-cache request: the DONOTCACHEPAGE constant, a Cache-Control header of no-store, no-cache or private, or a cookie from the list above. With this on, those pages are never stored. Recommended for online stores, course, membership, booking and community sites; it is on by default while WooCommerce or Easy Digital Downloads is active."
-msgstr ""
+msgid ""
+"Plugins mark pages that are personal or change on every visit, such as "
+"carts, checkouts and accounts, with a no-cache request: the DONOTCACHEPAGE "
+"constant, a Cache-Control header of no-store, no-cache or private, or a "
+"cookie from the list above. With this on, those pages are never stored. "
+"Recommended for online stores, course, membership, booking and community "
+"sites; it is on by default while WooCommerce or Easy Digital Downloads is "
+"active."
+msgstr "Eklentiler, sepetler, ödeme sayfaları ve hesaplar gibi kişisel veya her ziyarette değişen sayfaları bir önbelleğe almama isteğiyle işaretler: DONOTCACHEPAGE sabiti, no-store, no-cache veya private değerli bir Cache-Control başlığı ya da yukarıdaki listeden bir çerez. Bu seçenek açıkken bu sayfalar asla saklanmaz. Çevrimiçi mağazalar, kurs, üyelik, rezervasyon ve topluluk siteleri için önerilir; WooCommerce veya Easy Digital Downloads etkin olduğu sürece varsayılan olarak açıktır."
 
 #: includes/settings.php:429
-msgid "A plugin that sends these headers on every page leaves the cache empty: turn this off if the list below fills with ordinary pages."
-msgstr ""
+msgid ""
+"A plugin that sends these headers on every page leaves the cache empty: turn "
+"this off if the list below fills with ordinary pages."
+msgstr "Bu başlıkları her sayfada gönderen bir eklenti ön belleği boş bırakır: aşağıdaki liste sıradan sayfalarla doluyorsa bu seçeneği kapatın."
 
 #: includes/settings.php:432
 msgid "Latest pages that asked not to be cached"
-msgstr ""
+msgstr "Ön belleğe alınmamasını isteyen son sayfalar"
 
 #: includes/settings.php:441
 msgid "Lock"
@@ -1248,16 +1504,24 @@ msgid "Files (Recommended)"
 msgstr "Dosyalar (önerilir)"
 
 #: includes/settings.php:444
-msgid "A lock file per page keeps two visitors from building the same page at the same time."
-msgstr "Sayfa başına bir kilit dosyası, iki ziyaretçinin aynı sayfayı aynı anda oluşturmasını engeller."
+msgid ""
+"A lock file per page keeps two visitors from building the same page at the "
+"same time."
+msgstr ""
+"Sayfa başına bir kilit dosyası, iki ziyaretçinin aynı sayfayı aynı anda "
+"oluşturmasını engeller."
 
 #: includes/settings.php:446
 msgid "Database"
 msgstr "Veritabanı"
 
 #: includes/settings.php:447
-msgid "A MySQL lock does the same. Useful when several servers share the database but not the disk."
-msgstr "Bir MySQL kilidi aynı işi yapar. Birden çok sunucu veritabanını paylaşıp diski paylaşmadığında kullanışlıdır."
+msgid ""
+"A MySQL lock does the same. Useful when several servers share the database "
+"but not the disk."
+msgstr ""
+"Bir MySQL kilidi aynı işi yapar. Birden çok sunucu veritabanını paylaşıp "
+"diski paylaşmadığında kullanışlıdır."
 
 #: includes/settings.php:455
 msgid "Cache creation"
@@ -1268,16 +1532,24 @@ msgid "Capture the visited page (Recommended)"
 msgstr "Ziyaret edilen sayfayı yakala (önerilir)"
 
 #: includes/settings.php:457
-msgid "The page a visitor receives is stored as it is sent; later refreshes request the page again in the background."
-msgstr "Bir ziyaretçinin aldığı sayfa gönderildiği gibi saklanır; sonraki yenilemeler sayfayı arka planda yeniden ister."
+msgid ""
+"The page a visitor receives is stored as it is sent; later refreshes request "
+"the page again in the background."
+msgstr ""
+"Bir ziyaretçinin aldığı sayfa gönderildiği gibi saklanır; sonraki "
+"yenilemeler sayfayı arka planda yeniden ister."
 
 #: includes/settings.php:459
 msgid "Request the page separately"
 msgstr "Sayfayı ayrı iste"
 
 #: includes/settings.php:460
-msgid "Every new copy is built by a separate request, as a first-time visitor sees the site. The visitor who triggers it waits a little longer. Choose it if cached pages show what another visitor chose, such as accepted cookies, or if another plugin conflicts with output buffering."
-msgstr ""
+msgid ""
+"Every new copy is built by a separate request, as a first-time visitor sees "
+"the site. The visitor who triggers it waits a little longer. Choose it if "
+"cached pages show what another visitor chose, such as accepted cookies, or "
+"if another plugin conflicts with output buffering."
+msgstr "Her yeni kopya, siteyi ilk kez gelen bir ziyaretçinin gördüğü şekilde, ayrı bir istekle oluşturulur. Onu tetikleyen ziyaretçi biraz daha uzun bekler. Ön bellekteki sayfalar başka bir ziyaretçinin seçtiğini, örneğin kabul edilen çerezleri gösteriyorsa ya da başka bir eklenti çıktı arabelleğiyle çakışıyorsa bunu seçin."
 
 #: includes/settings.php:465
 msgid "Refresh expired pages"
@@ -1288,30 +1560,46 @@ msgid "On visits (Recommended)"
 msgstr "Ziyaretlerde (önerilir)"
 
 #: includes/settings.php:468
-msgid "A visit to a page whose “Refresh after” time has passed asks the server to rebuild it in the background. Fresh pages make no extra request."
-msgstr "“Şundan sonra yenile” süresi geçmiş bir sayfaya yapılan ziyaret, sunucudan sayfayı arka planda yeniden oluşturmasını ister. Taze sayfalar ek istek yapmaz."
+msgid ""
+"A visit to a page whose “Refresh after” time has passed asks the server to "
+"rebuild it in the background. Fresh pages make no extra request."
+msgstr ""
+"“Şundan sonra yenile” süresi geçmiş bir sayfaya yapılan ziyaret, sunucudan "
+"sayfayı arka planda yeniden oluşturmasını ister. Taze sayfalar ek istek "
+"yapmaz."
 
 #: includes/settings.php:470
 msgid "From the preload only"
 msgstr "Yalnızca ön yüklemeden"
 
 #: includes/settings.php:471
-msgid "Cached pages carry no refresh script. Expired pages are rebuilt by the Preload process, so keep it enabled."
-msgstr "Ön bellekteki sayfalar yenileme betiği taşımaz. Süresi dolan sayfaları ön yükleme süreci yeniden oluşturur, bu yüzden etkin tutun."
+msgid ""
+"Cached pages carry no refresh script. Expired pages are rebuilt by the "
+"Preload process, so keep it enabled."
+msgstr ""
+"Ön bellekteki sayfalar yenileme betiği taşımaz. Süresi dolan sayfaları ön "
+"yükleme süreci yeniden oluşturur, bu yüzden etkin tutun."
 
 #: includes/settings.php:478
 #, php-format
 msgid "This site has %s published post, so its cache is refreshed gradually."
-msgid_plural "This site has %s published posts, so its cache is refreshed gradually."
-msgstr[0] "Bu sitede %s yayımlanmış yazı var, bu yüzden ön belleği kademeli olarak yenilenir."
-msgstr[1] "Bu sitede %s yayımlanmış yazı var, bu yüzden ön belleği kademeli olarak yenilenir."
+msgid_plural ""
+"This site has %s published posts, so its cache is refreshed gradually."
+msgstr[0] ""
+"Bu sitede %s yayımlanmış yazı var, bu yüzden ön belleği kademeli olarak "
+"yenilenir."
+msgstr[1] ""
+"Bu sitede %s yayımlanmış yazı var, bu yüzden ön belleği kademeli olarak "
+"yenilenir."
 
 #: includes/settings.php:479
 #, php-format
 msgid "This site has %s published post, so its whole cache is deleted."
 msgid_plural "This site has %s published posts, so its whole cache is deleted."
-msgstr[0] "Bu sitede %s yayımlanmış yazı var, bu yüzden tüm ön belleği silinir."
-msgstr[1] "Bu sitede %s yayımlanmış yazı var, bu yüzden tüm ön belleği silinir."
+msgstr[0] ""
+"Bu sitede %s yayımlanmış yazı var, bu yüzden tüm ön belleği silinir."
+msgstr[1] ""
+"Bu sitede %s yayımlanmış yazı var, bu yüzden tüm ön belleği silinir."
 
 #: includes/settings.php:481
 msgid "After design changes"
@@ -1323,24 +1611,38 @@ msgstr "Otomatik (önerilir)"
 
 #: includes/settings.php:484
 #, php-format
-msgid "Deletes the whole cache on sites with up to %s published posts and refreshes it gradually on larger ones."
-msgstr "En fazla %s yayımlanmış yazısı olan sitelerde tüm ön belleği siler, daha büyük sitelerde kademeli olarak yeniler."
+msgid ""
+"Deletes the whole cache on sites with up to %s published posts and refreshes "
+"it gradually on larger ones."
+msgstr ""
+"En fazla %s yayımlanmış yazısı olan sitelerde tüm ön belleği siler, daha "
+"büyük sitelerde kademeli olarak yeniler."
 
 #: includes/settings.php:487
 msgid "Delete the whole cache"
 msgstr "Tüm ön belleği sil"
 
 #: includes/settings.php:488
-msgid "Pages are cached again as they are visited or preloaded. Best for small and medium sites."
-msgstr "Sayfalar ziyaret edildiğinde veya ön yüklendiğinde yeniden ön belleğe alınır. Küçük ve orta boyutlu siteler için en iyisi."
+msgid ""
+"Pages are cached again as they are visited or preloaded. Best for small and "
+"medium sites."
+msgstr ""
+"Sayfalar ziyaret edildiğinde veya ön yüklendiğinde yeniden ön belleğe "
+"alınır. Küçük ve orta boyutlu siteler için en iyisi."
 
 #: includes/settings.php:490
 msgid "Refresh gradually"
 msgstr "Kademeli olarak yenile"
 
 #: includes/settings.php:491
-msgid "Visitors keep getting the current pages while they are replaced a few at a time, by the preload or on their next visit. No empty cache, no load spike. Best for large sites."
-msgstr "Ziyaretçiler, sayfalar ön yükleme tarafından veya sonraki ziyaretlerinde birkaçı birden değiştirilirken geçerli sayfaları almaya devam eder. Boş ön bellek yok, yük sıçraması yok. Büyük siteler için en iyisi."
+msgid ""
+"Visitors keep getting the current pages while they are replaced a few at a "
+"time, by the preload or on their next visit. No empty cache, no load spike. "
+"Best for large sites."
+msgstr ""
+"Ziyaretçiler, sayfalar ön yükleme tarafından veya sonraki ziyaretlerinde "
+"birkaçı birden değiştirilirken geçerli sayfaları almaya devam eder. Boş ön "
+"bellek yok, yük sıçraması yok. Büyük siteler için en iyisi."
 
 #: includes/settings.php:493
 msgid "Do nothing"
@@ -1351,20 +1653,32 @@ msgid "Delete the cache yourself after each change."
 msgstr "Her değişiklikten sonra ön belleği kendiniz silin."
 
 #: includes/settings.php:496
-msgid "Applies when widgets, menus, Customizer settings, block theme templates or synced patterns are saved. Switching themes always deletes the whole cache."
-msgstr "Bileşenler, menüler, Özelleştirici ayarları, blok tema şablonları veya eşitlenen modeller kaydedildiğinde uygulanır. Tema değiştirmek her zaman tüm ön belleği siler."
+msgid ""
+"Applies when widgets, menus, Customizer settings, block theme templates or "
+"synced patterns are saved. Switching themes always deletes the whole cache."
+msgstr ""
+"Bileşenler, menüler, Özelleştirici ayarları, blok tema şablonları veya "
+"eşitlenen modeller kaydedildiğinde uygulanır. Tema değiştirmek her zaman tüm "
+"ön belleği siler."
 
 #: includes/settings.php:500
 msgid "Pages that show a post"
-msgstr ""
+msgstr "Bir yazıyı gösteren sayfalar"
 
 #: includes/settings.php:503
 msgid "Refresh the pages that show a post when it changes"
-msgstr ""
+msgstr "Bir yazı değiştiğinde onu gösteren sayfaları yenile"
 
 #: includes/settings.php:504
-msgid "Each stored page remembers the posts it shows. When one changes, such as a price, its stock, a title or a new version, only the pages that show it are refreshed, for example the shop, its categories and the home page. Recommended for online stores, course and membership sites and any site whose lists show data that changes without publishing a post. It is on by default while WooCommerce or Easy Digital Downloads is active, and uses two small database tables."
-msgstr ""
+msgid ""
+"Each stored page remembers the posts it shows. When one changes, such as a "
+"price, its stock, a title or a new version, only the pages that show it are "
+"refreshed, for example the shop, its categories and the home page. "
+"Recommended for online stores, course and membership sites and any site "
+"whose lists show data that changes without publishing a post. It is on by "
+"default while WooCommerce or Easy Digital Downloads is active, and uses two "
+"small database tables."
+msgstr "Saklanan her sayfa gösterdiği yazıları hatırlar. Biri değiştiğinde, örneğin bir fiyat, stoku, bir başlık veya yeni bir sürüm, yalnızca onu gösteren sayfalar yenilenir; örneğin mağaza, kategorileri ve ana sayfa. Çevrimiçi mağazalar, kurs ve üyelik siteleri ve listeleri yazı yayımlanmadan değişen verileri gösteren her site için önerilir. WooCommerce veya Easy Digital Downloads etkin olduğu sürece varsayılan olarak açıktır ve iki küçük veritabanı tablosu kullanır."
 
 #: includes/settings.php:509
 msgid "Widgets/blocks without cache"
@@ -1375,44 +1689,68 @@ msgid "Widget cache disabling is available in the Pro version."
 msgstr "Bileşen ön belleğini etkisizleştirme Pro sürümünde mevcuttur."
 
 #: includes/settings.php:522
-msgid "Building each widget once for the whole site, and updating it inside the cached pages when it is saved, is available in the Pro version."
-msgstr "Her bileşeni tüm site için bir kez oluşturmak ve kaydedildiğinde ön bellekteki sayfaların içinde güncellemek Pro sürümünde mevcuttur."
+msgid ""
+"Building each widget once for the whole site, and updating it inside the "
+"cached pages when it is saved, is available in the Pro version."
+msgstr ""
+"Her bileşeni tüm site için bir kez oluşturmak ve kaydedildiğinde ön "
+"bellekteki sayfaların içinde güncellemek Pro sürümünde mevcuttur."
 
 #: includes/settings.php:539
 msgid "Optimize styles"
 msgstr "Stilleri iyileştir"
 
 #: includes/settings.php:550
-msgid "Joins the stylesheets of each page into shared files, in their order and with their media, so pages load fewer files."
-msgstr "Her sayfanın stil sayfalarını sıralarıyla ve ortamlarıyla paylaşılan dosyalarda birleştirir, böylece sayfalar daha az dosya yükler."
+msgid ""
+"Joins the stylesheets of each page into shared files, in their order and "
+"with their media, so pages load fewer files."
+msgstr ""
+"Her sayfanın stil sayfalarını sıralarıyla ve ortamlarıyla paylaşılan "
+"dosyalarda birleştirir, böylece sayfalar daha az dosya yükler."
 
 #: includes/settings.php:552
 msgid "Minify styles"
 msgstr "Stilleri küçült"
 
 #: includes/settings.php:552
-msgid "Removes spaces and comments from the combined stylesheets, so they weigh less."
-msgstr "Birleştirilmiş stil sayfalarından boşlukları ve yorumları kaldırır, böylece daha az yer kaplar."
+msgid ""
+"Removes spaces and comments from the combined stylesheets, so they weigh "
+"less."
+msgstr ""
+"Birleştirilmiş stil sayfalarından boşlukları ve yorumları kaldırır, böylece "
+"daha az yer kaplar."
 
 #: includes/settings.php:554
 msgid "Cache Google fonts"
 msgstr "Google Fonts'u ön belleğe al"
 
 #: includes/settings.php:554
-msgid "Keeps a copy of Google Fonts on your server, so pages make fewer requests to other sites."
-msgstr "Google Fonts'un bir kopyasını sunucunuzda tutar, böylece sayfalar diğer sitelere daha az istek yapar."
+msgid ""
+"Keeps a copy of Google Fonts on your server, so pages make fewer requests to "
+"other sites."
+msgstr ""
+"Google Fonts'un bir kopyasını sunucunuzda tutar, böylece sayfalar diğer "
+"sitelere daha az istek yapar."
 
 #: includes/settings.php:560
 msgid "Optimize scripts"
 msgstr "Betikleri iyileştir"
 
 #: includes/settings.php:571
-msgid "Joins consecutive scripts into shared files, keeping their order and their place in the page, so pages load fewer files."
-msgstr "Ardışık betikleri, sıralarını ve sayfadaki yerlerini koruyarak paylaşılan dosyalarda birleştirir, böylece sayfalar daha az dosya yükler."
+msgid ""
+"Joins consecutive scripts into shared files, keeping their order and their "
+"place in the page, so pages load fewer files."
+msgstr ""
+"Ardışık betikleri, sıralarını ve sayfadaki yerlerini koruyarak paylaşılan "
+"dosyalarda birleştirir, böylece sayfalar daha az dosya yükler."
 
 #: includes/settings.php:575
-msgid "If something stops working with optimized scripts, leave the scripts involved in place:"
-msgstr "İyileştirilmiş betiklerle bir şey çalışmayı bırakırsa, ilgili betikleri yerinde bırakın:"
+msgid ""
+"If something stops working with optimized scripts, leave the scripts "
+"involved in place:"
+msgstr ""
+"İyileştirilmiş betiklerle bir şey çalışmayı bırakırsa, ilgili betikleri "
+"yerinde bırakın:"
 
 #: includes/settings.php:579
 msgid "Leave inline scripts in place"
@@ -1427,7 +1765,8 @@ msgid "Leave theme scripts in place"
 msgstr "Tema betiklerini yerinde bırak"
 
 #: includes/settings.php:605
-msgid "Scripts of the active theme, and of its parent theme, stay as separate files."
+msgid ""
+"Scripts of the active theme, and of its parent theme, stay as separate files."
 msgstr "Etkin temanın ve üst temasının betikleri ayrı dosyalar olarak kalır."
 
 #: includes/settings.php:609
@@ -1455,16 +1794,25 @@ msgid "Scripts from other domains"
 msgstr "Diğer alan adlarından betikler"
 
 #: includes/settings.php:637
-msgid "Off (recommended): analytics, ads, social and other third-party scripts keep loading from their own servers, where they stay up to date. On: they are copied into the combined files."
-msgstr "Kapalı (önerilir): analiz, reklam, sosyal ve diğer üçüncü taraf betikleri güncel kaldıkları kendi sunucularından yüklenmeye devam eder. Açık: birleştirilmiş dosyalara kopyalanırlar."
+msgid ""
+"Off (recommended): analytics, ads, social and other third-party scripts keep "
+"loading from their own servers, where they stay up to date. On: they are "
+"copied into the combined files."
+msgstr ""
+"Kapalı (önerilir): analiz, reklam, sosyal ve diğer üçüncü taraf betikleri "
+"güncel kaldıkları kendi sunucularından yüklenmeye devam eder. Açık: "
+"birleştirilmiş dosyalara kopyalanırlar."
 
 #: includes/settings.php:644
 msgid "Minify scripts"
 msgstr "Betikleri küçült"
 
 #: includes/settings.php:644
-msgid "Removes spaces and comments from the combined scripts, so they weigh less."
-msgstr "Birleştirilmiş betiklerden boşlukları ve yorumları kaldırır, böylece daha az yer kaplar."
+msgid ""
+"Removes spaces and comments from the combined scripts, so they weigh less."
+msgstr ""
+"Birleştirilmiş betiklerden boşlukları ve yorumları kaldırır, böylece daha az "
+"yer kaplar."
 
 #: includes/settings.php:658 includes/settings.php:687
 msgid "Check again"
@@ -1480,23 +1828,41 @@ msgstr "nginx ön bellekteki sayfaları geçerli kurallarla sunuyor."
 
 #: includes/settings.php:662
 msgid "After changing settings, reload nginx so it reads the updated rules."
-msgstr "Ayarları değiştirdikten sonra, güncellenen kuralları okuması için nginx'i yeniden yükleyin."
+msgstr ""
+"Ayarları değiştirdikten sonra, güncellenen kuralları okuması için nginx'i "
+"yeniden yükleyin."
 
 #: includes/settings.php:666
-msgid "nginx is running an older version of the Flash Cache rules. Reload nginx to apply the current settings."
-msgstr "nginx, Flash Cache kurallarının daha eski bir sürümünü çalıştırıyor. Geçerli ayarları uygulamak için nginx'i yeniden yükleyin."
+msgid ""
+"nginx is running an older version of the Flash Cache rules. Reload nginx to "
+"apply the current settings."
+msgstr ""
+"nginx, Flash Cache kurallarının daha eski bir sürümünü çalıştırıyor. Geçerli "
+"ayarları uygulamak için nginx'i yeniden yükleyin."
 
 #: includes/settings.php:669
-msgid "The site could not be reached to check whether nginx reads the Flash Cache rules."
-msgstr "nginx'in Flash Cache kurallarını okuyup okumadığını denetlemek için siteye ulaşılamadı."
+msgid ""
+"The site could not be reached to check whether nginx reads the Flash Cache "
+"rules."
+msgstr ""
+"nginx'in Flash Cache kurallarını okuyup okumadığını denetlemek için siteye "
+"ulaşılamadı."
 
 #: includes/settings.php:669
-msgid "nginx is not reading the Flash Cache rules yet: pages are cached but still built by PHP."
-msgstr "nginx henüz Flash Cache kurallarını okumuyor: sayfalar ön bellekte, ancak hâlâ PHP tarafından oluşturuluyor."
+msgid ""
+"nginx is not reading the Flash Cache rules yet: pages are cached but still "
+"built by PHP."
+msgstr ""
+"nginx henüz Flash Cache kurallarını okumuyor: sayfalar ön bellekte, ancak "
+"hâlâ PHP tarafından oluşturuluyor."
 
 #: includes/settings.php:670
-msgid "Add this line inside the server { } block of your site, before its location rules, and reload nginx:"
-msgstr "Bu satırı sitenizin server { } bloğunun içine, location kurallarından önce ekleyin ve nginx'i yeniden yükleyin:"
+msgid ""
+"Add this line inside the server { } block of your site, before its location "
+"rules, and reload nginx:"
+msgstr ""
+"Bu satırı sitenizin server { } bloğunun içine, location kurallarından önce "
+"ekleyin ve nginx'i yeniden yükleyin:"
 
 #: includes/settings.php:672 includes/settings.php:703
 msgid "Copied"
@@ -1507,28 +1873,49 @@ msgid "Copy"
 msgstr "Kopyala"
 
 #: includes/settings.php:673
-msgid "Flash Cache keeps that file up to date; reload nginx after changing settings."
-msgstr "Flash Cache bu dosyayı güncel tutar; ayarları değiştirdikten sonra nginx'i yeniden yükleyin."
+msgid ""
+"Flash Cache keeps that file up to date; reload nginx after changing settings."
+msgstr ""
+"Flash Cache bu dosyayı güncel tutar; ayarları değiştirdikten sonra nginx'i "
+"yeniden yükleyin."
 
 #: includes/settings.php:682
 msgid "OpenLiteSpeed is serving cached pages with the current rules."
 msgstr "OpenLiteSpeed ön bellekteki sayfaları geçerli kurallarla sunuyor."
 
 #: includes/settings.php:683
-msgid "OpenLiteSpeed reads .htaccess only when it restarts: restart it after changing settings."
-msgstr "OpenLiteSpeed .htaccess dosyasını yalnızca yeniden başladığında okur: ayarları değiştirdikten sonra yeniden başlatın."
+msgid ""
+"OpenLiteSpeed reads .htaccess only when it restarts: restart it after "
+"changing settings."
+msgstr ""
+"OpenLiteSpeed .htaccess dosyasını yalnızca yeniden başladığında okur: "
+"ayarları değiştirdikten sonra yeniden başlatın."
 
 #: includes/settings.php:685
-msgid "The site could not be reached to check whether OpenLiteSpeed runs the current Flash Cache rules."
-msgstr "OpenLiteSpeed'in geçerli Flash Cache kurallarını çalıştırıp çalıştırmadığını denetlemek için siteye ulaşılamadı."
+msgid ""
+"The site could not be reached to check whether OpenLiteSpeed runs the "
+"current Flash Cache rules."
+msgstr ""
+"OpenLiteSpeed'in geçerli Flash Cache kurallarını çalıştırıp çalıştırmadığını "
+"denetlemek için siteye ulaşılamadı."
 
 #: includes/settings.php:685
-msgid "OpenLiteSpeed is not running the current Flash Cache rules yet. Restart it to apply them: Graceful Restart in WebAdmin, or the LiteSpeed restart of your hosting panel."
-msgstr "OpenLiteSpeed henüz geçerli Flash Cache kurallarını çalıştırmıyor. Uygulamak için yeniden başlatın: WebAdmin'de Graceful Restart veya barındırma panelinizin LiteSpeed yeniden başlatması."
+msgid ""
+"OpenLiteSpeed is not running the current Flash Cache rules yet. Restart it "
+"to apply them: Graceful Restart in WebAdmin, or the LiteSpeed restart of "
+"your hosting panel."
+msgstr ""
+"OpenLiteSpeed henüz geçerli Flash Cache kurallarını çalıştırmıyor. Uygulamak "
+"için yeniden başlatın: WebAdmin'de Graceful Restart veya barındırma "
+"panelinizin LiteSpeed yeniden başlatması."
 
 #: includes/settings.php:686
-msgid "Required: until then, pages follow the rules OpenLiteSpeed loaded last, or are built by PHP."
-msgstr "Gerekli: o zamana kadar sayfalar OpenLiteSpeed'in en son yüklediği kuralları izler veya PHP tarafından oluşturulur."
+msgid ""
+"Required: until then, pages follow the rules OpenLiteSpeed loaded last, or "
+"are built by PHP."
+msgstr ""
+"Gerekli: o zamana kadar sayfalar OpenLiteSpeed'in en son yüklediği kuralları "
+"izler veya PHP tarafından oluşturulur."
 
 #: includes/settings.php:695
 msgid "Optional: browser cache headers"
@@ -1537,34 +1924,71 @@ msgstr "İsteğe bağlı: tarayıcı ön bellek üst bilgileri"
 #. translators: %s: browser cache time, such as "1 day".
 #: includes/settings.php:697
 #, php-format
-msgid "Cached pages already work without this. OpenLiteSpeed ignores the headers in .htaccess, so browsers get no caching instructions for them. Add this context to the virtual host of your site to let browsers keep each page for %s, so return visits load faster, then restart OpenLiteSpeed:"
-msgstr "Ön bellekteki sayfalar bu olmadan da zaten çalışır. OpenLiteSpeed .htaccess içindeki üst bilgileri yok sayar, bu yüzden tarayıcılar onlar için ön bellek talimatı almaz. Tarayıcıların her sayfayı %s saklaması ve geri dönen ziyaretlerin daha hızlı yüklenmesi için bu bağlamı sitenizin sanal sunucusuna ekleyin, ardından OpenLiteSpeed'i yeniden başlatın:"
+msgid ""
+"Cached pages already work without this. OpenLiteSpeed ignores the headers "
+"in .htaccess, so browsers get no caching instructions for them. Add this "
+"context to the virtual host of your site to let browsers keep each page for "
+"%s, so return visits load faster, then restart OpenLiteSpeed:"
+msgstr ""
+"Ön bellekteki sayfalar bu olmadan da zaten çalışır. OpenLiteSpeed .htaccess "
+"içindeki üst bilgileri yok sayar, bu yüzden tarayıcılar onlar için ön bellek "
+"talimatı almaz. Tarayıcıların her sayfayı %s saklaması ve geri dönen "
+"ziyaretlerin daha hızlı yüklenmesi için bu bağlamı sitenizin sanal "
+"sunucusuna ekleyin, ardından OpenLiteSpeed'i yeniden başlatın:"
 
 #. translators: %s: a header line for the OpenLiteSpeed configuration.
 #: includes/settings.php:701
 #, php-format
-msgid "For \"Redirect HTTP to HTTPS\", also add %s to the Header Operations of the / context."
-msgstr "“HTTP'yi HTTPS'ye yönlendir” için, / bağlamının üst bilgi işlemlerine %s da ekleyin."
+msgid ""
+"For \"Redirect HTTP to HTTPS\", also add %s to the Header Operations of "
+"the / context."
+msgstr ""
+"“HTTP'yi HTTPS'ye yönlendir” için, / bağlamının üst bilgi işlemlerine %s da "
+"ekleyin."
 
 #: includes/settings.php:704
 msgid "Dismiss until the next update"
 msgstr "Sonraki güncellemeye kadar yoksay"
 
 #: includes/settings.php:727
-msgid "A difference between the rules in your <strong>nginx.conf</strong> file and the Flash Cache rules has been found. This could be simple whitespace differences, but you should compare the rules in the file with those below as soon as possible. Click the &#8217;Update Rules&#8217; button to update the rules."
-msgstr "<strong>nginx.conf</strong> dosyanızdaki kurallar ile Flash Cache kuralları arasında bir fark bulundu. Bu yalnızca boşluk farkları olabilir, ancak dosyadaki kuralları en kısa sürede aşağıdakilerle karşılaştırmalısınız. Kuralları güncellemek için &#8217;Kuralları güncelle&#8217; düğmesine tıklayın."
+msgid ""
+"A difference between the rules in your <strong>nginx.conf</strong> file and "
+"the Flash Cache rules has been found. This could be simple whitespace "
+"differences, but you should compare the rules in the file with those below "
+"as soon as possible. Click the &#8217;Update Rules&#8217; button to update "
+"the rules."
+msgstr ""
+"<strong>nginx.conf</strong> dosyanızdaki kurallar ile Flash Cache kuralları "
+"arasında bir fark bulundu. Bu yalnızca boşluk farkları olabilir, ancak "
+"dosyadaki kuralları en kısa sürede aşağıdakilerle karşılaştırmalısınız. "
+"Kuralları güncellemek için &#8217;Kuralları güncelle&#8217; düğmesine "
+"tıklayın."
 
 #: includes/settings.php:729
-msgid "A difference between the rules in your <strong>.htaccess</strong> file and the plugin rewrite rules has been found. This could be simple whitespace differences, but you should compare the rules in the file with those below as soon as possible. Click the &#8217;Update Rules&#8217; button to update the rules."
-msgstr "<strong>.htaccess</strong> dosyanızdaki kurallar ile eklentinin yeniden yazma kuralları arasında bir fark bulundu. Bu yalnızca boşluk farkları olabilir, ancak dosyadaki kuralları en kısa sürede aşağıdakilerle karşılaştırmalısınız. Kuralları güncellemek için &#8217;Kuralları güncelle&#8217; düğmesine tıklayın."
+msgid ""
+"A difference between the rules in your <strong>.htaccess</strong> file and "
+"the plugin rewrite rules has been found. This could be simple whitespace "
+"differences, but you should compare the rules in the file with those below "
+"as soon as possible. Click the &#8217;Update Rules&#8217; button to update "
+"the rules."
+msgstr ""
+"<strong>.htaccess</strong> dosyanızdaki kurallar ile eklentinin yeniden "
+"yazma kuralları arasında bir fark bulundu. Bu yalnızca boşluk farkları "
+"olabilir, ancak dosyadaki kuralları en kısa sürede aşağıdakilerle "
+"karşılaştırmalısınız. Kuralları güncellemek için &#8217;Kuralları "
+"güncelle&#8217; düğmesine tıklayın."
 
 #: includes/settings.php:739
 msgid "Update Rules"
 msgstr "Kuralları güncelle"
 
 #: includes/settings.php:785
-msgid "The cache folder must be a folder inside the site, such as flash_cache/, outside the WordPress folders. The current folder was kept."
-msgstr "Ön bellek klasörü, flash_cache/ gibi, sitenin içinde ve WordPress klasörlerinin dışında bir klasör olmalıdır. Geçerli klasör korundu."
+msgid ""
+"The cache folder must be a folder inside the site, such as flash_cache/, "
+"outside the WordPress folders. The current folder was kept."
+msgstr ""
+"Ön bellek klasörü, flash_cache/ gibi, sitenin içinde ve WordPress "
+"klasörlerinin dışında bir klasör olmalıdır. Geçerli klasör korundu."
 
 #: includes/settings.php:832
 msgid "Web server rules updated"
@@ -1634,119 +2058,124 @@ msgstr "Yeniden say"
 
 #: includes/integrations.php:264
 msgid "Integrations: never cached"
-msgstr ""
+msgstr "Entegrasyonlar: asla ön belleğe alınmaz"
 
 #: includes/integrations.php:308
 #, php-format
 msgid "Flash Cache found %s."
-msgstr ""
-
-#: includes/integrations.php:309
-msgid "Keep personal pages, such as carts, checkouts and accounts, out of the cache, send visitors with a cart to the live site and stop storing pages that ask not to be cached, while the rest of the site stays cached."
-msgstr ""
+msgstr "Flash Cache şunu buldu: %s."
 
 #: includes/integrations.php:310 includes/integrations.php:382
 msgid "Apply recommended settings"
-msgstr ""
+msgstr "Önerilen ayarları uygula"
 
 #: includes/integrations.php:311
 msgid "Review first"
-msgstr ""
+msgstr "Önce incele"
 
 #: includes/integrations.php:312
 msgid "Not now"
-msgstr ""
+msgstr "Şimdi değil"
 
 #: includes/integrations.php:318
 msgid "The plugin Flash Cache was set up for is no longer active."
-msgstr ""
+msgstr "Flash Cache'in kurulduğu eklenti artık etkin değil."
 
 #: includes/integrations.php:319
 msgid "Remove its settings"
-msgstr ""
+msgstr "Ayarlarını kaldır"
 
 #: includes/integrations.php:326
-msgid "Recommended settings applied. The cache was emptied and fills again as visitors arrive."
-msgstr ""
+msgid ""
+"Recommended settings applied. The cache was emptied and fills again as "
+"visitors arrive."
+msgstr "Önerilen ayarlar uygulandı. Ön bellek boşaltıldı ve ziyaretçiler geldikçe yeniden doluyor."
 
 #: includes/integrations.php:344
 msgid "The integration settings were removed."
-msgstr ""
+msgstr "Entegrasyon ayarları kaldırıldı."
 
 #: includes/integrations.php:353 includes/integrations.php:364
 #: includes/integrations.php:388
 msgid "Integrations"
-msgstr ""
+msgstr "Entegrasyonlar"
 
 #: includes/integrations.php:394
 msgid "Detected"
-msgstr ""
+msgstr "Algılanan"
 
 #: includes/integrations.php:396
 msgid "No supported plugin is active."
-msgstr ""
+msgstr "Desteklenen hiçbir eklenti etkin değil."
 
 #: includes/integrations.php:403
 #, php-format
 msgid "recommended settings applied on %s"
-msgstr ""
+msgstr "önerilen ayarlar %s tarihinde uygulandı"
 
 #: includes/integrations.php:407
 msgid "recommended settings not applied"
-msgstr ""
+msgstr "önerilen ayarlar uygulanmadı"
 
 #: includes/integrations.php:411
-msgid "Personal pages, such as carts, checkouts and accounts, change from one visitor to the next, so they must never be stored. Everything else, such as your shop, products and categories, stays cached."
-msgstr ""
+msgid ""
+"Personal pages, such as carts, checkouts and accounts, change from one "
+"visitor to the next, so they must never be stored. Everything else, such as "
+"your shop, products and categories, stays cached."
+msgstr "Sepetler, ödeme sayfaları ve hesaplar gibi kişisel sayfalar ziyaretçiden ziyaretçiye değişir, bu yüzden asla saklanmamalıdır. Mağazanız, ürünler ve kategoriler gibi geri kalan her şey ön bellekte kalır."
 
 #: includes/integrations.php:413
 msgid "A page changed since these settings were applied."
-msgstr ""
+msgstr "Bu ayarlar uygulandığından beri bir sayfa değişti."
 
 #: includes/integrations.php:413
 msgid "Update the addresses"
-msgstr ""
+msgstr "Adresleri güncelle"
 
 #: includes/integrations.php:382
 msgid "Reset to recommended"
-msgstr ""
+msgstr "Önerilene sıfırla"
 
 #: includes/integrations.php:384
 msgid "Remove these settings"
-msgstr ""
+msgstr "Bu ayarları kaldır"
 
 #: includes/integrations.php:422
 msgid "Never cached"
-msgstr ""
+msgstr "Asla ön belleğe alınmaz"
 
 #: includes/integrations.php:427
 #, php-format
-msgid "They live in the pattern “%s”, first in the list. You can edit it like any other pattern."
-msgstr ""
+msgid ""
+"They live in the pattern “%s”, first in the list. You can edit it like any "
+"other pattern."
+msgstr "Listenin başındaki “%s” modelinde bulunurlar. Onu diğer modeller gibi düzenleyebilirsiniz."
 
 #: includes/integrations.php:427
 msgid "Lines you add to it stay until you use “Reset to recommended”."
-msgstr ""
+msgstr "Eklediğiniz satırlar, “Önerilene sıfırla” seçeneğini kullanana kadar kalır."
 
 #: includes/integrations.php:432
 msgid "Visitors sent to the live site"
-msgstr ""
+msgstr "Canlı siteye yönlendirilen ziyaretçiler"
 
 #: includes/integrations.php:436
-msgid "A visitor with one of these cookies, such as a cart, always gets the live page. Edit the list in Advanced options."
-msgstr ""
+msgid ""
+"A visitor with one of these cookies, such as a cart, always gets the live "
+"page. Edit the list in Advanced options."
+msgstr "Bu çerezlerden birine, örneğin bir sepetinkine, sahip ziyaretçi her zaman canlı sayfayı alır. Listeyi Gelişmiş seçenekler'de düzenleyin."
 
 #: includes/integrations.php:439
 msgid "On: pages that ask not to be cached are not stored."
-msgstr ""
+msgstr "Açık: ön belleğe alınmamasını isteyen sayfalar saklanmaz."
 
 #: includes/integrations.php:439
 msgid "Off."
-msgstr ""
+msgstr "Kapalı."
 
 #: includes/integrations.php:440
 msgid "Change in Advanced options"
-msgstr ""
+msgstr "Gelişmiş seçenekler'de değiştir"
 
 #. translators: %d: number of people who asked for it.
 #: includes/votes.php:86
@@ -1762,7 +2191,9 @@ msgstr "LiteSpeed Enterprise kullanıyor musunuz?"
 
 #: includes/votes.php:138
 msgid "We are evaluating a faster mode for it. Tell us if you would use it."
-msgstr "Bunun için daha hızlı bir kip değerlendiriyoruz. Kullanıp kullanmayacağınızı bize söyleyin."
+msgstr ""
+"Bunun için daha hızlı bir kip değerlendiriyoruz. Kullanıp kullanmayacağınızı "
+"bize söyleyin."
 
 #: includes/votes.php:139
 msgid "Tell us"
@@ -1773,16 +2204,28 @@ msgid "Are you using or want to use LiteSpeed Enterprise?"
 msgstr "LiteSpeed Enterprise kullanıyor veya kullanmak istiyor musunuz?"
 
 #: includes/votes.php:152
-msgid "We are evaluating a faster mode for LiteSpeed Enterprise. If enough people ask for it, we will build it. Press the button to let us know you are interested and add one more to the list."
-msgstr "LiteSpeed Enterprise için daha hızlı bir kip değerlendiriyoruz. Yeterince kişi isterse onu geliştireceğiz. İlgilendiğinizi bize bildirmek ve listeye bir kişi daha eklemek için düğmeye basın."
+msgid ""
+"We are evaluating a faster mode for LiteSpeed Enterprise. If enough people "
+"ask for it, we will build it. Press the button to let us know you are "
+"interested and add one more to the list."
+msgstr ""
+"LiteSpeed Enterprise için daha hızlı bir kip değerlendiriyoruz. Yeterince "
+"kişi isterse onu geliştireceğiz. İlgilendiğinizi bize bildirmek ve listeye "
+"bir kişi daha eklemek için düğmeye basın."
 
 #: includes/votes.php:154
 msgid "I'm interested in LiteSpeed Enterprise"
 msgstr "LiteSpeed Enterprise ile ilgileniyorum"
 
 #: includes/votes.php:155
-msgid "It sends your choice, whether this site runs LiteSpeed Enterprise, the Flash Cache and PHP versions, the site language and a random anonymous ID to flashcache.net: no email and no site address. One vote per site."
-msgstr "Seçiminizi, bu sitenin LiteSpeed Enterprise kullanıp kullanmadığını, Flash Cache ve PHP sürümlerini, site dilini ve rastgele anonim bir kimliği flashcache.net'e gönderir: e-posta yok, site adresi yok. Site başına bir oy."
+msgid ""
+"It sends your choice, whether this site runs LiteSpeed Enterprise, the Flash "
+"Cache and PHP versions, the site language and a random anonymous ID to "
+"flashcache.net: no email and no site address. One vote per site."
+msgstr ""
+"Seçiminizi, bu sitenin LiteSpeed Enterprise kullanıp kullanmadığını, Flash "
+"Cache ve PHP sürümlerini, site dilini ve rastgele anonim bir kimliği "
+"flashcache.net'e gönderir: e-posta yok, site adresi yok. Site başına bir oy."
 
 #: includes/votes.php:158
 msgid "Thanks, you're on the list."
@@ -1794,7 +2237,9 @@ msgstr "Bunu nasıl kullanırdınız? (isteğe bağlı)"
 
 #: includes/votes.php:164
 msgid "Email me when it is ready. I agree to share my email address for that."
-msgstr "Hazır olduğunda bana e-posta gönderin. Bunun için e-posta adresimi paylaşmayı kabul ediyorum."
+msgstr ""
+"Hazır olduğunda bana e-posta gönderin. Bunun için e-posta adresimi "
+"paylaşmayı kabul ediyorum."
 
 #: includes/votes.php:165
 msgid "Your email"
@@ -1806,32 +2251,139 @@ msgstr "Gönder"
 
 #: includes/codes.php
 msgid "Expiring codes"
-msgstr ""
+msgstr "Süresi dolan kodlar"
 
 #. translators: 1: plugin or theme name, 2: link to a page
 #: includes/codes.php
 #, php-format
 msgid "%1$s, seen on %2$s"
-msgstr ""
+msgstr "%1$s, %2$s üzerinde görüldü"
 
 #: includes/codes.php
 msgid "No expiring codes in the pages cached lately."
-msgstr ""
+msgstr "Son zamanlarda ön belleğe alınan sayfalarda süresi dolan kod yok."
 
 #: includes/codes.php
 msgid "These codes last 12 to 24 hours. A page cached longer may stop working."
-msgstr ""
+msgstr "Bu kodlar 12 ila 24 saat geçerlidir. Daha uzun süre ön bellekte kalan bir sayfa çalışmayı bırakabilir."
 
 #: includes/codes.php
 msgid "How to avoid it"
-msgstr ""
+msgstr "Nasıl önlenir"
 
 #: includes/codes.php
 msgid "Flash Cache PRO offers better ways to handle it."
-msgstr ""
+msgstr "Flash Cache PRO bunu yönetmek için daha iyi yollar sunar."
 
-#~ msgid "Every page is fetched with its own request. Slower; use it when another plugin conflicts with output buffering."
-#~ msgstr "Her sayfa kendi isteğiyle getirilir. Daha yavaş; başka bir eklenti çıktı arabelleğiyle çakıştığında kullanın."
+#: includes/about.php:165
+msgid "Ready for the plugins you use"
+msgstr "Kullandığınız eklentiler için hazır"
 
-#~ msgid "Only pages whose URL contains every one of these texts use this pattern."
-#~ msgstr "Yalnızca adresi bu metinlerin hepsini içeren sayfalar bu modeli kullanır."
+#: includes/about.php:166
+msgid ""
+"Some plugins print pages that change from one visitor to the next: a cart, "
+"an account, a referral link. Flash Cache recognises them, keeps those pages "
+"live and sets itself up in one click. Free and complete, like the rest of "
+"Flash Cache."
+msgstr "Bazı eklentiler ziyaretçiden ziyaretçiye değişen sayfalar üretir: bir sepet, bir hesap, bir yönlendirme bağlantısı. Flash Cache bunları tanır, bu sayfaları canlı tutar ve tek tıkla kendini kurar. Flash Cache'in geri kalanı gibi ücretsiz ve eksiksiz."
+
+#: includes/about.php:168
+msgid "Recognised today"
+msgstr "Bugün tanınanlar"
+
+#: includes/about.php:168
+msgid ""
+"WooCommerce, Easy Digital Downloads and AffiliateWP, each with its own "
+"recommended settings."
+msgstr "WooCommerce, Easy Digital Downloads ve AffiliateWP, her biri kendi önerilen ayarlarıyla."
+
+#: includes/about.php:171
+msgid "Open to more plugins"
+msgstr "Daha fazla eklentiye açık"
+
+#: includes/about.php:171
+msgid ""
+"Any plugin can describe its own settings with the flash_cache_integrations "
+"filter, and Flash Cache offers them like the ones it includes."
+msgstr "Herhangi bir eklenti kendi ayarlarını flash_cache_integrations filtresiyle tanımlayabilir ve Flash Cache bunları kendi içindekiler gibi sunar."
+
+#: includes/about.php:187 includes/integrations.php:481
+msgid "Is your plugin not here?"
+msgstr "Eklentiniz burada yok mu?"
+
+#: includes/about.php:188
+msgid ""
+"Ask for it, in this order. Whoever makes a plugin knows best which of its "
+"pages must stay live, and one integration then helps every user of that "
+"plugin."
+msgstr "Bu sırayla isteyin. Bir eklentiyi yapan, hangi sayfalarının canlı kalması gerektiğini en iyi bilir ve bir entegrasyon o eklentinin tüm kullanıcılarına yardımcı olur."
+
+#: includes/about.php:190
+msgid "1. Ask the plugin's developer"
+msgstr "1. Eklentinin geliştiricisinden isteyin"
+
+#: includes/about.php:190
+msgid ""
+"Ask them to add Flash Cache support: a few lines with the "
+"flash_cache_integrations filter describe the pages and cookies of their "
+"plugin. The developer guide shows how."
+msgstr "Ondan Flash Cache desteği eklemesini isteyin: flash_cache_integrations filtresiyle birkaç satır, eklentisinin sayfalarını ve çerezlerini tanımlar. Geliştirici kılavuzu nasıl yapılacağını gösterir."
+
+#: includes/about.php:191
+msgid "2. As a last resort, ask us"
+msgstr "2. Son çare olarak bizden isteyin"
+
+#: includes/about.php:191
+msgid ""
+"Tell us which plugin you use and which of its pages or cookies are personal. "
+"We will look at adding it to Flash Cache."
+msgstr "Hangi eklentiyi kullandığınızı ve hangi sayfalarının veya çerezlerinin kişisel olduğunu bize söyleyin. Onu Flash Cache'e eklemeyi değerlendireceğiz."
+
+#: includes/about.php:193 includes/integrations.php:482
+msgid "Developer guide"
+msgstr "Geliştirici kılavuzu"
+
+#: includes/about.php:193 includes/integrations.php:483
+msgid "Ask us"
+msgstr "Bizden isteyin"
+
+#: includes/about.php:195
+msgid "Review my integrations"
+msgstr "Entegrasyonlarımı incele"
+
+#: includes/about.php:195
+msgid "Set up my integrations"
+msgstr "Entegrasyonlarımı kur"
+
+#: includes/integrations.php:348
+msgid ""
+"Keep personal pages, such as carts, checkouts, accounts and referral links, "
+"out of the cache, send visitors with a cart to the live site and stop "
+"storing pages that ask not to be cached, while the rest of the site stays "
+"cached."
+msgstr "Sepetler, ödeme sayfaları, hesaplar ve yönlendirme bağlantıları gibi kişisel sayfaları ön bellek dışında tutun, sepeti olan ziyaretçileri canlı siteye gönderin ve ön belleğe alınmamasını isteyen sayfaları saklamayı bırakın; sitenin geri kalanı ise ön bellekte kalır."
+
+#: includes/integrations.php:482
+msgid ""
+"Ask its developer to add Flash Cache support: a few lines with the "
+"flash_cache_integrations filter describe the pages and cookies of their "
+"plugin."
+msgstr "Geliştiricisinden Flash Cache desteği eklemesini isteyin: flash_cache_integrations filtresiyle birkaç satır, eklentisinin sayfalarını ve çerezlerini tanımlar."
+
+#: includes/integrations.php:483
+msgid ""
+"If that is not possible, tell us which plugin you use and which of its pages "
+"or cookies are personal, and we will look at adding it."
+msgstr "Bu mümkün değilse hangi eklentiyi kullandığınızı ve hangi sayfalarının veya çerezlerinin kişisel olduğunu bize söyleyin; eklemeyi değerlendireceğiz."
+
+#~ msgid ""
+#~ "Every page is fetched with its own request. Slower; use it when another "
+#~ "plugin conflicts with output buffering."
+#~ msgstr ""
+#~ "Her sayfa kendi isteğiyle getirilir. Daha yavaş; başka bir eklenti çıktı "
+#~ "arabelleğiyle çakıştığında kullanın."
+
+#~ msgid ""
+#~ "Only pages whose URL contains every one of these texts use this pattern."
+#~ msgstr ""
+#~ "Yalnızca adresi bu metinlerin hepsini içeren sayfalar bu modeli kullanır."
