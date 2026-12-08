@@ -27,7 +27,7 @@ if (!defined('FLASH_CACHE_VERSION')) {
 }
 // Oldest Flash Cache Pro this version works with; raised only by a release that changes what Pro relies on.
 if (!defined('FLASH_CACHE_REQUIRED_PRO_VERSION')) {
-	define('FLASH_CACHE_REQUIRED_PRO_VERSION', '2.0');
+	define('FLASH_CACHE_REQUIRED_PRO_VERSION', '2.1');
 }
 
 /**

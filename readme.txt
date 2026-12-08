@@ -201,7 +201,7 @@ Yes. Turn on "Respect no-cache requests" and "Refresh the pages that show a post
 
 == Changelog ==
 
-= 4.1 =
+= 4.1 Dec 8, 2026 =
 
 * Integrations: WooCommerce and Easy Digital Downloads are recognised, and one click keeps carts, checkouts and accounts out of the cache while the shop and its products stay static.
 * Prices, stock, sales, reviews and download versions stay right: only the pages that show a changed product are refreshed, even after an import, an order or an API update.
